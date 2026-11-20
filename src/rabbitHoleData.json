@@ -8846,7 +8846,9 @@
   "date": 1997,
   "description": "Video footage shot at dusk shows a baby bigfoot in the trees.",
   "source": "",
-  "images": []
+  "images": [
+   "https://www.youtube.com/watch?v=pv_5tXVHZpI"
+  ]
  },
  {
   "id": "anomaly-Bigfoot-115",
@@ -9686,7 +9688,9 @@
   "date": 1997,
   "description": "Doug Pridgen made a video of a concert near an apple orchard. Upon review it seems to be two creatures and the small one is swinging in the tree.",
   "source": "",
-  "images": []
+  "images": [
+   "https://www.youtube.com/watch?v=pv_5tXVHZpI"
+  ]
  },
  {
   "id": "anomaly-Bigfoot-175",
@@ -54144,7 +54148,212 @@
   "description": "On Memorial Day weekend 1996 Lori Pate, camping with family at Chopaka Lake near the Canadian border, filmed a dark, upright figure running across a hillside at the far edge of the lake with a long, loping stride, dropping out of sight behind a rise and reappearing - about 55 seconds of footage that aired on a Fox special and became one of the few post-Patterson clips the research community still argues about. The hillside was measured; the figure's stride and speed were calculated as well beyond a human's over that terrain, and the family had no motive or history. Critics note the distance makes the figure a few pixels tall. The site is marked on Washington's bigfoot sighting maps as one of the Okanogan's cluster of reports. [UNVERIFIED FOOTAGE - DISTANT SUBJECT]",
   "source": "'World's Greatest Hoaxes: Secrets Finally Revealed' (Fox, 1998) segment; Jeff Meldrum, 'Sasquatch: Legend Meets Science' (2006); BFRO Okanogan County reports",
   "images": [
+   "https://www.youtube.com/watch?v=q6dLXog-gZc",
+   "https://www.youtube.com/watch?v=QdqhxLQcT7U",
    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Chopaka_Lake.jpg/1280px-Chopaka_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  ]
+ },
+ {
+  "id": "anomaly-Bigfoot-todd-standing-sylvanic",
+  "name": "Todd Standing \"Sylvanic\" Footage - Kootenay Rockies near Radium Hot Springs, British Columbia (2005-2014)",
+  "category": "Bigfoot",
+  "type": "Point",
+  "coordinates": {
+   "lng": -116.07,
+   "lat": 50.62
+  },
+  "date": 2010,
+  "description": "Canadian filmmaker Todd Standing says he filmed sasquatch repeatedly in a remote valley of the Kootenay Rockies he calls \"Sylvanic\", whose exact location he keeps secret (this pin is approximate, placed near Radium Hot Springs where the best-known clip was shot). The footage includes distant figures on ridgelines and the famous close-up faces peering through foliage, one of which appears to blink. Standing took Les Stroud into the area for Survivorman: Bigfoot and released the documentary Discovering Bigfoot in 2017. The close-ups are among the most disputed clips in the field, with critics arguing the faces are masks or puppets. In 2018 the B.C. Supreme Court dismissed his lawsuit asking the province to recognise the sasquatch as a native species.",
+  "source": "Discovering Bigfoot (Todd Standing) YouTube channel / Global News / Maclean's",
+  "images": [
+   "https://www.youtube.com/watch?v=480HlXyA2Ak",
+   "https://www.youtube.com/watch?v=taT64i2ybGM",
+   "https://www.youtube.com/watch?v=J53XHuTm7bM",
+   "https://www.youtube.com/watch?v=6dQjpkz2yyo",
+   "https://www.youtube.com/watch?v=V--ScK5hAts"
+  ]
+ },
+ {
+  "id": "anomaly-Bigfoot-playmate-redwoods-1995",
+  "name": "Redwoods \"Playmate\" Video - Jedediah Smith Redwoods State Park, California (1995)",
+  "category": "Bigfoot",
+  "type": "Point",
+  "coordinates": {
+   "lng": -124.08,
+   "lat": 41.8
+  },
+  "date": 1995,
+  "description": "On the night of August 28, 1995, a Waterland Productions crew led by Craig Miller, travelling in an RV with Playboy Playmate Anna-Marie Goddard, filmed a tall, dark, long-armed figure crossing a rain-soaked logging road in the headlights and turning away into the trees. Also called the Miller footage, it is one of the clearest night-time clips on record and has never been conclusively explained or shown to be staged.",
+  "source": "YouTube / BFRO",
+  "images": [
+   "https://www.youtube.com/watch?v=LIyvO-uiXEI",
+   "https://www.youtube.com/watch?v=JAj_Bvn10C0"
+  ]
+ },
+ {
+  "id": "anomaly-Bigfoot-manitoba-norway-house-2005",
+  "name": "Manitoba Bigfoot (Bobby Clarke Footage) - Nelson River, Norway House, Manitoba (2005)",
+  "category": "Bigfoot",
+  "type": "Point",
+  "coordinates": {
+   "lng": -97.83,
+   "lat": 53.98
+  },
+  "date": 2005,
+  "description": "On April 16, 2005, ferry operator Bobby Clarke filmed a tall, dark figure walking along the far bank of the Nelson River near Norway House Cree Nation. The roughly two-and-a-half-minute tape made international news and was licensed to the U.S. programme A Current Affair. The figure is distant and the image soft, but its apparent size against the shoreline brush is what drew attention.",
+  "source": "YouTube / CBC News",
+  "images": [
+   "https://www.youtube.com/watch?v=PQxlwzWOXFE",
+   "https://www.youtube.com/watch?v=zilnZD6JvEQ"
+  ]
+ },
+ {
+  "id": "anomaly-Bigfoot-squeaky-thermal-2009",
+  "name": "\"Squeaky\" Thermal Footage (Mike Greene) - Uwharrie National Forest, North Carolina (2009)",
+  "category": "Bigfoot",
+  "type": "Point",
+  "coordinates": {
+   "lng": -80.05,
+   "lat": 35.4
+  },
+  "date": 2009,
+  "description": "In April 2009 BFRO investigator Mike Greene left a candy bar on a stump at a Uwharrie campsite and left a thermal imager running. The recording shows a large, upright heat signature approach, crouch, take the bait and withdraw. It is widely regarded as the first clear thermal video of a possible sasquatch.",
+  "source": "YouTube / BFRO (Matt Moneymaker)",
+  "images": [
+   "https://www.youtube.com/watch?v=SrrOE8F23ss",
+   "https://www.youtube.com/watch?v=uihtBi88qOU"
+  ]
+ },
+ {
+  "id": "anomaly-Bigfoot-brown-thermal-2012",
+  "name": "Brown Thermal Footage - Torreya State Park, Florida (2012)",
+  "category": "Bigfoot",
+  "type": "Point",
+  "coordinates": {
+   "lng": -84.948,
+   "lat": 30.569
+  },
+  "date": 2012,
+  "description": "In May 2012 Stacy Brown Jr. and his father, camping at Torreya State Park after hearing knocks and movement, recorded a tall bipedal heat signature striding between trees on a thermal camera. The subject's height and stride length, measured against the trees on site afterwards, made the short clip one of the most discussed thermal recordings of a possible skunk ape.",
+  "source": "YouTube / BigfootStacy",
+  "images": [
+   "https://www.youtube.com/watch?v=Q5WwoO5R5ig"
+  ]
+ },
+ {
+  "id": "anomaly-Bigfoot-mink-creek-idaho-2012",
+  "name": "Mink Creek Footage - West Fork of Mink Creek, Pocatello, Idaho (2012)",
+  "category": "Bigfoot",
+  "type": "Point",
+  "coordinates": {
+   "lng": -112.42,
+   "lat": 42.72
+  },
+  "date": 2012,
+  "description": "In spring 2012 a group of Pocatello high school students on a class outing filmed a dark upright figure on a ridge above the West Fork of Mink Creek, which then walked out of sight into the trees. The students also reported finding large tracks. The clip was covered by local news and examined on Finding Bigfoot.",
+  "source": "YouTube / local news coverage",
+  "images": [
+   "https://www.youtube.com/watch?v=jg0BJF5mn1Q",
+   "https://www.youtube.com/watch?v=ZW0RUMUBnkA"
+  ]
+ },
+ {
+  "id": "anomaly-Bigfoot-mississippi-skunk-ape-2013",
+  "name": "Mississippi Skunk Ape (Josh Highcliff Video) - Swamp near Tunica, Mississippi (2013)",
+  "category": "Bigfoot",
+  "type": "Point",
+  "coordinates": {
+   "lng": -90.45,
+   "lat": 34.68
+  },
+  "date": 2013,
+  "description": "Posted in October 2013 by a hog hunter using the name Josh Highcliff, this clip shows a massive dark figure crouched at a cypress stump in a swamp west of Tunica, apparently tearing at the wood, before it rises onto two legs and the cameraman runs. One of the most-viewed and most-debated clips of the 2010s; the uploader never came forward further, and opinions split between a real animal and a suit.",
+  "source": "YouTube / Josh Highcliff",
+  "images": [
+   "https://www.youtube.com/watch?v=xb9YcIlkl_c"
+  ]
+ },
+ {
+  "id": "anomaly-Bigfoot-tantalus-squamish",
+  "name": "Tantalus Range Sasquatch (Myles Lamont Video) - near Squamish, British Columbia",
+  "category": "Bigfoot",
+  "type": "Point",
+  "coordinates": {
+   "lng": -123.3,
+   "lat": 49.83
+  },
+  "date": 2014,
+  "description": "Posted in 2014 by Myles Lamont, who said he and friends filmed it on a hike in the Tantalus Range, this video shows a dark upright figure climbing a steep, open snowfield far from any trail, with no visible gear. Lamont said he released it reluctantly and made no claim about what it was; skeptics suggest a lone mountaineer.",
+  "source": "YouTube / M Lamont / Global News",
+  "images": [
+   "https://www.youtube.com/watch?v=JYz9L_jl-0Q"
+  ]
+ },
+ {
+  "id": "anomaly-Bigfoot-yellowstone-webcam-2014",
+  "name": "Yellowstone \"Bigfoot vs. Buffalo\" Webcam Footage - Old Faithful, Yellowstone National Park, Wyoming (2014)",
+  "category": "Bigfoot",
+  "type": "Point",
+  "coordinates": {
+   "lng": -110.8281,
+   "lat": 44.4605
+  },
+  "date": 2014,
+  "description": "Captured from the National Park Service's Old Faithful webcam in the winter of 2014-15 and posted by Mary Greeley, the recording shows four dark upright figures moving in a line through the snow behind a herd of bison. It went viral after a ThinkerThunker analysis. The park and most skeptics say the figures are people on foot or skis.",
+  "source": "YouTube / Mary Greeley News / ThinkerThunker",
+  "images": [
+   "https://www.youtube.com/watch?v=gRHtI3LkDjw",
+   "https://www.youtube.com/watch?v=QRurxAtiLkM"
+  ]
+ },
+ {
+  "id": "anomaly-Bigfoot-lettuce-lake-2015",
+  "name": "Lettuce Lake Skunk Ape - Lettuce Lake Park, Tampa, Florida (2015)",
+  "category": "Bigfoot",
+  "type": "Point",
+  "coordinates": {
+   "lng": -82.374,
+   "lat": 28.073
+  },
+  "date": 2015,
+  "description": "Filmed from a canoe on the Hillsborough River in early 2015, this clip shows a large, dark, upright figure wading through a flooded cypress swamp and pushing aside vegetation. Widely shared as possible skunk ape footage; critics note the distance and the lack of any follow-up from the witness.",
+  "source": "YouTube / BigfootEvidence",
+  "images": [
+   "https://www.youtube.com/watch?v=xcgHKMbYYNw"
+  ]
+ },
+ {
+  "id": "anomaly-Bigfoot-cass-river-2021",
+  "name": "Cass River Bigfoot - Juniata Township, Tuscola County, Michigan (2021)",
+  "category": "Bigfoot",
+  "type": "Point",
+  "coordinates": {
+   "lng": -83.52,
+   "lat": 43.42
+  },
+  "date": 2021,
+  "description": "A few seconds of video, sent to the Rocky Mountain Sasquatch Organization in July 2021 by a man who said his cousin shot it while kayaking, show a large dark figure wading across the Cass River and appearing to carry something in its arms, which the group suggested could be an infant. The clip made national news; many viewers believe it is an angler in waders.",
+  "source": "YouTube / Rocky Mountain Sasquatch Organization",
+  "images": [
+   "https://www.youtube.com/watch?v=9k3XOnmBkSc"
+  ]
+ },
+ {
+  "id": "anomaly-Bigfoot-durango-silverton-train-2023",
+  "name": "Durango & Silverton Train Bigfoot - San Juan Mountains, Colorado (2023)",
+  "category": "Bigfoot",
+  "type": "Point",
+  "coordinates": {
+   "lng": -107.7,
+   "lat": 37.6
+  },
+  "date": 2023,
+  "description": "On October 8, 2023, passengers on the Durango & Silverton Narrow Gauge Railroad, including Shannon and Stetson Parker, saw and filmed a tall, dark, upright figure walking across a hillside and then crouching in the brush as the train passed. The video drew millions of views and national news coverage. No one has claimed responsibility for a hoax, though many suspect a person in a costume.",
+  "source": "YouTube / ABC News / 9NEWS",
+  "images": [
+   "https://www.youtube.com/watch?v=hSvtzuG8prU",
+   "https://www.youtube.com/watch?v=isB0-GSvFzA",
+   "https://www.youtube.com/watch?v=gkQUE8Xr-cc"
   ]
  },
  {
