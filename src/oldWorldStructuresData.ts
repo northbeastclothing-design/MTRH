@@ -2,6 +2,7 @@ export interface OldWorldStructureCase {
   id: string;
   name: string;
   category: 'Old World Structures';
+  categories?: string[];
   type: 'Point';
   coordinates: {
     lng: number;
@@ -52,6 +53,7 @@ export const OLD_WORLD_STRUCTURES_DATA: OldWorldStructureCase[] = [
     "id": "structure-mont-saint-michel",
     "name": "Mont-Saint-Michel Abbey & Citadel - Normandy, France",
     "category": "Old World Structures",
+    "categories": ["Old World Structures", "Religion"],
     "type": "Point",
     "coordinates": {
       "lng": -1.5115,
@@ -364,21 +366,6 @@ export const OLD_WORLD_STRUCTURES_DATA: OldWorldStructureCase[] = [
     "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Salzburg_-_Festung_Hohensalzburg.JPG/500px-Salzburg_-_Festung_Hohensalzburg.JPG"]
   },
   {
-    "id": "structure-bran-castle",
-    "name": "Bran Castle (Dracula's Castle) - Bran, Romania",
-    "category": "Old World Structures",
-    "type": "Point",
-    "coordinates": {
-      "lng": 25.3672,
-      "lat": 45.5152
-    },
-    "date": 1377,
-    "displayDate": "1377 CE",
-    "description": "Constructed by the Saxons of Kronstadt in 1377 under charter from King Louis I of Hungary, Bran Castle commands a dramatic cliffside pass between Transylvania and Wallachia. Infamous for its historical association with Vlad the Impaler and Bram Stoker's Dracula legend.",
-    "source": "National Museum of Bran",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Castelul_Bran2.jpg/500px-Castelul_Bran2.jpg"]
-  },
-  {
     "id": "structure-eilean-donan",
     "name": "Eilean Donan Castle - Highland, Scotland",
     "category": "Old World Structures",
@@ -505,6 +492,7 @@ export const OLD_WORLD_STRUCTURES_DATA: OldWorldStructureCase[] = [
     id: "america-mystery-hill-stonehenge",
     name: "America's Stonehenge (Mystery Hill) - Salem, New Hampshire",
     category: "Old World Structures",
+    categories: ["Old World Structures", "Megaliths / Structures"],
     type: "Point",
     coordinates: { lng: -71.21, lat: 42.84 },
     date: -2000,
@@ -574,6 +562,7 @@ export const OLD_WORLD_STRUCTURES_DATA: OldWorldStructureCase[] = [
     id: "structure-alamo-mission-tunnels",
     name: "The Alamo & the Mission Tunnels - San Antonio, Texas",
     category: "Old World Structures",
+    categories: ["Old World Structures", "Religion"],
     type: "Point",
     coordinates: { lng: -98.48611, lat: 29.42583 },
     date: 1718,
@@ -756,6 +745,7 @@ export const OLD_WORLD_STRUCTURES_DATA: OldWorldStructureCase[] = [
     id: "structure-lutcher-memorial-church",
     name: "Lutcher Memorial Church - Orange, Texas",
     category: "Old World Structures",
+    categories: ["Old World Structures", "Religion"],
     type: "Point",
     coordinates: { lng: -93.73778, lat: 30.09333 },
     date: 1912,
@@ -770,6 +760,7 @@ export const OLD_WORLD_STRUCTURES_DATA: OldWorldStructureCase[] = [
     id: "structure-milano-great-wall-of-texas",
     name: "The Unknown Great Wall of Texas (Milano) - Milano, Milam County, Texas",
     category: "Old World Structures",
+    categories: ["Old World Structures", "Megaliths / Structures", "Ley Lines"],
     type: "Point",
     coordinates: { lng: -96.86475, lat: 30.71064 },
     date: null,
@@ -784,6 +775,7 @@ export const OLD_WORLD_STRUCTURES_DATA: OldWorldStructureCase[] = [
     id: "structure-fort-saint-louis-texas",
     name: "Fort Saint-Louis (La Salle's Colony) - Garcitas Creek, Matagorda Bay, Texas",
     category: "Old World Structures",
+    categories: ["Old World Structures", "Archaeological Finds"],
     type: "Point",
     coordinates: { lng: -96.6845, lat: 28.76233 },
     date: 1685,
@@ -882,6 +874,7 @@ export const OLD_WORLD_STRUCTURES_DATA: OldWorldStructureCase[] = [
     id: "structure-washington-national-cathedral",
     name: "Washington National Cathedral - Washington, D.C.",
     category: "Old World Structures",
+    categories: ["Old World Structures", "Religion"],
     type: "Point",
     coordinates: { lng: -77.07083, lat: 38.93056 },
     date: 1907,
@@ -924,6 +917,7 @@ export const OLD_WORLD_STRUCTURES_DATA: OldWorldStructureCase[] = [
     id: "structure-holy-trinity-madison-avenue",
     name: "Church of the Holy Trinity (Madison Avenue) - Manhattan, New York",
     category: "Old World Structures",
+    categories: ["Old World Structures", "Religion"],
     type: "Point",
     coordinates: { lng: -73.979, lat: 40.752 },
     date: 1874,
@@ -952,6 +946,7 @@ export const OLD_WORLD_STRUCTURES_DATA: OldWorldStructureCase[] = [
     id: "structure-cathedral-basilica-philadelphia",
     name: "Cathedral Basilica of Saints Peter and Paul - Philadelphia, Pennsylvania",
     category: "Old World Structures",
+    categories: ["Old World Structures", "Religion"],
     type: "Point",
     coordinates: { lng: -75.1686, lat: 39.9575 },
     date: 1864,
@@ -994,6 +989,7 @@ export const OLD_WORLD_STRUCTURES_DATA: OldWorldStructureCase[] = [
     id: "structure-fort-street-presbyterian-detroit",
     name: "Fort Street Presbyterian Church - Detroit, Michigan",
     category: "Old World Structures",
+    categories: ["Old World Structures", "Religion"],
     type: "Point",
     coordinates: { lng: -83.05391, lat: 42.32758 },
     date: 1855,
@@ -1120,6 +1116,7 @@ export const OLD_WORLD_STRUCTURES_DATA: OldWorldStructureCase[] = [
     id: "structure-las-lajas-sanctuary",
     name: "Las Lajas Sanctuary - Ipiales, Colombia",
     category: "Old World Structures",
+    categories: ["Old World Structures", "Religion"],
     type: "Point",
     coordinates: { lng: -77.586, lat: 0.8055 },
     date: 1949,
@@ -1204,6 +1201,7 @@ export const OLD_WORLD_STRUCTURES_DATA: OldWorldStructureCase[] = [
     id: "structure-st-vincent-street-church",
     name: "St Vincent Street Church - Glasgow, Scotland",
     category: "Old World Structures",
+    categories: ["Old World Structures", "Religion"],
     type: "Point",
     coordinates: { lng: -4.26542, lat: 55.86239 },
     date: 1859,
@@ -1232,6 +1230,7 @@ export const OLD_WORLD_STRUCTURES_DATA: OldWorldStructureCase[] = [
     id: "structure-la-plata-cathedral",
     name: "Cathedral of La Plata - La Plata, Argentina",
     category: "Old World Structures",
+    categories: ["Old World Structures", "Religion"],
     type: "Point",
     coordinates: { lng: -57.95611, lat: -34.92278 },
     date: 1884,

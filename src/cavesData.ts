@@ -10531,21 +10531,6 @@ export const CAVES_DATA: CaveSystem[] = [
     "images": []
   },
   {
-    "id": "cave-702",
-    "name": "Mammoth Cave",
-    "category": "Cave Systems",
-    "type": "Point",
-    "coordinates": {
-      "lng": -86.099975,
-      "lat": 37.18616
-    },
-    "date": 0,
-    "displayDate": "",
-    "description": "Mammoth Cave is a designated populated place feature, located in Edmonson County County, Kentucky, at an elevation of 225 feet.",
-    "source": "USGS Domestic Names / USA Caves Database",
-    "images": []
-  },
-  {
     "id": "cave-703",
     "name": "Mammoth Cave Division",
     "category": "Cave Systems",

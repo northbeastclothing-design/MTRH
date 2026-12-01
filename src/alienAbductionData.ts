@@ -2,6 +2,7 @@ export interface AlienAbductionCase {
   id: string;
   name: string;
   category: 'Alien Abductions';
+  categories?: string[];
   type: 'Point';
   coordinates: {
     lng: number;
@@ -86,6 +87,7 @@ export const ALIEN_ABDUCTION_DATA: AlienAbductionCase[] = [
     "id": "abduction-taylor-1979",
     "name": "Dechmont Woods Encounter - Livingston, Scotland",
     "category": "Alien Abductions",
+    "categories": ["Alien Abductions", "UFOs - Sightings"],
     "type": "Point",
     "coordinates": {
       "lng": -3.5200,
@@ -320,6 +322,7 @@ export const ALIEN_ABDUCTION_DATA: AlienAbductionCase[] = [
     "id": "abduction-vallgorguina-xavier-clares-1985",
     "name": "Xavier Clares' 'Jinn' Abduction at the Pedra Gentil Dolmen - Vallgorguina, Spain",
     "category": "Alien Abductions",
+    "categories": ["Alien Abductions", "Megaliths / Structures"],
     "type": "Point",
     "coordinates": {
       "lng": 2.5106,
@@ -339,6 +342,7 @@ export const ALIEN_ABDUCTION_DATA: AlienAbductionCase[] = [
     "id": "abduction-key-west-mufon-142206-2021",
     "name": "MUFON Case 142206: Video From Inside a UFO - Key West, Florida",
     "category": "Alien Abductions",
+    "categories": ["Alien Abductions", "UFOs - Sightings"],
     "type": "Point",
     "coordinates": {
       "lng": -81.78,

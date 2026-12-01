@@ -2,6 +2,7 @@ export interface AlienSightingCase {
   id: string;
   name: string;
   category: 'Alien Sightings';
+  categories?: string[];
   type: 'Point';
   coordinates: {
     lng: number;
@@ -75,29 +76,6 @@ export const ALIEN_SIGHTINGS_DATA: AlienSightingCase[] = [
     ]
   },
   {
-    id: "alien-sighting-flatwoods-1952",
-    name: "Flatwoods Monster / Braxton County Green Monster - Flatwoods, West Virginia",
-    category: "Alien Sightings",
-    type: "Point",
-    coordinates: {
-      lng: -80.6529,
-      lat: 38.7215
-    },
-    date: 1952,
-    displayDate: "09-12-1952",
-    description: "[UNEXPLAINED / CONTROVERSIAL] Brothers Edward and Fred May, accompanied by Tommy Hyer, Kathleen May, and local youths, investigated a pulsing fiery object landing on a hillside. In the dark woods amidst a pungent sulfurous mist, their flashlight illuminated a towering 10-foot-tall entity with a dark spade-shaped cowl, glowing non-human eyes, a dark green pleated skirt-like body, and small claw-like appendages. The entity emitted a high-pitched hiss and glided smoothly toward the witnesses, causing them to drop their light and flee in sheer terror. Multiple witnesses suffered weeks of severe throat irritation and nausea, known locally as 'monster sickness.'",
-    source: "Braxton County Historical Society / Gray Barker Records / Project Blue Book Status",
-    images: [
-      "https://images.weserv.nl/?url=https://i.redd.it/ke595k0tg6rf1.jpg",
-      "https://images.weserv.nl/?url=https://i.redd.it/ndylmq0tg6rf1.jpg",
-      "https://images.weserv.nl/?url=https://i.redd.it/5qknnp0tg6rf1.jpg",
-      "https://images.weserv.nl/?url=https://i.redd.it/ryla2m0tg6rf1.jpg",
-      "https://images.weserv.nl/?url=https://i.redd.it/2kdj5m0n98rf1.png",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Flatwoods_monster.png/330px-Flatwoods_monster.png",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Flatwoods_monster.svg/330px-Flatwoods_monster.svg.png"
-    ]
-  },
-  {
     id: "alien-sighting-atacama-ata-2003",
     name: "Atacama Skeleton ('Ata') - La Noria, Atacama Desert, Chile",
     category: "Alien Sightings",
@@ -112,26 +90,6 @@ export const ALIEN_SIGHTINGS_DATA: AlienSightingCase[] = [
     source: "Stanford Genome Sequencing Study (Nolan et al., 2018) / Genome Research Journal",
     images: [
       "https://images.weserv.nl/?url=https://i.redd.it/2xb42zw23lfh1.jpeg"
-    ]
-  },
-  {
-    id: "alien-sighting-falkville-metal-man-1973",
-    submitterName: "Alien Archivist",
-    submitterLink: "https://alienarchivist.substack.com/p/metal-man",
-    name: "Falkville Metal Man - Falkville, Alabama",
-    category: "Alien Sightings",
-    type: "Point",
-    coordinates: {
-      lng: -86.9056,
-      lat: 34.3718
-    },
-    date: 1973,
-    displayDate: "10-17-1973",
-    description: "[PROVEN FALSE / HOAX - STAGED TIN-FOIL PRANK] Police Chief Jeff Greenhaw responded to an emergency call reporting a spaceship landing on a remote farm road. Encountering a figure standing in the road clad from head to toe in metallic, tin-foil-like material with an antenna on its helmet and robotic, jerky movements, Greenhaw grabbed his Polaroid camera and snapped four clear photographs through his cruiser windshield. When Greenhaw switched on his squad car light bar, the metallic figure sprinted into the darkness at speeds exceeding 35 mph, evading Greenhaw's car across muddy terrain. The photos were extensively published, but subsequent investigations by ufologists concluded the figure was almost certainly a staged local prankster wearing a tinfoil suit.",
-    source: "Falkville Police Records / Jeff Greenhaw Testimony / International UFO Bureau",
-    images: [
-      "https://www.youtube.com/watch?v=cphe8d5xnPA",
-      "https://images.weserv.nl/?url=https://images.squarespace-cdn.com/content/v1/628ac0bfe2be2849dcbf5996/050dcf76-064c-438f-bae3-c5690ca37f1a/falkville-metal-man.jpg"
     ]
   },
   {
@@ -210,6 +168,7 @@ export const ALIEN_SIGHTINGS_DATA: AlienSightingCase[] = [
     id: "alien-sighting-allagash-1976",
     name: "Allagash Waterway Alien Entity Sketches - Eagle Lake, Maine",
     category: "Alien Sightings",
+    categories: ["Alien Sightings", "UFOs - Sightings"],
     type: "Point",
     coordinates: {
       lng: -69.3142,
@@ -229,6 +188,7 @@ export const ALIEN_SIGHTINGS_DATA: AlienSightingCase[] = [
     id: "alien-sighting-crowley-lam-1918",
     name: "The Entity 'Lam' (Occult Proto-Grey Portrait) - New York City",
     category: "Alien Sightings",
+    categories: ["Alien Sightings", "The Occult", "Portals / Stargates"],
     type: "Point",
     coordinates: {
       lng: -73.9973,
@@ -246,6 +206,7 @@ export const ALIEN_SIGHTINGS_DATA: AlienSightingCase[] = [
     id: "alien-sighting-skinny-bob",
     name: "Skinny Bob (1942 Louisiana Disc Crash Retrieval)",
     category: "Alien Sightings",
+    categories: ["Alien Sightings", "Government Conspiracies", "UFOs - Sightings"],
     type: "Point",
     coordinates: {
       lng: -93.7502,
@@ -272,6 +233,7 @@ export const ALIEN_SIGHTINGS_DATA: AlienSightingCase[] = [
     id: "alien-sighting-kumburgaz-2007",
     name: "Kumburgaz UFO Cockpit Entities Footage - Sea of Marmara, Turkey",
     category: "Alien Sightings",
+    categories: ["Alien Sightings", "UFOs - Sightings"],
     type: "Point",
     coordinates: {
       lng: 28.4680,
@@ -459,6 +421,7 @@ export const ALIEN_SIGHTINGS_DATA: AlienSightingCase[] = [
     submitterLink: "https://alienarchivist.substack.com/p/beavercreek",
     name: "Beavercreek Humanoids Encounter - Xenia & Beavercreek, Ohio",
     category: "Alien Sightings",
+    categories: ["Alien Sightings", "UFOs - Sightings"],
     type: "Point",
     coordinates: {
       lng: -84.0633,
@@ -502,6 +465,7 @@ export const ALIEN_SIGHTINGS_DATA: AlienSightingCase[] = [
     submitterLink: "https://alienarchivist.substack.com/p/ronnie-hill",
     name: "Ronnie Hill Silver-Suited Entity & Landed UFO - Oriental, North Carolina",
     category: "Alien Sightings",
+    categories: ["Alien Sightings", "UFOs - Sightings"],
     type: "Point",
     coordinates: {
       lng: -76.6908,
@@ -568,6 +532,7 @@ export const ALIEN_SIGHTINGS_DATA: AlienSightingCase[] = [
     submitterLink: "https://alienarchivist.substack.com/p/marcahuasi",
     name: "Marcahuasi Plateau Alien Entity - Lima Region, Peru",
     category: "Alien Sightings",
+    categories: ["Alien Sightings", "Portals / Stargates", "Megaliths / Structures"],
     type: "Point",
     coordinates: {
       lng: -76.5667,
@@ -634,6 +599,7 @@ export const ALIEN_SIGHTINGS_DATA: AlienSightingCase[] = [
     submitterLink: "https://alienarchivist.substack.com/p/nicholson-photos",
     name: "Ralph Nicholson UFO Fleet During Sputnik Observations - Paterson, New Jersey",
     category: "Alien Sightings",
+    categories: ["Alien Sightings", "UFOs - Sightings"],
     type: "Point",
     coordinates: {
       lng: -74.1718,
@@ -656,6 +622,7 @@ export const ALIEN_SIGHTINGS_DATA: AlienSightingCase[] = [
     submitterLink: "https://alienarchivist.substack.com/p/eucla",
     name: "Eucla Flying Saucer Pilot Photograph - Nullarbor Plain, Western Australia",
     category: "Alien Sightings",
+    categories: ["Alien Sightings", "UFOs - Sightings"],
     type: "Point",
     coordinates: {
       lng: 128.8833,
@@ -677,6 +644,7 @@ export const ALIEN_SIGHTINGS_DATA: AlienSightingCase[] = [
     submitterLink: "https://alienarchivist.substack.com/p/operation-sverdlovsk",
     name: "KGB Sverdlovsk UFO Crash & Autopsy - Berezovsky / Sverdlovsk, USSR",
     category: "Alien Sightings",
+    categories: ["Alien Sightings", "Government Conspiracies", "UFOs - Sightings"],
     type: "Point",
     coordinates: {
       lng: 60.6057,
@@ -699,6 +667,7 @@ export const ALIEN_SIGHTINGS_DATA: AlienSightingCase[] = [
     submitterLink: "https://alienarchivist.substack.com/p/george-adamski",
     name: "George Adamski Scout Ship & Orthon Contact - Palomar Gardens, California",
     category: "Alien Sightings",
+    categories: ["Alien Sightings", "UFOs - Sightings"],
     type: "Point",
     coordinates: {
       lng: -116.8856,
@@ -721,6 +690,7 @@ export const ALIEN_SIGHTINGS_DATA: AlienSightingCase[] = [
     submitterLink: "https://alienarchivist.substack.com/p/mister-x",
     name: "Mister X Wiesbaden U.S. Dept of War Alien Photo - Wiesbaden, Germany",
     category: "Alien Sightings",
+    categories: ["Alien Sightings", "Government Conspiracies", "UFOs - Sightings"],
     type: "Point",
     coordinates: {
       lng: 8.2398,
@@ -765,6 +735,7 @@ export const ALIEN_SIGHTINGS_DATA: AlienSightingCase[] = [
     submitterLink: "https://alienarchivist.substack.com/p/mars-man",
     name: "The Mars Man Alien Image - Frankfurt / Wiesbaden, Germany",
     category: "Alien Sightings",
+    categories: ["Alien Sightings", "Government Conspiracies"],
     type: "Point",
     coordinates: {
       lng: 8.6821,
@@ -894,6 +865,7 @@ export const ALIEN_SIGHTINGS_DATA: AlienSightingCase[] = [
     submitterLink: "https://alienarchivist.substack.com/p/gina-jones",
     name: "Gina Jones Check-Mark Craft & Window Humanoid - Greenville, South Carolina",
     category: "Alien Sightings",
+    categories: ["Alien Sightings", "UFOs - Sightings"],
     type: "Point",
     coordinates: {
       lng: -82.394,
@@ -913,6 +885,7 @@ export const ALIEN_SIGHTINGS_DATA: AlienSightingCase[] = [
     submitterLink: "https://alienarchivist.substack.com/p/the-guardian",
     name: "The Guardian Carp Landing & Alien Photos - Carp, Ontario, Canada",
     category: "Alien Sightings",
+    categories: ["Alien Sightings", "Government Conspiracies", "UFOs - Sightings"],
     type: "Point",
     coordinates: {
       lng: -76.0333,
@@ -972,6 +945,7 @@ export const ALIEN_SIGHTINGS_DATA: AlienSightingCase[] = [
     submitterLink: "https://alienarchivist.substack.com/p/commander",
     name: "The Martian Commander & Flying Saucer Landing - Bruges, Belgium",
     category: "Alien Sightings",
+    categories: ["Alien Sightings", "UFOs - Sightings"],
     type: "Point",
     coordinates: {
       lng: 3.2267,
@@ -1072,6 +1046,7 @@ export const ALIEN_SIGHTINGS_DATA: AlienSightingCase[] = [
     submitterLink: "https://alienarchivist.substack.com/p/semi-transparent-woman",
     name: "The Semi-Transparent Woman Restaurant Apparition - Hong Kong",
     category: "Alien Sightings",
+    categories: ["Alien Sightings", "Ghosts & Hauntings"],
     type: "Point",
     coordinates: {
       lng: 114.1694,
@@ -1212,6 +1187,7 @@ export const ALIEN_SIGHTINGS_DATA: AlienSightingCase[] = [
     submitterLink: "https://alienarchivist.substack.com/p/carroll-watts",
     name: "Carroll Watts UFO & Martian Pilot Encounter - Loco, Texas",
     category: "Alien Sightings",
+    categories: ["Alien Sightings", "UFOs - Sightings"],
     type: "Point",
     coordinates: {
       lng: -100.1287,
@@ -1392,6 +1368,7 @@ export const ALIEN_SIGHTINGS_DATA: AlienSightingCase[] = [
     submitterLink: "https://alienarchivist.substack.com/p/2026-4chan-alien",
     name: "The 2026 4chan Autopsy & Crash Retrieval Leak - USA",
     category: "Alien Sightings",
+    categories: ["Alien Sightings", "UFOs - Sightings"],
     type: "Point",
     coordinates: {
       lng: -77.0563,
@@ -1472,6 +1449,7 @@ export const ALIEN_SIGHTINGS_DATA: AlienSightingCase[] = [
     submitterLink: "https://alienarchivist.substack.com/p/greys-cattle-video",
     name: "Grey Aliens Inspecting Cattle Video Leak - USA",
     category: "Alien Sightings",
+    categories: ["Alien Sightings", "Cattle Mutilations"],
     type: "Point",
     coordinates: {
       lng: -98.5795,
@@ -1622,6 +1600,7 @@ export const ALIEN_SIGHTINGS_DATA: AlienSightingCase[] = [
     id: "alien-sighting-takeo-kobayashi-1981",
     name: "Takeo Kobayashi's Robot-like Humanoid & 'Jetpack' UFO Photos - Yakumo, Hokkaido",
     category: "Alien Sightings",
+    categories: ["Alien Sightings", "UFOs - Sightings"],
     type: "Point",
     coordinates: { lng: 140.2667, lat: 42.25 },
     date: 1981,
@@ -1634,6 +1613,7 @@ export const ALIEN_SIGHTINGS_DATA: AlienSightingCase[] = [
     id: "alien-sighting-alberto-perego-1957",
     name: "Alberto Perego's Extraterrestrial Pilot & UFO Cockpit Photos - Francavilla al Mare, Italy",
     category: "Alien Sightings",
+    categories: ["Alien Sightings", "UFOs - Sightings"],
     type: "Point",
     coordinates: { lng: 14.2894, lat: 42.4203 },
     date: 1957,
@@ -1658,6 +1638,7 @@ export const ALIEN_SIGHTINGS_DATA: AlienSightingCase[] = [
     id: "alien-sighting-stella-lansing-1967",
     name: "Stella Lansing's UFOs, 'Occupants' & Anomalies - Palmer, Massachusetts",
     category: "Alien Sightings",
+    categories: ["Alien Sightings", "UFOs - Sightings"],
     type: "Point",
     coordinates: { lng: -72.3287, lat: 42.1584 },
     date: 1967,
@@ -1754,6 +1735,7 @@ export const ALIEN_SIGHTINGS_DATA: AlienSightingCase[] = [
     id: "alien-sighting-ellensburg-webcam-grey-2016",
     name: "The Webcam Small Grey Photo (MUFON 80268) - Ellensburg, Washington",
     category: "Alien Sightings",
+    categories: ["Alien Sightings", "Ghosts & Hauntings"],
     type: "Point",
     coordinates: { lng: -120.5478, lat: 46.9965 },
     date: 2016,

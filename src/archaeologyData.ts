@@ -3,6 +3,7 @@ export interface ArchaeologicalFind {
   id: string;
   name: string;
   category: 'Archaeological Finds' | 'Biblical Discoveries' | 'Cryptid Sightings' | 'Giants & Nephilim' | 'Ancient People Groups' | 'Rock Art & Cave Paintings' | 'Megaliths / Structures' | 'Burial Mounds';
+  categories?: string[];
   type: 'Point';
   coordinates: {
     lng: number;
@@ -80,18 +81,6 @@ export const ARCHAEOLOGICAL_FINDS_DATA: ArchaeologicalFind[] = [
     images: ["https://upload.wikimedia.org/wikipedia/commons/3/31/San_Lorenzo_Monument_4_crop.jpg"]
   },
   {
-    id: "archaeology-library-ashurbanipal",
-    name: "Library of Ashurbanipal (Nineveh)",
-    category: "Archaeological Finds",
-    type: "Point",
-    coordinates: { lng: 43.1558, lat: 36.3653 }, // Nineveh, Mosul, Iraq
-    date: -650,
-    displayDate: "c. 650 BC (Found 1849 AD)",
-    description: "A collection of over 30,000 clay tablets and fragments containing royal inscriptions, letters, administrative documents, and literary texts. It famously contains the Epic of Gilgamesh, the oldest surviving epic masterpiece of human literature, compiled by King Ashurbanipal of Assyria.",
-    source: "British Museum excavations / Nineveh archives",
-    images: ["https://upload.wikimedia.org/wikipedia/commons/8/8b/Library_of_Ashurbanipal.jpg"]
-  },
-  {
     id: "archaeology-altamira-cave",
     name: "Cave of Altamira paintings",
     category: "Rock Art & Cave Paintings",
@@ -131,6 +120,7 @@ export const ARCHAEOLOGICAL_FINDS_DATA: ArchaeologicalFind[] = [
     id: "archaeology-machu-picchu",
     name: "Lost Citadel of Machu Picchu",
     category: "Megaliths / Structures",
+    categories: ["Megaliths / Structures", "Old World Structures"],
     type: "Point",
     coordinates: { lng: -72.5450, lat: -13.1631 }, // Machu Picchu, Peru
     date: 1450,
@@ -190,18 +180,6 @@ export const ARCHAEOLOGICAL_FINDS_DATA: ArchaeologicalFind[] = [
   
   // ==================== BIBLICAL DISCOVERIES ====================
   {
-    id: "archaeology-shroud-of-turin",
-    name: "The Shroud of Turin",
-    category: "Biblical Discoveries",
-    type: "Point",
-    coordinates: { lng: 7.6857, lat: 45.0728 }, // Turin Cathedral, Italy
-    date: 1354,
-    displayDate: "c. 1354 AD (Earliest historical record)",
-    description: "A length of linen cloth housed in Turin, Italy, bearing the faint double image of a man showing signs of severe physical trauma matching the biblical description of Roman crucifixion. While radiocarbon dating has sparked intense debate, alternative studies argue the linen contains unique pollen and coin prints from 1st-century Judaea.",
-    source: "Archdiocese of Turin / Shroud Research Groups",
-    images: ["https://upload.wikimedia.org/wikipedia/commons/2/23/Turin_shroud_positive_and_negative_displaying_original_color_information_708_x_465_pixels_94_KB.jpg"]
-  },
-  {
     id: "archaeology-noahs-ark-ararat",
     name: "Noah's Ark Search (Durupinar Site)",
     category: "Biblical Discoveries",
@@ -217,6 +195,7 @@ export const ARCHAEOLOGICAL_FINDS_DATA: ArchaeologicalFind[] = [
     id: "archaeology-ark-of-covenant-axum",
     name: "Ark of the Covenant Sanctuary (Axum)",
     category: "Biblical Discoveries",
+    categories: ["Biblical Discoveries", "Religion"],
     type: "Point",
     coordinates: { lng: 38.7186, lat: 14.1299 }, // Axum, Ethiopia
     date: 1000,
@@ -262,18 +241,6 @@ export const ARCHAEOLOGICAL_FINDS_DATA: ArchaeologicalFind[] = [
     images: ["https://upload.wikimedia.org/wikipedia/commons/7/7c/Jerusalem_Garden_Tomb_%2843300924231%29.jpg"]
   },
   {
-    id: "archaeology-dead-sea-scrolls",
-    name: "The Dead Sea Scrolls",
-    category: "Biblical Discoveries",
-    type: "Point",
-    coordinates: { lng: 35.4597, lat: 31.7411 }, // Qumran Caves, West Bank
-    date: -150,
-    displayDate: "c. 150 BC - 70 AD (Found 1946 AD)",
-    description: "Ancient Jewish religious manuscripts found in the Qumran Caves near the Dead Sea. They include the oldest surviving manuscripts of entire books of the Hebrew Bible (excluding Esther), biblical commentaries, and sectarian texts, providing unprecedented insight into Second Temple Judaism.",
-    source: "Israel Museum, Jerusalem",
-    images: ["https://upload.wikimedia.org/wikipedia/commons/a/a6/Dead_Sea_Scrolls.jpg"]
-  },
-  {
     id: "archaeology-tel-dan-stele",
     name: "Tel Dan 'House of David' Stele",
     category: "Biblical Discoveries",
@@ -296,18 +263,6 @@ export const ARCHAEOLOGICAL_FINDS_DATA: ArchaeologicalFind[] = [
     description: "An ancient clay cylinder inscribed in Akkadian cuneiform by Cyrus the Great of Persia. It describes his conquest of Babylon and his policy of repatriating displaced peoples and restoring their temples, which directly corroborates the Biblical decree in the Book of Ezra allowing the Jews to return and rebuild Jerusalem.",
     source: "British Museum",
     images: ["https://upload.wikimedia.org/wikipedia/commons/e/e5/Cyrus_Cylinder_front.jpg"]
-  },
-  {
-    id: "archaeology-ketef-hinnom",
-    name: "Ketef Hinnom Silver Scrolls",
-    category: "Biblical Discoveries",
-    type: "Point",
-    coordinates: { lng: 35.2267, lat: 31.7686 }, // Jerusalem, Israel
-    date: -600,
-    displayDate: "c. 600 BC (Found 1979 AD)",
-    description: "Two tiny rolled silver scrolls discovered in a tomb chamber at Ketef Hinnom. Once unrolled and deciphered using advanced imaging, they were found to contain the Priestly Blessing from Numbers 6:24-26. They are the oldest surviving fragments of a biblical text ever discovered, predating the Dead Sea Scrolls by 300+ years.",
-    source: "Israel Museum, Jerusalem",
-    images: ["https://upload.wikimedia.org/wikipedia/commons/7/70/KetefHinom.jpg"]
   },
   {
     id: "archaeology-pilate-stone",
@@ -349,6 +304,7 @@ export const ARCHAEOLOGICAL_FINDS_DATA: ArchaeologicalFind[] = [
     id: "archaeology-house-of-peter",
     name: "House of Peter at Capernaum",
     category: "Biblical Discoveries",
+    categories: ["Biblical Discoveries", "Religion"],
     type: "Point",
     coordinates: { lng: 35.5752, lat: 32.8812 }, // Capernaum, Israel
     date: 50,
@@ -819,6 +775,7 @@ export const ARCHAEOLOGICAL_FINDS_DATA: ArchaeologicalFind[] = [
     id: "archaeology-choquequirao",
     name: "Choquequirao Citadel - Cusco Region, Peru",
     category: "Archaeological Finds",
+    categories: ["Archaeological Finds", "Old World Structures"],
     type: "Point",
     coordinates: { lng: -72.8732, lat: -13.3950 },
     date: 1535,
@@ -838,18 +795,6 @@ export const ARCHAEOLOGICAL_FINDS_DATA: ArchaeologicalFind[] = [
     description: "The Guanches were the indigenous berber-descended inhabitants of the Canary Islands who built stepped rectangular lava stone pyramids at Guímar and practiced elaborate mummification. Spanish chroniclers described them as tall, red-haired, blue-eyed islanders with unique oral traditions.",
     source: "Ethnographic Park Pyramids of Guímar",
     images: ["https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Pyramids_of_Guimar_Tenerife.jpg/500px-Pyramids_of_Guimar_Tenerife.jpg"]
-  },
-  {
-    id: "archaeology-lanse-aux-meadows",
-    name: "L'Anse aux Meadows Viking Settlement - Newfoundland, Canada",
-    category: "Archaeological Finds",
-    type: "Point",
-    coordinates: { lng: -55.5342, lat: 51.5956 },
-    date: 1000,
-    displayDate: "c. 1000 AD",
-    description: "The confirmed Norse settlement site in North America established around 1000 AD by Leif Erikson. Excavations unearthed sod-walled longhouses, a smithy, timber workshops, and iron rivets, confirming European presence in the Americas nearly 500 years before Columbus.",
-    source: "Parks Canada & UNESCO",
-    images: ["https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/L%27Anse_aux_Meadows_Reconstruction_1.jpg/500px-L%27Anse_aux_Meadows_Reconstruction_1.jpg"]
   },
   {
     id: "archaeology-kensington-runestone",
@@ -951,18 +896,6 @@ export const ARCHAEOLOGICAL_FINDS_DATA: ArchaeologicalFind[] = [
     images: ["https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Lusitania_sinking.jpg/500px-Lusitania_sinking.jpg"]
   },
   {
-    id: "archaeology-dealey-plaza",
-    name: "Dealey Plaza JFK Site - Dallas, Texas, USA",
-    category: "Archaeological Finds",
-    type: "Point",
-    coordinates: { lng: -96.8083, lat: 32.7786 },
-    date: 1963,
-    displayDate: "November 22, 1963",
-    description: "The site of the assassination of US President John F. Kennedy on November 22, 1963. Encompassing the Texas School Book Depository, the Grassy Knoll, and the Triple Underpass, it remains the focal point of modern historical debate.",
-    source: "The Sixth Floor Museum at Dealey Plaza",
-    images: ["https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Dealey_Plaza_Dallas_Texas.jpg/500px-Dealey_Plaza_Dallas_Texas.jpg"]
-  },
-  {
     id: "archaeology-ales-stenar",
     name: "Ale's Stones (Ales Stenar) - Kåseberga, Sweden",
     category: "Megaliths / Structures",
@@ -990,6 +923,7 @@ export const ARCHAEOLOGICAL_FINDS_DATA: ArchaeologicalFind[] = [
     id: "archaeology-kuelap",
     name: "Kuélap Fortress of the Chachapoya - Amazonas, Peru",
     category: "Megaliths / Structures",
+    categories: ["Megaliths / Structures", "Old World Structures"],
     type: "Point",
     coordinates: { lng: -77.9271134, lat: -6.426295 },
     date: 500,
@@ -1014,6 +948,7 @@ export const ARCHAEOLOGICAL_FINDS_DATA: ArchaeologicalFind[] = [
     id: "archaeology-tlos",
     name: "Tlos 'Melted' Acropolis - Lycia, Türkiye",
     category: "Megaliths / Structures",
+    categories: ["Megaliths / Structures", "Myths / Legends"],
     type: "Point",
     coordinates: { lng: 29.42079444, lat: 36.55253611 },
     date: -2000,
@@ -1026,6 +961,7 @@ export const ARCHAEOLOGICAL_FINDS_DATA: ArchaeologicalFind[] = [
     id: "archaeology-dara",
     name: "Dara-Anastasiupolis Rock-Cut City - Mardin, Türkiye",
     category: "Megaliths / Structures",
+    categories: ["Megaliths / Structures", "Old World Structures"],
     type: "Point",
     coordinates: { lng: 40.94111111, lat: 37.17777778 },
     date: 505,
@@ -1038,6 +974,7 @@ export const ARCHAEOLOGICAL_FINDS_DATA: ArchaeologicalFind[] = [
     id: "archaeology-hejin-fortress",
     name: "Hejin 'Melted' Fortress Ruins - Shanxi, China",
     category: "Megaliths / Structures",
+    categories: ["Megaliths / Structures", "Old World Structures"],
     type: "Point",
     coordinates: { lng: 110.7114, lat: 35.5967 },
     date: -1000,
@@ -1110,6 +1047,7 @@ export const ARCHAEOLOGICAL_FINDS_DATA: ArchaeologicalFind[] = [
     id: "archaeology-vishaps",
     name: "Armenian Vishaps (Dragon Stones) - Geghama Mountains, Armenia",
     category: "Megaliths / Structures",
+    categories: ["Megaliths / Structures", "Myths / Legends"],
     type: "Point",
     coordinates: { lng: 44.75, lat: 40.275 },
     date: -2000,
@@ -1218,6 +1156,7 @@ export const ARCHAEOLOGICAL_FINDS_DATA: ArchaeologicalFind[] = [
     id: "archaeology-giants-tomb-san-cosimo",
     name: "Giants' Tomb of San Cosimo - Gonnosfanadiga, Sardinia",
     category: "Megaliths / Structures",
+    categories: ["Megaliths / Structures", "Giants & Nephilim"],
     type: "Point",
     coordinates: { lng: 8.6472, lat: 39.4886 },
     date: -1400,
@@ -1242,6 +1181,7 @@ export const ARCHAEOLOGICAL_FINDS_DATA: ArchaeologicalFind[] = [
     id: "archaeology-ark-of-bukhara",
     name: "Ark of Bukhara Citadel - Bukhara, Uzbekistan",
     category: "Megaliths / Structures",
+    categories: ["Megaliths / Structures", "Old World Structures"],
     type: "Point",
     coordinates: { lng: 64.41027778, lat: 39.77777778 },
     date: 500,
@@ -1254,6 +1194,7 @@ export const ARCHAEOLOGICAL_FINDS_DATA: ArchaeologicalFind[] = [
     id: "archaeology-yediler-monastery",
     name: "Yediler Monastery Ruins - Lake Bafa, Türkiye",
     category: "Archaeological Finds",
+    categories: ["Archaeological Finds", "Religion"],
     type: "Point",
     coordinates: { lng: 27.41666667, lat: 37.5 },
     date: 800,
@@ -1266,6 +1207,7 @@ export const ARCHAEOLOGICAL_FINDS_DATA: ArchaeologicalFind[] = [
     id: "archaeology-sumela-monastery",
     name: "Sümela Monastery - Trabzon, Türkiye",
     category: "Megaliths / Structures",
+    categories: ["Megaliths / Structures", "Religion"],
     type: "Point",
     coordinates: { lng: 39.65833333, lat: 40.69 },
     date: 386,
@@ -1278,6 +1220,7 @@ export const ARCHAEOLOGICAL_FINDS_DATA: ArchaeologicalFind[] = [
     id: "archaeology-agia-sofia-cave-kythira",
     name: "Agia Sofia Cave Church - Kythira, Greece",
     category: "Archaeological Finds",
+    categories: ["Archaeological Finds", "Religion"],
     type: "Point",
     coordinates: { lng: 22.9975, lat: 36.2575 },
     date: 1250,
@@ -1494,6 +1437,7 @@ export const ARCHAEOLOGICAL_FINDS_DATA: ArchaeologicalFind[] = [
     id: "archaeology-gogmagog",
     name: "Gogmagog & the Giants of Albion - Plymouth Hoe, England",
     category: "Giants & Nephilim",
+    categories: ["Giants & Nephilim", "Myths / Legends"],
     type: "Point",
     coordinates: { lng: -4.142, lat: 50.364 },
     date: -1100,
@@ -1506,6 +1450,7 @@ export const ARCHAEOLOGICAL_FINDS_DATA: ArchaeologicalFind[] = [
     id: "archaeology-antaeus-tangier",
     name: "Antaeus, Giant of Libya - Tangier, Morocco",
     category: "Giants & Nephilim",
+    categories: ["Giants & Nephilim", "Myths / Legends"],
     type: "Point",
     coordinates: { lng: -5.81, lat: 35.78 },
     date: -1000,
@@ -1542,6 +1487,7 @@ export const ARCHAEOLOGICAL_FINDS_DATA: ArchaeologicalFind[] = [
     id: "archaeology-jentilak-aralar",
     name: "The Jentilak, Basque Giants of the Dolmens - Aralar Range, Basque Country",
     category: "Giants & Nephilim",
+    categories: ["Giants & Nephilim", "Megaliths / Structures"],
     type: "Point",
     coordinates: { lng: -2.0, lat: 43.0 },
     date: -3000,
@@ -1614,6 +1560,7 @@ export const ARCHAEOLOGICAL_FINDS_DATA: ArchaeologicalFind[] = [
     id: "hebrew-america-bat-creek-stone",
     name: "The Bat Creek Stone: Paleo-Hebrew in a Cherokee Mound - Loudon County, Tennessee",
     category: "Archaeological Finds",
+    categories: ["Archaeological Finds", "Burial Mounds"],
     type: "Point",
     coordinates: { lng: -84.37, lat: 35.6 },
     date: 100,
@@ -1662,6 +1609,7 @@ export const ARCHAEOLOGICAL_FINDS_DATA: ArchaeologicalFind[] = [
     id: "america-dighton-rock",
     name: "Dighton Rock - Taunton River, Berkley, Massachusetts",
     category: "Archaeological Finds",
+    categories: ["Archaeological Finds", "Rock Art & Cave Paintings"],
     type: "Point",
     coordinates: { lng: -71.1, lat: 41.81 },
     date: 1680,

@@ -149,10 +149,11 @@ const chunk_0: any[] = [  {
     parentId: 'old-world-structures',
     secondaryParentIds: ['hauntings-br'],
     name: 'Bran Castle (Dracula\'s Castle)',
-    description: 'Perched dramatically on a steep cliff in the Carpathian Mountains, Bran Castle is a famous medieval fortress completed in 1388, widely associated with Dracula legend and Vlad the Impaler.',
+    description: 'Built by the Saxons of Kronstadt between 1377 and 1388 under a charter from King Louis I of Hungary, Bran Castle commands a cliffside pass between Transylvania and Wallachia. It is sold to the world as Dracula\'s Castle through its loose association with Vlad the Impaler and Bram Stoker\'s novel. Paranormal investigators report disembodied voices, unexplained drafts and heavy footsteps in its secret stone passages.',
     layer: 'Old World Structures',
     mapFeatureId: 'anomaly-Ghosts---Hauntings-12',
-    images: ['https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Castelul_Bran2.jpg/500px-Castelul_Bran2.jpg']
+    sources: ['National Museum of Bran', 'Regional Folklore & Paranormal Archives', 'Society for Psychical Research'],
+    images: ['https://www.youtube.com/watch?v=YVGwnroncDY', 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Castelul_Bran2.jpg/500px-Castelul_Bran2.jpg', 'https://upload.wikimedia.org/wikipedia/commons/d/df/Castelul_Bran.jpg']
   },  {
     id: 'structure-neuschwanstein-node',
     parentId: 'old-world-structures',
@@ -9079,7 +9080,7 @@ const chunk_1: any[] = [  {
   },  {
     id: 'ohyah',
     images: ['https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Qumran.jpeg/1280px-Qumran.jpeg'],
-    relatedIds: ['archaeology-dead-sea-scrolls', 'book-of-giants'],
+    relatedIds: ['codex-dead-sea-scrolls', 'book-of-giants'],
     parentId: 'nephilim-br',
     subLabel: 'Possible Nephilim Bloodline',
     name: 'Ohyah',
@@ -9977,21 +9978,6 @@ const chunk_1: any[] = [  {
     description: 'Archaeological discoveries and artifacts reinforcing or validating biblical historical accounts.',
     layer: 'Biblical Discoveries'
   },  {
-    id: 'archaeology-shroud-of-turin',
-    translations: [
-      { lang: 'Greek', original: 'σινδών', translit: 'sindṓn', meaning: 'fine linen, linen sheet; the burial cloth of Mark 15:46' },
-      { lang: 'Old English', original: 'scrūd', translit: '', meaning: 'garment, clothing (source of \'shroud\')' }
-    ],
-    relatedIds: ['sudarium-of-oviedo'],
-    parentId: 'biblical-discoveries',
-    name: 'The Shroud of Turin',
-    description: 'A length of linen cloth housed in Turin, Italy, bearing the faint double image of a man showing signs of severe physical trauma matching the biblical description of Roman crucifixion. While radiocarbon dating has sparked intense debate, alternative studies argue the linen contains unique pollen and coin prints from 1st-century Judaea.',
-    layer: 'Biblical Discoveries',
-    mapFeatureId: 'archaeology-shroud-of-turin',
-    images: ['https://upload.wikimedia.org/wikipedia/commons/2/23/Turin_shroud_positive_and_negative_displaying_original_color_information_708_x_465_pixels_94_KB.jpg'],
-    sources: ['Archaeological Excavation Reports', 'Historical Geography Database'],
-    bibleVerses: ['And he bought fine linen, and took him down, and wrapped him in the linen, and laid him in a sepulchre which was hewn out of a rock, and rolled a stone unto the door of the sepulchre. — Mark 15:46 (https://www.biblegateway.com/passage/?search=Mark+15%3A46)']
-  },  {
     id: 'archaeology-noahs-ark-ararat',
     translations: [
       { lang: 'Akkadian', original: 'Urarṭu', translit: 'Urartu', meaning: 'the kingdom of Urartu around Lake Van (source of Hebrew ʾĂrārāṭ)' },
@@ -10069,24 +10055,6 @@ const chunk_1: any[] = [  {
     sources: ['Archaeological Excavation Reports', 'Historical Geography Database'],
     bibleVerses: ['Now in the place where he was crucified there was a garden; and in the garden a new sepulchre, wherein was never man yet laid. — John 19:41 (https://www.biblegateway.com/passage/?search=John+19%3A41)']
   },  {
-    id: 'archaeology-dead-sea-scrolls',
-    translations: [
-      { lang: 'Hebrew', original: 'יָם הַמֶּלַח', translit: 'Yām ham-Melaḥ', meaning: 'Sea of Salt (the biblical name of the Dead Sea)' },
-      { lang: 'Hebrew', original: 'מְגִלָּה', translit: 'məḡillāh', meaning: 'scroll (from gālal, to roll)' }
-    ],
-    relatedIds: ['ohyah', 'archaeology-ketef-hinnom', 'bible-book-esther', 'book-of-giants', 'prophecy-isaiah-53-suffering-servant', 'blueprint-herods-temple-model', 'book-of-jubilees'],
-    parentId: 'biblical-discoveries',
-    secondaryParentIds: ['tribe-of-judah'],
-    name: 'The Dead Sea Scrolls',
-    description: 'Ancient Jewish religious manuscripts found in the Qumran Caves near the Dead Sea. They include the oldest surviving manuscripts of entire books of the Hebrew Bible (excluding Esther), biblical commentaries, and sectarian texts, providing unprecedented insight into Second Temple Judaism.',
-    mapFeatureId: 'archaeology-dead-sea-scrolls',
-    layer: 'Biblical Discoveries',
-    sources: ['Archaeological Excavation Reports', 'Historical Geography Database', 'Israel Museum, Jerusalem'],
-    images: ['https://upload.wikimedia.org/wikipedia/commons/a/a6/Dead_Sea_Scrolls.jpg'],
-    bibleVerses: [
-      'The grass withereth, the flower fadeth: but the word of our God shall stand for ever. — Isaiah 40:8 (https://www.biblegateway.com/passage/?search=Isaiah+40%3A8)'
-    ]
-  },  {
     id: 'archaeology-tel-dan-stele',
     translations: [
       { lang: 'Aramaic', original: 'ביתדוד', translit: 'bytdwd', meaning: 'house of David (bêt + Dāwid); the stele\'s phrase' },
@@ -10123,25 +10091,6 @@ const chunk_1: any[] = [  {
     images: ['https://upload.wikimedia.org/wikipedia/commons/e/e5/Cyrus_Cylinder_front.jpg'],
     bibleVerses: [
       'Thus saith Cyrus king of Persia, The Lord God of heaven hath given me all the kingdoms of the earth; and he hath charged me to build him an house at Jerusalem, which is in Judah. — Ezra 1:2 (https://www.biblegateway.com/passage/?search=Ezra+1%3A2)'
-    ]
-  },  {
-    id: 'archaeology-ketef-hinnom',
-    translations: [
-      { lang: 'Hebrew', original: 'כתף הינום', translit: 'Ketef Hinnom', meaning: 'shoulder of Hinnom (kāṯēp̄, shoulder, hillside); the site\'s name' },
-      { lang: 'Hebrew', original: 'גֵּי בֶן־הִנֹּם', translit: 'Gê ḇen-Hinnōm', meaning: 'Valley of the son of Hinnom (source of \'Gehenna\')' },
-      { lang: 'Greek', original: 'Γέεννα', translit: 'Géenna', meaning: 'Gehenna, hell (from the valley\'s name)' }
-    ],
-    relatedIds: ['archaeology-dead-sea-scrolls', 'bible-book-numbers'],
-    parentId: 'biblical-discoveries',
-    secondaryParentIds: ['tribe-of-judah'],
-    name: 'Ketef Hinnom Silver Scrolls',
-    description: 'Two tiny rolled silver scrolls discovered in a tomb chamber at Ketef Hinnom. Once unrolled and deciphered using advanced imaging, they were found to contain the Priestly Blessing from Numbers 6:24-26. They are the oldest surviving fragments of a biblical text ever discovered, predating the Dead Sea Scrolls by 300+ years.',
-    mapFeatureId: 'archaeology-ketef-hinnom',
-    layer: 'Biblical Discoveries',
-    sources: ['Archaeological Excavation Reports', 'Historical Geography Database', 'Israel Museum, Jerusalem'],
-    images: ['https://upload.wikimedia.org/wikipedia/commons/7/70/KetefHinom.jpg'],
-    bibleVerses: [
-      'The Lord bless thee, and keep thee: The Lord make his face shine upon thee, and be gracious unto thee: The Lord lift up his countenance upon thee, and give thee peace. — Numbers 6:24-26 (https://www.biblegateway.com/passage/?search=Numbers+6%3A24-26)'
     ]
   },  {
     id: 'archaeology-pilate-stone',
@@ -18370,15 +18319,6 @@ const chunk_4: any[] = [  {
     images: ['https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Jersey_Devil.svg/1280px-Jersey_Devil.svg.png'],
     sources: ['Regional Cryptid Databases', 'Folklore Society Archives']
   },  {
-    id: 'anomaly-Cryptid-Sightings-24',
-    parentId: 'cryptid-sightings-br',
-    name: 'Flatwoods Monster Encounter',
-    description: 'The Flatwoods "sightings',
-    layer: 'Cryptid Sightings',
-    mapFeatureId: 'anomaly-Cryptid-Sightings-24',
-    images: ['https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Flatwoods_monster.png/1280px-Flatwoods_monster.png'],
-    sources: ['Regional Cryptid Databases', 'Folklore Society Archives']
-  },  {
     id: 'anomaly-Cryptid-Sightings-25',
     parentId: 'cryptid-sightings-br',
     name: 'Abominable Snowman (Yeti) Track Discovery',
@@ -18534,14 +18474,6 @@ const chunk_4: any[] = [  {
     description: 'Reports of a strange, unidentified entity matching descriptions of the legendary \'Chessie (cryptid)\' sighted in \'Chesapeake Bay, Maryland\'. Local authorities and mainstream institutions have historically downplayed or suppressed documentation of the encounter.',
     layer: 'Cryptid Sightings',
     mapFeatureId: 'anomaly-Cryptid-Sightings-42',
-    sources: ['Regional Cryptid Databases', 'Folklore Society Archives']
-  },  {
-    id: 'anomaly-Cryptid-Sightings-43',
-    parentId: 'cryptid-sightings-br',
-    name: 'Kelly-Hopkinsville Goblin Sighting',
-    description: 'Reports of a strange, unidentified entity matching descriptions of the legendary \'Kelly–Hopkinsville encounter\' sighted in \'Kelly, Kentucky\'. Local authorities and mainstream institutions have historically downplayed or suppressed documentation of the encounter.',
-    layer: 'Cryptid Sightings',
-    mapFeatureId: 'anomaly-Cryptid-Sightings-43',
     sources: ['Regional Cryptid Databases', 'Folklore Society Archives']
   },  {
     id: 'anomaly-Cryptid-Sightings-44',
@@ -18702,15 +18634,6 @@ const chunk_4: any[] = [  {
     mapFeatureId: 'anomaly-Cryptid-Sightings-62',
     sources: ['Regional Cryptid Databases', 'Folklore Society Archives']
   },  {
-    id: 'anomaly-Cryptid-Sightings-63',
-    relatedIds: ['alien-sighting-falkville-node'],
-    parentId: 'cryptid-sightings-br',
-    name: 'Falkville Metal Man Sighting',
-    description: 'Reports of a strange, unidentified entity matching descriptions of the legendary \'Falkville Metal Man\' sighted in \'Falkville, Alabama\'. Local authorities and mainstream institutions have historically downplayed or suppressed documentation of the encounter.',
-    layer: 'Cryptid Sightings',
-    mapFeatureId: 'anomaly-Cryptid-Sightings-63',
-    sources: ['Regional Cryptid Databases', 'Folklore Society Archives']
-  },  {
     id: 'anomaly-Cryptid-Sightings-64',
     parentId: 'cryptid-sightings-br',
     name: 'Queensland Tiger Sighting',
@@ -18853,15 +18776,6 @@ const chunk_4: any[] = [  {
     images: ['https://www.youtube.com/watch?v=hIuwNbvEc9A', 'https://upload.wikimedia.org/wikipedia/commons/a/ad/Leap_castle.jpg'],
     sources: ['Regional Folklore & Paranormal Archives', 'Society for Psychical Research']
   },  {
-    id: 'anomaly-Ghosts---Hauntings-12',
-    parentId: 'hauntings-br',
-    name: 'Bran Castle',
-    description: 'Known as Dracula\'s Castle in Transylvania, Romania. This medieval fortress is associated with Vlad the Impaler. Paranormal investigators have recorded disembodied voices, unexplained drafts, and heavy footsteps in the secret stone passages.',
-    layer: 'Ghosts & Hauntings',
-    mapFeatureId: 'anomaly-Ghosts---Hauntings-12',
-    images: ['https://www.youtube.com/watch?v=YVGwnroncDY', 'https://upload.wikimedia.org/wikipedia/commons/d/df/Castelul_Bran.jpg'],
-    sources: ['Regional Folklore & Paranormal Archives', 'Society for Psychical Research']
-  },  {
     id: 'anomaly-Ghosts---Hauntings-13',
     parentId: 'hauntings-br',
     name: 'Casa Loma',
@@ -18996,7 +18910,7 @@ const chunk_4: any[] = [  {
     name: 'Gate of the Sun (Tiwanaku)',
     description: "A massive megalithic stone archway carved from a single block of diorite at Tiwanaku, Bolivia. The intricate carvings of the 'Weeping God' and surrounding calendar symbols lead alternative researchers to claim it represents a dormant interdimensional gateway.",
     layer: 'Portals / Stargates',
-    mapFeatureId: 'anomaly-Portals---Stargates-5',
+    mapFeatureId: 'viracocha-tiwanaku-bolivia',
     images: ['https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Zonnepoort_tiwanaku.jpg/1280px-Zonnepoort_tiwanaku.jpg'],
     sources: ['Wikipedia', 'Esoteric & Paranormal Records']
   },  {
@@ -19376,16 +19290,6 @@ const chunk_4: any[] = [  {
     layer: 'Underworld Entrances',
     mapFeatureId: 'anomaly-Portals---Stargates---Underworld---Hollow-Earth-Entrances-25',
     images: ['https://upload.wikimedia.org/wikipedia/commons/5/59/Pole-south.gif'],
-    sources: ['Ancient Mythology', 'Hollow Earth Theory Literature', 'Lovecraftian Mythos']
-  },  {
-    id: 'anomaly-Portals---Stargates---Underworld---Hollow-Earth-Entrances-26',
-    relatedIds: ['anomaly-National-Parks---Reserves-38', 'agartha-subterranean-realm'],
-    parentId: 'underworld',
-    name: 'Mammoth Cave',
-    description: 'The longest cave system in the world. Deep within its uncharted, thousands-of-miles of passageways, conspiracy theorists claim there are entrances to Agartha—the subterranean empire. Reports of encounters with subterranean reptilian humanoids and lost civilizations have been suppressed by national park authorities.',
-    layer: 'Underworld Entrances',
-    mapFeatureId: 'anomaly-Portals---Stargates---Underworld---Hollow-Earth-Entrances-26',
-    images: ['https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Mammoth_Cave_Rotunda_%28USGS_Lwt02830%29.jpg/1280px-Mammoth_Cave_Rotunda_%28USGS_Lwt02830%29.jpg'],
     sources: ['Ancient Mythology', 'Hollow Earth Theory Literature', 'Lovecraftian Mythos']
   },  {
     id: 'mt-shasta',
@@ -21426,7 +21330,7 @@ const chunk_4: any[] = [  {
     parentId: 'ancient-texts',
     name: 'Epic of Gilgamesh',
     description: 'A Mesopotamian epic poem containing the Sumerian story of the Great Flood survived by Utnapishtim, bearing strong similarities to the Genesis narrative.',
-    relatedIds: ['great-flood', 'noah-fig', 'nimrod-fig', 'enkidu', 'enki', 'ancient-flood-myths', 'skl-gilgamesh', 'codex-library-ashurbanipal', 'archaeology-library-ashurbanipal', 'enuma-elish', 'hell-irkalla-kur', 'sumerian-king-list', 'flood-myth-mesopotamia']
+    relatedIds: ['great-flood', 'noah-fig', 'nimrod-fig', 'enkidu', 'enki', 'ancient-flood-myths', 'skl-gilgamesh', 'codex-library-ashurbanipal', 'enuma-elish', 'hell-irkalla-kur', 'sumerian-king-list', 'flood-myth-mesopotamia']
   },
   {
     id: 'holy-bible',
@@ -21478,7 +21382,7 @@ const chunk_4: any[] = [  {
   },
   {
     id: 'bible-book-numbers',
-    relatedIds: ['archaeology-ketef-hinnom', 'old-testament'],
+    relatedIds: ['ketef-hinnom', 'old-testament'],
     parentId: 'holy-bible',
     images: ['https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Ketef_hinom_scrolls.JPG/500px-Ketef_hinom_scrolls.JPG'],
     name: 'Numbers',
@@ -21610,7 +21514,7 @@ const chunk_4: any[] = [  {
   },
   {
     id: 'bible-book-esther',
-    relatedIds: ['archaeology-dead-sea-scrolls'],
+    relatedIds: ['codex-dead-sea-scrolls'],
     parentId: 'holy-bible',
     images: ['https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Codex_Vaticanus_end_or_Luke.jpg/500px-Codex_Vaticanus_end_or_Luke.jpg'],
     name: 'Esther',
@@ -22144,15 +22048,18 @@ const chunk_4: any[] = [  {
       { lang: 'Hebrew', original: 'יָם הַמֶּלַח', translit: 'Yām ha-Melaḥ', meaning: 'Sea of Salt, the biblical name of the Dead Sea' },
       { lang: 'Hebrew', original: 'מְגִלָּה', translit: 'məḡillāh', meaning: 'scroll (from gālal, to roll)' }
     ],
-    relatedIds: ['holy-bible', 'judaism', 'old-testament'],
+    relatedIds: ['holy-bible', 'judaism', 'old-testament', 'ohyah', 'ketef-hinnom', 'bible-book-esther', 'book-of-giants', 'prophecy-isaiah-53-suffering-servant', 'blueprint-herods-temple-model', 'book-of-jubilees'],
     parentId: 'ancient-texts',
-    secondaryParentIds: ['judaism'],
+    secondaryParentIds: ['judaism', 'biblical-discoveries', 'tribe-of-judah'],
     name: 'The Dead Sea Scrolls',
-    description: 'A collection of ancient Jewish religious manuscripts discovered in the Qumran Caves, containing the oldest surviving copies of biblical books and apocryphal texts.',
+    description: 'Ancient Jewish manuscripts found from 1947 onward in eleven caves near Qumran by the Dead Sea: thousands of fragments of biblical books, apocrypha and sectarian writings dating back to the 3rd century BC. They include the oldest surviving copies of entire books of the Hebrew Bible (every book except Esther) and opened an unprecedented window on Second Temple Judaism.',
     layer: 'Ancient Texts',
     mapFeatureId: 'anomaly-Ancient-Texts-0',
-    images: ['https://upload.wikimedia.org/wikipedia/commons/1/13/1QIsa_b.jpg'],
-    sources: ['Qumran Caves Scrolls Database', 'Israel Museum']
+    images: ['https://upload.wikimedia.org/wikipedia/commons/1/13/1QIsa_b.jpg', 'https://upload.wikimedia.org/wikipedia/commons/a/a6/Dead_Sea_Scrolls.jpg'],
+    sources: ['Qumran Caves Scrolls Database', 'Israel Museum', 'Archaeological Excavation Reports', 'Historical Geography Database', 'Israel Museum, Jerusalem'],
+    bibleVerses: [
+      'The grass withereth, the flower fadeth: but the word of our God shall stand for ever. — Isaiah 40:8 (https://www.biblegateway.com/passage/?search=Isaiah+40%3A8)'
+    ]
   },  {
     id: 'codex-nag-hammadi',
     translations: [
@@ -22171,14 +22078,15 @@ const chunk_4: any[] = [  {
     translations: [
       { lang: 'Akkadian', original: 'Aššur-bāni-apli', translit: '', meaning: 'Ashur is the creator of the heir (Aššur + bānû, creator + aplu, heir, son)' }
     ],
-    relatedIds: ['gilgamesh-text'],
+    relatedIds: ['gilgamesh-text', 'anunnaki', 'prophecy-nineveh-nahum', 'enuma-elish'],
     parentId: 'ancient-texts',
+    secondaryParentIds: ['archaeological-finds-br'],
     name: 'Royal Library of Ashurbanipal',
-    description: 'A vast collection of cuneiform clay tablets from the 7th century BC Nineveh, preserving the Epic of Gilgamesh and ancient Mesopotamian astronomical, historical, and ritual texts.',
+    description: 'More than 30,000 cuneiform clay tablets and fragments gathered by King Ashurbanipal of Assyria in 7th-century BC Nineveh (modern Mosul, Iraq): royal inscriptions, letters, administrative records and literature, including the Epic of Gilgamesh and the Enuma Elish creation myth. Cuneiform, developed by the Sumerians, is one of the earliest writing systems, and these tablets preserve Mesopotamian cosmology and the deeds of the Anunnaki.',
     layer: 'Ancient Texts',
     mapFeatureId: 'anomaly-Ancient-Texts-2',
     images: ['https://upload.wikimedia.org/wikipedia/commons/8/8b/Library_of_Ashurbanipal.jpg'],
-    sources: ['British Museum Nineveh Project']
+    sources: ['British Museum Nineveh Project', 'Library of Ashurbanipal / British Museum', 'Archaeological Field Surveys', 'Historical Chronology Database']
   },  {
     id: 'codex-sinaiticus',
     translations: [
@@ -22295,16 +22203,6 @@ const chunk_4: any[] = [  {
     layer: 'Archaeological Finds',
     mapFeatureId: 'archaeology-olmec-colossal-heads',
     images: ['https://upload.wikimedia.org/wikipedia/commons/3/31/San_Lorenzo_Monument_4_crop.jpg'],
-    sources: ['Archaeological Field Surveys', 'Historical Chronology Database']
-  },  {
-    id: 'archaeology-library-ashurbanipal',
-    relatedIds: ['gilgamesh-text', 'prophecy-nineveh-nahum', 'enuma-elish'],
-    parentId: 'archaeological-finds-br',
-    name: 'Library of Ashurbanipal (Nineveh)',
-    description: 'A collection of over 30,000 clay tablets and fragments containing royal inscriptions, letters, administrative documents, and literary texts. It famously contains the Epic of Gilgamesh, the oldest surviving epic masterpiece of human literature, compiled by King Ashurbanipal of Assyria.',
-    layer: 'Archaeological Finds',
-    mapFeatureId: 'archaeology-library-ashurbanipal',
-    images: ['https://upload.wikimedia.org/wikipedia/commons/8/8b/Library_of_Ashurbanipal.jpg'],
     sources: ['Archaeological Field Surveys', 'Historical Chronology Database']
   },  {
     id: 'archaeology-altamira-cave',
@@ -25422,14 +25320,15 @@ const chunk_5: any[] = [  {
     sources: ['National Park Service Database', 'USGS Geographic Names Information System']
   },  {
     id: 'anomaly-National-Parks---Reserves-38',
-    relatedIds: ['anomaly-Portals---Stargates---Underworld---Hollow-Earth-Entrances-26'],
+    relatedIds: ['agartha-subterranean-realm'],
     parentId: 'national-parks',
+    secondaryParentIds: ['underworld'],
     name: 'Mammoth Cave National Park',
-    description: 'Mammoth Cave National Park is located in central Kentucky and encompasses Mammoth Caves, the largest cave system in the United States. The park covers 52, 830 acres of land.',
+    description: 'Mammoth Cave National Park in central Kentucky protects the longest known cave system in the world, with more than 400 miles of surveyed passages beneath 52,830 acres. Deep in its uncharted passageways, conspiracy theorists place entrances to Agartha, the subterranean empire, and tell of encounters with reptilian humanoids and lost civilizations that park authorities are said to suppress.',
     layer: 'National Parks & Reserves',
     mapFeatureId: 'anomaly-National-Parks---Reserves-38',
     images: ['https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Mammoth_Cave_Rotunda_%28USGS_Lwt02830%29.jpg/1280px-Mammoth_Cave_Rotunda_%28USGS_Lwt02830%29.jpg'],
-    sources: ['National Park Service Database', 'USGS Geographic Names Information System']
+    sources: ['National Park Service Database', 'USGS Geographic Names Information System', 'Ancient Mythology', 'Hollow Earth Theory Literature', 'Lovecraftian Mythos']
   },  {
     id: 'anomaly-National-Parks---Reserves-39',
     parentId: 'national-parks',
@@ -31156,7 +31055,7 @@ export const TERM_TREE_DATA: TermNode[] = [
       { lang: 'Sumerian', original: '𒀭𒀀𒉣𒈾', translit: 'A-nuna-ki', meaning: 'Those of Royal Seed / Descendants of Heaven' }
     ],
     timelineId: 'skl-alulim',
-    relatedIds: ['nephilim-br', 'sumerian-kings', 'babel-evt', 'watchers', 'elohim', 'apkallu-sages', 'enki', 'wormwood', 'ant-people', 'sumerian-civilization', 'anomaly-Ancient-Texts-cuneiform', 'archaeology-ubaid-lizard-figurines', 'nibiru-planet-x', 'deity-anu'],
+    relatedIds: ['nephilim-br', 'sumerian-kings', 'babel-evt', 'watchers', 'elohim', 'apkallu-sages', 'enki', 'wormwood', 'ant-people', 'sumerian-civilization', 'codex-library-ashurbanipal', 'archaeology-ubaid-lizard-figurines', 'nibiru-planet-x', 'deity-anu'],
     sources: ['Sumerian Clay Tablets (Enuma Elis)', 'Alternative Archaeology Texts']
   },  {
     id: 'book-of-giants',
@@ -31165,8 +31064,8 @@ export const TERM_TREE_DATA: TermNode[] = [
     name: 'Book of Giants',
     description: 'An apocryphal Jewish manuscript discovered among the Dead Sea Scrolls in Qumran, expanding on the Book of Enoch by detailing the lives, wars, and prophetic nightmares of the Nephilim giants—such as Ohyah and Hahyah—preceding the Great Flood.',
     timelineId: 'nephilim_era',
-    mapFeatureId: 'archaeology-dead-sea-scrolls',
-    relatedIds: ['samyaza', 'enochian-sites', 'archaeology-dead-sea-scrolls', 'nephilim_era', 'great-flood', 'book-of-enoch', 'ohyah', 'hahyah', 'mahway', 'vatican-archive', 'enoch3-uzza-azza-azael'],
+    mapFeatureId: 'archaeology-book-of-giants-hermon',
+    relatedIds: ['samyaza', 'enochian-sites', 'codex-dead-sea-scrolls', 'nephilim_era', 'great-flood', 'book-of-enoch', 'ohyah', 'hahyah', 'mahway', 'vatican-archive', 'enoch3-uzza-azza-azael'],
     sources: ['Qumran Cave 4 Manuscripts', 'Manichaean Fragments'],
     isApocryphal: true
   },  {
@@ -32393,10 +32292,11 @@ export const TERM_TREE_DATA: TermNode[] = [
   },  {
     id: 'alien-sighting-flatwoods-node',
     parentId: 'alien-sightings-br',
+    secondaryParentIds: ['cryptid-sightings-br'],
     name: 'Flatwoods Monster / Green Monster',
     description: '[UNEXPLAINED / CONTROVERSIAL] A 10-foot entity with a dark spade cowl, glowing eyes, and pleated green torso that hissed and floated toward terrified youths in West Virginia, causing temporary toxic illness.',
     layer: 'Alien Sightings',
-    mapFeatureId: 'alien-sighting-flatwoods-1952',
+    mapFeatureId: 'anomaly-Cryptid-Sightings-24',
     images: [
       'https://images.weserv.nl/?url=https://i.redd.it/ke595k0tg6rf1.jpg',
       'https://images.weserv.nl/?url=https://i.redd.it/ndylmq0tg6rf1.jpg',
@@ -32406,7 +32306,7 @@ export const TERM_TREE_DATA: TermNode[] = [
       'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Flatwoods_monster.png/330px-Flatwoods_monster.png',
       'https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Flatwoods_monster.svg/330px-Flatwoods_monster.svg.png'
     ],
-    sources: ['Braxton County Historical Society / Gray Barker Records']
+    sources: ['Braxton County Historical Society / Gray Barker Records', 'Regional Cryptid Databases', 'Folklore Society Archives']
   },  {
     id: 'alien-sighting-atacama-ata-node',
     relatedIds: ['alien-sighting-nazca-tridactyl-node'],
@@ -32419,19 +32319,19 @@ export const TERM_TREE_DATA: TermNode[] = [
     sources: ['Stanford University Genetics / Genome Research (Nolan et al.)']
   },  {
     id: 'alien-sighting-falkville-node',
-    relatedIds: ['anomaly-Cryptid-Sightings-63'],
     submitterName: "Alien Archivist",
     submitterLink: "https://alienarchivist.substack.com/p/metal-man",
     parentId: 'alien-sightings-br',
+    secondaryParentIds: ['cryptid-sightings-br'],
     name: 'Falkville Metal Man',
     description: '[PROVEN FALSE / HOAX - STAGED TIN-FOIL PRANK] Police Chief Jeff Greenhaw photographed a humanoid figure clad in metallic tin foil with an antenna, which outran his police cruiser at high speed.',
     layer: 'Alien Sightings',
-    mapFeatureId: 'alien-sighting-falkville-metal-man-1973',
+    mapFeatureId: 'anomaly-Cryptid-Sightings-63',
     images: [
       'https://www.youtube.com/watch?v=cphe8d5xnPA',
       'https://images.weserv.nl/?url=https://images.squarespace-cdn.com/content/v1/628ac0bfe2be2849dcbf5996/050dcf76-064c-438f-bae3-c5690ca37f1a/falkville-metal-man.jpg'
     ],
-    sources: ['Falkville Police Records / Jeff Greenhaw Polaroid Files']
+    sources: ['Falkville Police Records / Jeff Greenhaw Polaroid Files', 'Regional Cryptid Databases', 'Folklore Society Archives']
   },  {
     id: 'alien-sighting-travis-walton-node',
     parentId: 'alien-sightings-br',
@@ -43291,12 +43191,13 @@ export const TERM_TREE_DATA: TermNode[] = [
   {
     id: 'anomaly-Alien-Abductions-hopkinsville',
     parentId: 'alien-abductions-br',
+    secondaryParentIds: ['cryptid-sightings-br'],
     name: 'Kelly-Hopkinsville Goblins',
     description: 'The famous 1955 close encounter in Kelly, Kentucky. A family reported three-foot-tall, large-eared, glowing metallic creatures besieging their farmhouse, triggering a major civil and military police response.',
     layer: 'Alien Abductions',
     mapFeatureId: 'anomaly-Alien-Abductions-hopkinsville',
     images: ['https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Hopkinsville_First_Presbyterian.JPG/500px-Hopkinsville_First_Presbyterian.JPG'],
-    sources: ['Sheriff Investigation Logs / Project Blue Book Case File']
+    sources: ['Sheriff Investigation Logs / Project Blue Book Case File', 'Regional Cryptid Databases', 'Folklore Society Archives']
   },
   {
     id: 'anomaly-Myths---Legends-goblins',
@@ -43512,21 +43413,6 @@ export const TERM_TREE_DATA: TermNode[] = [
     sources: ['Vedic Compilations (Rigveda)']
   },
   {
-    id: 'anomaly-Ancient-Texts-cuneiform',
-    translations: [
-      { lang: 'Latin', original: 'cuneus', translit: '', meaning: 'wedge; cuneiform means wedge-shaped (cuneus + forma)' },
-      { lang: 'Akkadian', original: 'Šumeru', translit: '', meaning: 'Sumer, the Akkadian name for the southern land its people called ki-en-gir' }
-    ],
-    relatedIds: ['anunnaki'],
-    parentId: 'ancient-texts',
-    name: 'Sumerian Cuneiform Tablets',
-    description: 'One of the earliest writing systems. Found in Ashurbanipal\'s library, cuneiform clay tablets record Mesopotamian creation myths, deluge accounts, and the histories of the Anunnaki gods.',
-    layer: 'Ancient Texts',
-    mapFeatureId: 'anomaly-Ancient-Texts-cuneiform',
-    images: ['https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Library_of_Ashurbanipal.jpg/500px-Library_of_Ashurbanipal.jpg'],
-    sources: ['Library of Ashurbanipal / British Museum']
-  },
-  {
     id: 'anomaly-Bigfoot-cain-node',
     parentId: 'bigfoot-sightings-br',
     secondaryParentIds: ['cain', 'bigfoot-br'],
@@ -43623,21 +43509,23 @@ export const TERM_TREE_DATA: TermNode[] = [
       { lang: 'Greek', original: 'σινδών', translit: 'sindṓn', meaning: 'fine linen, linen sheet; the burial cloth of Mark 15:46' },
       { lang: 'Old English', original: 'scrūd', translit: '', meaning: 'garment, clothing (source of \'shroud\')' }
     ],
-    relatedIds: ['john_baptist', 'prophecy-isaiah-53-suffering-servant'],
+    relatedIds: ['john_baptist', 'prophecy-isaiah-53-suffering-servant', 'sudarium-of-oviedo'],
     parentId: 'biblical-apocryphal',
+    secondaryParentIds: ['biblical-discoveries'],
     name: 'The Shroud of Turin',
-    description: 'A 14-foot linen cloth housed in the Cathedral of Saint John the Baptist in Turin, Italy, bearing the faint negative image of a crucified man. While a 1988 radiocarbon dating test suggested a medieval origin, sindonologists and alternative researchers dispute the sample\'s integrity. They argue the image could only have been formed by a brief, high-energy burst of vacuum ultraviolet radiation or supernatural energy during the resurrection, which scorched only the topmost fibers of the cloth without leaving pigment.',
+    description: 'A 14-foot linen cloth kept in the Cathedral of Saint John the Baptist in Turin, Italy, bearing the faint negative image of a man with wounds matching the Gospel account of Roman crucifixion. A 1988 radiocarbon test suggested a medieval origin, but sindonologists dispute the sample\'s integrity and point to pollen and apparent coin impressions they trace to 1st-century Judaea. Some argue the image could only have been formed by a brief, high-energy burst of radiation - the resurrection - that scorched only the topmost fibres without leaving pigment.',
     layer: 'Biblical Figures',
     mapFeatureId: 'turin-cathedral-shroud',
     images: ['https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Turin_shroud_positive_and_negative_displaying_original_color_information_708_x_465_pixels_94_KB.jpg/500px-Turin_shroud_positive_and_negative_displaying_original_color_information_708_x_465_pixels_94_KB.jpg'],
-    sources: ['Shroud of Turin Research Project (STURP) Reports', 'The Turin Shroud: Inquest (Ian Wilson)', 'Radiocarbon Dating of the Shroud of Turin (Nature 1989)']
+    sources: ['Shroud of Turin Research Project (STURP) Reports', 'The Turin Shroud: Inquest (Ian Wilson)', 'Radiocarbon Dating of the Shroud of Turin (Nature 1989)', 'Archaeological Excavation Reports', 'Historical Geography Database'],
+    bibleVerses: ['And he bought fine linen, and took him down, and wrapped him in the linen, and laid him in a sepulchre which was hewn out of a rock, and rolled a stone unto the door of the sepulchre. — Mark 15:46 (https://www.biblegateway.com/passage/?search=Mark+15%3A46)']
   }, {
     id: 'sudarium-of-oviedo',
     translations: [
       { lang: 'Latin', original: 'sudarium', translit: '', meaning: 'sweat-cloth, napkin (from sudor, sweat)' },
       { lang: 'Greek', original: 'σουδάριον', translit: 'soudárion', meaning: 'face cloth, napkin (John 20:7; loan from Latin)' }
     ],
-    relatedIds: ['jesus', 'archaeology-shroud-of-turin'],
+    relatedIds: ['jesus', 'shroud-of-turin'],
     parentId: 'biblical-apocryphal',
     name: 'Sudarium of Oviedo',
     description: 'The Sudarium of Oviedo is a bloodstained linen cloth kept in the Cámara Santa of the Cathedral of Oviedo, Spain. It is believed to be the sweat cloth wrapped around the head of Jesus Christ following his crucifixion (John 20:7). Forensic and bloodstain pattern studies have revealed striking correlations with the Shroud of Turin, including identical AB blood type, pollen remnants from Palestine, and matching facial contours. This has fueled alternate theories regarding supernatural resurrection energy and the forgery of carbon-dating results.',
@@ -43921,15 +43809,18 @@ const chunk_bible_sources: TermNode[] = [
       { lang: 'Hebrew', original: 'כֶּתֶף הִנֹּם', translit: 'Keṯef Hinnōm', meaning: 'shoulder (slope) of Hinnom' },
       { lang: 'Hebrew', original: 'גֵּיא בֶן־הִנֹּם', translit: 'Gê ḇen-Hinnōm', meaning: 'valley of the son of Hinnom, source of the Greek Gehenna' }
     ],
-    relatedIds: ['old-testament'],
+    relatedIds: ['old-testament', 'codex-dead-sea-scrolls', 'bible-book-numbers'],
     parentId: 'ancient-texts',
-    secondaryParentIds: ['judaism'],
+    secondaryParentIds: ['judaism', 'biblical-discoveries', 'tribe-of-judah'],
     name: 'Ketef Hinnom Silver Scrolls',
-    description: 'Two tiny rolled silver scrolls discovered in 1979 in a burial cave at Ketef Hinnom, Jerusalem. Dating to the late 7th century BCE, they contain the Priestly Blessing from the Book of Numbers, representing the oldest surviving citations of a biblical text.',
+    description: 'Two tiny rolled silver scrolls found in 1979 in a tomb chamber at Ketef Hinnom, just outside Jerusalem\'s Old City. Dated to the late 7th century BC and unrolled with advanced imaging, they carry the Priestly Blessing of Numbers 6:24-26 - the oldest surviving quotation of a biblical text, older than the Dead Sea Scrolls by roughly four centuries.',
     layer: 'Ancient Texts',
     mapFeatureId: 'anomaly-Ancient-Texts-ketefhinnom',
     images: ['https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/KetefHinom.jpg/500px-KetefHinom.jpg'],
-    sources: ['Israel Museum Archaeologists / Gabriel Barkay Excavations']
+    sources: ['Israel Museum Archaeologists / Gabriel Barkay Excavations', 'Archaeological Excavation Reports', 'Historical Geography Database', 'Israel Museum, Jerusalem'],
+    bibleVerses: [
+      'The Lord bless thee, and keep thee: The Lord make his face shine upon thee, and be gracious unto thee: The Lord lift up his countenance upon thee, and give thee peace. — Numbers 6:24-26 (https://www.biblegateway.com/passage/?search=Numbers+6%3A24-26)'
+    ]
   },
   {
     id: 'vulgate',
@@ -45707,7 +45598,7 @@ const chunk_bible_sources: TermNode[] = [
     layer: 'Biblical Events',
     mapFeatureId: 'prophecy-nineveh-nahum',
     timelineId: 'tl-nineveh-nahum',
-    relatedIds: ['jonah', 'archaeology-library-ashurbanipal', 'evt-fall-samaria'],
+    relatedIds: ['jonah', 'codex-library-ashurbanipal', 'evt-fall-samaria'],
     sources: ['Nahum 1-3; Zephaniah 2:13-15; Xenophon, Anabasis III.4'],
     images: ['https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Fall_of_nineveh.jpg/1280px-Fall_of_nineveh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail']
   },
@@ -45767,7 +45658,7 @@ const chunk_bible_sources: TermNode[] = [
     layer: 'Biblical Events',
     mapFeatureId: 'prophecy-isaiah-53-suffering-servant',
     timelineId: 'tl-isaiah-53-suffering-servant',
-    relatedIds: ['evt-crucifixion', 'isaiah', 'rel-figure-king-david', 'archaeology-dead-sea-scrolls', 'shroud-of-turin', 'prophet-isaiah-node'],
+    relatedIds: ['evt-crucifixion', 'isaiah', 'rel-figure-king-david', 'codex-dead-sea-scrolls', 'shroud-of-turin', 'prophet-isaiah-node'],
     sources: ['Isaiah 52:13-53:12; Psalm 22; John 19:23-37; 1QIsaa'],
     images: ['https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Great_Isaiah_Scroll_Ch53.jpg/1280px-Great_Isaiah_Scroll_Ch53.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail']
   },
@@ -46175,7 +46066,7 @@ const chunk_bible_sources: TermNode[] = [
     name: 'Enuma Elish (Babylonian Creation Epic)',
     description: 'Seven clay tablets from Ashurbanipal\'s library at Nineveh, recited every Babylonian New Year: the sweet-water god Apsu and the salt-water dragon Tiamat spawn the gods; the young gods kill Apsu; Tiamat raises an army of monsters; Marduk slays her, splits her body to make heaven and earth, and creates mankind from the blood of her executed general Kingu to be the gods\' slaves. Liberal scholars claim Genesis copied it; in fact it is the pagan distortion of the original - the same seven-tablet structure, the same waters divided, but with a chaos-dragon in place of the Creator and man as slave instead of image-bearer. Marduk\'s temple was Babylon\'s ziggurat, Etemenanki, the Tower of Babel rebuilt.',
     layer: 'Ancient Texts',
-    relatedIds: ['marduk', 'tiamat-mesopotamian', 'mesopotamian-mythology', 'creation-evt', 'archaeology-library-ashurbanipal', 'gilgamesh-text', 'babel-evt', 'nibiru-planet-x'],
+    relatedIds: ['marduk', 'tiamat-mesopotamian', 'mesopotamian-mythology', 'creation-evt', 'codex-library-ashurbanipal', 'gilgamesh-text', 'babel-evt', 'nibiru-planet-x'],
     sources: ['Enuma Elish tablets I-VII (British Museum K.3473 etc.); Genesis 1; Alexander Heidel, \'The Babylonian Genesis\' (1951)'],
     images: ['https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Chaos_Monster_and_Sun_God.png/1280px-Chaos_Monster_and_Sun_God.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail']
   },
@@ -46631,7 +46522,7 @@ const chunk_bible_sources: TermNode[] = [
     description: 'A 1:50 scale model of Jerusalem in AD 66, just before the revolt - Herod\'s Temple with its 15-storey white-and-gold sanctuary, the Antonia Fortress, Herod\'s palace, the Pool of Bethesda - built in 1966 by the archaeologist Michael Avi-Yonah from Josephus, the Mishnah and the excavations, and now in the Israel Museum beside the Shrine of the Book that houses the Dead Sea Scrolls. This is the city Jesus walked and wept over; the Royal Stoa where the money changers sat is the long colonnade on the south side. The Temple Institute a few miles away has already woven the priestly garments and cast the vessels for the third one.',
     layer: 'Biblical Discoveries',
     mapFeatureId: 'blueprint-herods-temple-model',
-    relatedIds: ['blueprint-solomons-temple', 'herod_great', 'prophecy-temple-destruction-ad70', 'rel-figure-jesus', 'archaeology-dead-sea-scrolls'],
+    relatedIds: ['blueprint-solomons-temple', 'herod_great', 'prophecy-temple-destruction-ad70', 'rel-figure-jesus', 'codex-dead-sea-scrolls'],
     sources: ['Josephus, Wars of the Jews V.5; Mishnah Middot; Israel Museum, Holyland Model (1966, relocated 2006)'],
     images: ['https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Jerusalem_Modell_BW_2.JPG/1280px-Jerusalem_Modell_BW_2.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail']
   },
@@ -48817,7 +48708,7 @@ const chunk_bible_sources: TermNode[] = [
     name: 'Book of Jubilees (The Little Genesis)',
     description: 'Genesis retold by the Angel of the Presence to Moses on Sinai, dated by jubilees of forty-nine years, written around 150 BCE and found in fifteen copies among the Dead Sea Scrolls. It is still canon in the Ethiopian Church and was Scripture at Qumran. Jubilees is where the gaps get filled: the names of the patriarchs\' wives (Enoch\'s is Edna), the Watchers first sent to teach men and only then corrupted, the demons after the Flood led by Mastema, the 364-day calendar, and Abraham\'s war on the idol factory. It explains that the Flood did not end the Nephilim problem; a tenth of the spirits were left to Mastema \'to corrupt and lead astray\'. That tenth is the subject of most of this map.',
     layer: 'Religion',
-    relatedIds: ['book-of-enoch', 'enochian-calendar', 'watchers', 'nephilim-br', 'enoch-wife-edna', 'enoch-family', 'great-flood', 'abraham-fig', 'archaeology-dead-sea-scrolls'],
+    relatedIds: ['book-of-enoch', 'enochian-calendar', 'watchers', 'nephilim-br', 'enoch-wife-edna', 'enoch-family', 'great-flood', 'abraham-fig', 'codex-dead-sea-scrolls'],
     sources: ['Book of Jubilees, trans. R.H. Charles (1902) / O. Wintermute in Charlesworth, OTP vol. 2 / 4Q216-4Q228'],
     images: ['https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Bernhard_Beer_Das_Buch_der_Jubil%C3%A4en_und_sein_Verh%C3%A4ltniss_zu_den_Midraschim_1856.jpg/1280px-Bernhard_Beer_Das_Buch_der_Jubil%C3%A4en_und_sein_Verh%C3%A4ltniss_zu_den_Midraschim_1856.jpg']
   },
@@ -50993,7 +50884,7 @@ const chunk_user_requested_additions_2026: TermNode[] = [
       "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Agartha_and_Shambhala%2C_Land_of_Advanced_Races%2C_Raymond_Bernard.png/500px-Agartha_and_Shambhala%2C_Land_of_Advanced_Races%2C_Raymond_Bernard.png"
     ],
     sources: ["Beasts, Men and Gods (Ferdinand Ossendowski, 1922)","Mission de l'Inde (Saint-Yves d'Alveydre)","The Hollow Earth (Raymond Bernard)"],
-    relatedIds: ['underworld', 'hollow-earth-cosmology', 'alchemy-occult', 'anomaly-Portals---Stargates---Underworld---Hollow-Earth-Entrances-26', 'helena-blavatsky', 'ascended-masters', 'freemason-flat-hollow-earth', 'mels-hole'],
+    relatedIds: ['underworld', 'hollow-earth-cosmology', 'alchemy-occult', 'anomaly-National-Parks---Reserves-38', 'helena-blavatsky', 'ascended-masters', 'freemason-flat-hollow-earth', 'mels-hole'],
   },
   {
     id: "hollow-earth-cosmology",

@@ -438,7 +438,7 @@ export default function CodexPage({
       const loc = TIMELINE_LOCATIONS[activeTermNode.timelineId];
       return {
         layer: loc.category,
-        featureSearchTerm: activeTermNode.timelineId,
+        featureSearchTerm: loc.mapFeatureId || activeTermNode.timelineId,
         fallbackName: activeTermNode.name
       };
     }

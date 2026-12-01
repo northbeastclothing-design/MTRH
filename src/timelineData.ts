@@ -7546,6 +7546,9 @@ export interface TimelineLocation {
   lat: number;
   locationName: string;
   category?: string;
+  // Set when an existing map record represents this item on the map (merged duplicate):
+  // no separate timeline pin is drawn and 'View on map' opens that record instead.
+  mapFeatureId?: string;
 }
 
 export const TIMELINE_LOCATIONS: Record<string, TimelineLocation> = {
@@ -7745,7 +7748,7 @@ export const TIMELINE_LOCATIONS: Record<string, TimelineLocation> = {
   // The Occult Locations
   'nicolas-flamel': { lng: 2.353333, lat: 48.863333, locationName: 'House of Nicolas Flamel (Paris, France)', category: 'The Occult' },
   'evt-flamel-stone': { lng: 2.353333, lat: 48.863333, locationName: 'House of Nicolas Flamel (Paris, France)', category: 'The Occult' },
-  'isaac-newton': { lng: -0.630278, lat: 52.809167, locationName: 'Woolsthorpe Manor (Lincolnshire, England)', category: 'The Occult' },
+  'isaac-newton': { lng: -0.630278, lat: 52.809167, locationName: 'Woolsthorpe Manor (Lincolnshire, England)', category: 'The Occult', mapFeatureId: 'rel-adherent-isaac-newton' },
   'evt-newton-alchemy': { lng: 0.118, lat: 52.205, locationName: 'Trinity College (Cambridge, England)', category: 'The Occult' },
   'evt-newton-emerald-tablet': { lng: -0.630278, lat: 52.809167, locationName: 'Woolsthorpe Manor (Lincolnshire, England)', category: 'The Occult' },
   'evt-golden-dawn-founded': { lng: -0.1278, lat: 51.5074, locationName: 'London, England', category: 'The Occult' },
@@ -7828,7 +7831,7 @@ export const TIMELINE_LOCATIONS: Record<string, TimelineLocation> = {
   'coral-castle-construction': { lng: -80.444305, lat: 25.500556, locationName: 'Coral Castle (Homestead, Florida)', category: 'Megaliths / Structures' },
   'operation-fishbowl': { lng: -169.5292, lat: 16.7375, locationName: 'Johnston Atoll, Pacific Ocean', category: 'Government Conspiracies' },
   'gateway-process': { lng: -78.5085, lat: 38.0293, locationName: 'The Monroe Institute (Faber, Virginia)', category: 'Government Conspiracies' },
-  'kandahar-giant-event': { lng: 65.7372, lat: 31.6289, locationName: 'Kandahar Cave (Kandahar, Afghanistan)', category: 'Government Conspiracies' },
+  'kandahar-giant-event': { lng: 65.7372, lat: 31.6289, locationName: 'Kandahar Cave (Kandahar, Afghanistan)', category: 'Government Conspiracies', mapFeatureId: 'anomaly-Giants-Kandahar-Giant' },
   'ahnenerbe-founded': { lng: 13.4050, lat: 52.5200, locationName: 'Ahnenerbe Headquarters (Berlin, Germany)', category: 'Government Conspiracies' },
   'die-glocke-development': { lng: 16.5011, lat: 50.6278, locationName: 'Wenceslaus Mine (Ludwikowice Kłodzkie, Poland)', category: 'Government Conspiracies' },
   'deep-freeze-expedition': { lng: 0.0, lat: -90.0, locationName: 'Amundsen-Scott South Pole Station (Antarctica)', category: 'Government Conspiracies' },
@@ -7853,8 +7856,8 @@ export const TIMELINE_LOCATIONS: Record<string, TimelineLocation> = {
   'project-gemini-start': { lng: -80.6077, lat: 28.5721, locationName: 'Cape Canaveral Space Force Station (FL)', category: 'NASA / Space' },
   'project-apollo-start': { lng: -80.6077, lat: 28.5721, locationName: 'Kennedy Space Center (Cape Canaveral, FL)', category: 'NASA / Space' },
   'artemis-program-event': { lng: -80.6041, lat: 28.6272, locationName: 'Launch Complex 39B (Cape Canaveral, FL)', category: 'NASA / Space' },
-  'paracas-geoglyphs-event': { lng: -75.1844, lat: -14.5828, locationName: 'Llipata Hillside Geoglyphs (Ica, Peru)', category: 'Archaeological Finds' },
-  'palpa-geoglyphs-event': { lng: -75.1472, lat: -14.5298, locationName: 'Palpa Valley Geoglyphs (Palpa, Peru)', category: 'Archaeological Finds' },
+  'paracas-geoglyphs-event': { lng: -75.1844, lat: -14.5828, locationName: 'Llipata Hillside Geoglyphs (Ica, Peru)', category: 'Archaeological Finds', mapFeatureId: 'anomaly-paracas-geoglyphs' },
+  'palpa-geoglyphs-event': { lng: -75.1472, lat: -14.5298, locationName: 'Palpa Valley Geoglyphs (Palpa, Peru)', category: 'Archaeological Finds', mapFeatureId: 'anomaly-palpa-geoglyphs' },
   'chi-rho-vision-event': { lng: 12.4729, lat: 41.9358, locationName: 'Milvian Bridge (Rome, Italy)', category: 'Religion' },
   'project-sun-streak-event': { lng: -76.7325, lat: 39.1118, locationName: 'Fort Meade (Maryland, USA)', category: 'Government Conspiracies' },
   'plutarch-writing-event': { lng: 22.5011, lat: 38.4824, locationName: 'Sanctuary of Apollo (Delphi, Greece)', category: 'Myths / Legends' },
@@ -7909,7 +7912,7 @@ export const TIMELINE_LOCATIONS: Record<string, TimelineLocation> = {
   'rel-figure-constantine': { lng: 12.4964, lat: 41.9028, locationName: 'Constantine the Great (Associated Location)', category: 'Religion' },
   'rel-adherent-jrr-tolkien': { lng: -1.2577, lat: 51.752, locationName: 'J.R.R. Tolkien (Associated Location)', category: 'Religion' },
   'rel-adherent-mlk-jr': { lng: -84.388, lat: 33.749, locationName: 'Martin Luther King Jr. (Associated Location)', category: 'Religion' },
-  'rel-adherent-isaac-newton': { lng: -0.6272, lat: 52.8093, locationName: 'Isaac Newton (Associated Location)', category: 'Religion' },
+  'rel-adherent-isaac-newton': { lng: -0.6272, lat: 52.8093, locationName: 'Isaac Newton (Associated Location)', category: 'Religion', mapFeatureId: 'rel-adherent-isaac-newton' },
   'rel-adherent-cs-lewis': { lng: -1.2577, lat: 51.752, locationName: 'C.S. Lewis (Associated Location)', category: 'Religion' },
   'rel-adherent-johnny-cash': { lng: -91.2429, lat: 35.2506, locationName: 'Johnny Cash (Associated Location)', category: 'Religion' },
   'rel-adherent-florence-nightingale': { lng: 11.2558, lat: 43.7696, locationName: 'Florence Nightingale (Associated Location)', category: 'Religion' },
@@ -7994,8 +7997,8 @@ export const TIMELINE_LOCATIONS: Record<string, TimelineLocation> = {
   'karahan-tepe-site': { lng: 39.2963, lat: 37.0945, locationName: 'Sanliurfa Province, Turkey', category: 'Archaeological Finds' },
   'apkallu-sages': { lng: 45.9961, lat: 30.8158, locationName: 'Eridu, Iraq', category: 'Ancient Texts' },
   'se-ti-cah-giants': { lng: -118.5264, lat: 40.1697, locationName: 'Lovelock Cave, Nevada', category: 'Giants & Nephilim' },
-  'viracocha-deity': { lng: -68.6784, lat: -16.5548, locationName: 'Tiwanaku, Bolivia', category: 'Ancient Texts' },
-  'voodoo-religion': { lng: -72.3333, lat: 18.5333, locationName: 'Bois Caïman, Haiti', category: 'Religion' },
+  'viracocha-deity': { lng: -68.6784, lat: -16.5548, locationName: 'Tiwanaku, Bolivia', category: 'Ancient Texts', mapFeatureId: 'viracocha-tiwanaku-bolivia' },
+  'voodoo-religion': { lng: -72.3333, lat: 18.5333, locationName: 'Bois Caïman, Haiti', category: 'Religion', mapFeatureId: 'voodoo-altar-haiti' },
   'roman-dodecahedron-artifact': { lng: 5.4648, lat: 50.7811, locationName: 'Tongeren, Belgium', category: 'Archaeological Finds' },
   'hope-diamond-curse': { lng: -77.0260, lat: 38.8913, locationName: 'Smithsonian Museum, Washington D.C.', category: 'The Occult' },
   'ollantaytambo-terraces': { lng: -72.2633, lat: -13.2575, locationName: 'Ollantaytambo, Peru', category: 'Archaeological Finds' },
@@ -8061,19 +8064,19 @@ export const TIMELINE_LOCATIONS: Record<string, TimelineLocation> = {
   'tl-jentilak-aralar': { lng: -2.0, lat: 43.0, locationName: 'Aralar Range, Basque Country', category: 'Giants & Nephilim' },
   'tl-emim-moab': { lng: 35.7, lat: 31.6, locationName: 'Kiriathaim, Jordan', category: 'Giants & Nephilim' },
   'tl-cyclopes-etna': { lng: 15.0, lat: 37.75, locationName: 'Mount Etna, Sicily', category: 'Giants & Nephilim' },
-  'tl-tyre-ezekiel-26': { lng: 35.1939, lat: 33.2705, locationName: 'Tyre, Lebanon', category: 'Biblical Events' },
-  'tl-babylon-isaiah-13': { lng: 44.4208, lat: 32.5422, locationName: 'Babylon, Iraq', category: 'Biblical Events' },
-  'tl-nineveh-nahum': { lng: 43.1528, lat: 36.3594, locationName: 'Mosul, Iraq', category: 'Biblical Events' },
-  'tl-bethlehem-micah-5': { lng: 35.2024, lat: 31.7054, locationName: 'Bethlehem', category: 'Biblical Events' },
-  'tl-cyrus-named-isaiah-45': { lng: 53.1675, lat: 30.1936, locationName: 'Pasargadae, Iran', category: 'Biblical Events' },
-  'tl-daniel-70-weeks': { lng: 35.2345, lat: 31.778, locationName: 'Jerusalem', category: 'Biblical Events' },
-  'tl-isaiah-53-suffering-servant': { lng: 35.2297, lat: 31.7784, locationName: 'Golgotha, Jerusalem', category: 'Biblical Events' },
-  'tl-zechariah-9-triumphal-entry': { lng: 35.2446, lat: 31.7786, locationName: 'Mount of Olives', category: 'Biblical Events' },
-  'tl-thirty-pieces-silver': { lng: 35.2322, lat: 31.7693, locationName: 'Akeldama', category: 'Biblical Events' },
-  'tl-temple-destruction-ad70': { lng: 35.2354, lat: 31.778, locationName: 'Temple Mount, AD 70', category: 'Biblical Events' },
-  'tl-samaria-micah-1': { lng: 35.1894, lat: 32.2764, locationName: 'Sebastia', category: 'Biblical Events' },
-  'tl-edom-obadiah': { lng: 35.4444, lat: 30.3285, locationName: 'Petra, Jordan', category: 'Biblical Events' },
-  'tl-israel-regathered-1948': { lng: 34.7745, lat: 32.063, locationName: 'Tel Aviv, 1948', category: 'Biblical Events' },
+  'tl-tyre-ezekiel-26': { lng: 35.1939, lat: 33.2705, locationName: 'Tyre, Lebanon', category: 'Biblical Events', mapFeatureId: 'prophecy-tyre-ezekiel-26' },
+  'tl-babylon-isaiah-13': { lng: 44.4208, lat: 32.5422, locationName: 'Babylon, Iraq', category: 'Biblical Events', mapFeatureId: 'prophecy-babylon-isaiah-13' },
+  'tl-nineveh-nahum': { lng: 43.1528, lat: 36.3594, locationName: 'Mosul, Iraq', category: 'Biblical Events', mapFeatureId: 'prophecy-nineveh-nahum' },
+  'tl-bethlehem-micah-5': { lng: 35.2024, lat: 31.7054, locationName: 'Bethlehem', category: 'Biblical Events', mapFeatureId: 'prophecy-bethlehem-micah-5' },
+  'tl-cyrus-named-isaiah-45': { lng: 53.1675, lat: 30.1936, locationName: 'Pasargadae, Iran', category: 'Biblical Events', mapFeatureId: 'prophecy-cyrus-named-isaiah-45' },
+  'tl-daniel-70-weeks': { lng: 35.2345, lat: 31.778, locationName: 'Jerusalem', category: 'Biblical Events', mapFeatureId: 'prophecy-daniel-70-weeks' },
+  'tl-isaiah-53-suffering-servant': { lng: 35.2297, lat: 31.7784, locationName: 'Golgotha, Jerusalem', category: 'Biblical Events', mapFeatureId: 'prophecy-isaiah-53-suffering-servant' },
+  'tl-zechariah-9-triumphal-entry': { lng: 35.2446, lat: 31.7786, locationName: 'Mount of Olives', category: 'Biblical Events', mapFeatureId: 'prophecy-zechariah-9-triumphal-entry' },
+  'tl-thirty-pieces-silver': { lng: 35.2322, lat: 31.7693, locationName: 'Akeldama', category: 'Biblical Events', mapFeatureId: 'prophecy-thirty-pieces-silver' },
+  'tl-temple-destruction-ad70': { lng: 35.2354, lat: 31.778, locationName: 'Temple Mount, AD 70', category: 'Biblical Events', mapFeatureId: 'prophecy-temple-destruction-ad70' },
+  'tl-samaria-micah-1': { lng: 35.1894, lat: 32.2764, locationName: 'Sebastia', category: 'Biblical Events', mapFeatureId: 'prophecy-samaria-micah-1' },
+  'tl-edom-obadiah': { lng: 35.4444, lat: 30.3285, locationName: 'Petra, Jordan', category: 'Biblical Events', mapFeatureId: 'prophecy-edom-obadiah' },
+  'tl-israel-regathered-1948': { lng: 34.7745, lat: 32.063, locationName: 'Tel Aviv, 1948', category: 'Biblical Events', mapFeatureId: 'prophecy-israel-regathered-1948' },
   'tl-bible-torah': { lng: 33.9753, lat: 28.5396, locationName: 'Mount Sinai & the Plains of Moab', category: 'Ancient Texts' },
   'tl-bible-joshua': { lng: 35.2897, lat: 32.0556, locationName: 'Shiloh, Israel', category: 'Ancient Texts' },
   'tl-bible-samuel': { lng: 35.2333, lat: 31.8333, locationName: 'Ramah, Israel', category: 'Ancient Texts' },
@@ -8168,7 +8171,7 @@ export const TIMELINE_LOCATIONS: Record<string, TimelineLocation> = {
   'tl-serrania-de-la-lindosa': { lng: -72.78, lat: 2.5, locationName: 'Guaviare, Colombia', category: 'Rock Art & Cave Paintings' },
   'tl-ishmael-3-enoch': { lng: 35.2345, lat: 31.7767, locationName: 'Jerusalem', category: 'Religion' },
   'tl-of-bethlehem': { lng: 35.2024, lat: 31.7054, locationName: 'Bethlehem', category: 'Religion' },
-  'tl-miraculous-birth': { lng: 35.2354, lat: 31.778, locationName: 'Achuzan (Jerusalem)', category: 'Religion' },
+  'tl-miraculous-birth': { lng: 35.2354, lat: 31.778, locationName: 'Achuzan (Jerusalem)', category: 'Religion', mapFeatureId: 'melchizedek-miraculous-birth' },
   'tl-altar-methuselah': { lng: 35.2354, lat: 31.778, locationName: 'Temple Mount, Jerusalem', category: 'Enochian Sites' },
   'tl-second-return': { lng: 35.2354, lat: 31.778, locationName: 'Enoch\'s Thirty-Day Return (2 Enoch 36-38)', category: 'Religion' }
 };

@@ -19,6 +19,10 @@ import { updateClientOgpTags } from './utils/ogp';
 import { TIMELINE_ITEMS, TIMELINE_LOCATIONS, BIBLICAL_TRAVEL_PATHS, Waypoint, TravelPath } from './timelineData';
 import { ARCHAEOLOGICAL_FINDS_DATA } from './archaeologyData';
 import { OLD_WORLD_STRUCTURES_DATA } from './oldWorldStructuresData';
+// Small curated datasets load with the map (not on demand) so their records can be tagged into other layers.
+import { ALIEN_ABDUCTION_DATA } from './alienAbductionData';
+import { ALIEN_SIGHTINGS_DATA } from './alienSightingsData';
+import { CATTLE_MUTILATION_DATA } from './cattleMutilationData';
 import { DATA_CENTERS_DATA } from './dataCentersData';
 import type { TermNode } from './termTreeData';
 import { isVideoUrl, isPdfUrl, getPdfViewerSrcDoc, compressImageToDataUrl, getCombinedAssets, getEmbedUrl, isAudioUrl, MISSING_IMAGE_URL, cleanAndProxyImageUrl } from './utils/media';
@@ -121,18 +125,88 @@ const itemVariants = {
   show: { opacity: 1, x: 0 }
 };
 
+// A map record can be tagged into several layers (e.g. Bran Castle: Ghosts & Hauntings +
+// Old World Structures). It is one record, but while it is selected it behaves as a member of
+// the layer it was opened from (the "layer context"): that layer's colour, icon and sidebar row.
+const getRecordCategories = (f: any): string[] =>
+  Array.isArray(f?.categories) && f.categories.length ? f.categories : (f?.category ? [f.category] : []);
+
+const resolveLayerContext = (f: any, preferred: string | null | undefined, active: Record<string, boolean>): string | null => {
+  const cats = getRecordCategories(f);
+  if (preferred && cats.includes(preferred)) return preferred;
+  return cats.find(c => active[c] !== false) || cats[0] || null;
+};
+
+// Records merged into another record keep working as deep links (?featureId=<old id>).
+// layer = the layer the old record lived in, so the link opens the merged record there.
+const FEATURE_ID_ALIASES: Record<string, { id: string; layer?: string }> = {
+  'structure-bran-castle': { id: 'anomaly-Ghosts---Hauntings-12', layer: 'Old World Structures' },
+  'anomaly-Ancient-Texts-cuneiform': { id: 'anomaly-Ancient-Texts-2', layer: 'Ancient Texts' },
+  'alien-sighting-flatwoods-1952': { id: 'anomaly-Cryptid-Sightings-24', layer: 'Alien Sightings' },
+  'anomaly-Cryptid-Sightings-43': { id: 'anomaly-Alien-Abductions-hopkinsville', layer: 'Cryptid Sightings' },
+  'alien-sighting-falkville-metal-man-1973': { id: 'anomaly-Cryptid-Sightings-63', layer: 'Alien Sightings' },
+  'anomaly-Portals---Stargates---Underworld---Hollow-Earth-Entrances-26': { id: 'anomaly-National-Parks---Reserves-38', layer: 'Underworld Entrances' },
+  'anomaly-Portals---Stargates-5': { id: 'viracocha-tiwanaku-bolivia', layer: 'Portals / Stargates' },
+  'archaeology-dead-sea-scrolls': { id: 'anomaly-Ancient-Texts-0', layer: 'Biblical Discoveries' },
+  'archaeology-dealey-plaza': { id: 'jfk-assassination-site', layer: 'Archaeological Finds' },
+  'archaeology-ketef-hinnom': { id: 'anomaly-Ancient-Texts-ketefhinnom', layer: 'Biblical Discoveries' },
+  'archaeology-lanse-aux-meadows': { id: 'structure-leif-erikson-vinland', layer: 'Archaeological Finds' },
+  'archaeology-library-ashurbanipal': { id: 'anomaly-Ancient-Texts-2', layer: 'Archaeological Finds' },
+  'archaeology-shroud-of-turin': { id: 'turin-cathedral-shroud', layer: 'Biblical Discoveries' },
+  'cave-702': { id: 'anomaly-National-Parks---Reserves-38', layer: 'Cave Systems' },
+  'isaac-newton': { id: 'rel-adherent-isaac-newton', layer: 'The Occult' },
+  'kandahar-giant-event': { id: 'anomaly-Giants-Kandahar-Giant', layer: 'Government Conspiracies' },
+  'palpa-geoglyphs-event': { id: 'anomaly-palpa-geoglyphs', layer: 'Archaeological Finds' },
+  'paracas-geoglyphs-event': { id: 'anomaly-paracas-geoglyphs', layer: 'Archaeological Finds' },
+  'tl-babylon-isaiah-13': { id: 'prophecy-babylon-isaiah-13', layer: 'Biblical Events' },
+  'tl-bethlehem-micah-5': { id: 'prophecy-bethlehem-micah-5', layer: 'Biblical Events' },
+  'tl-cyrus-named-isaiah-45': { id: 'prophecy-cyrus-named-isaiah-45', layer: 'Biblical Events' },
+  'tl-daniel-70-weeks': { id: 'prophecy-daniel-70-weeks', layer: 'Biblical Events' },
+  'tl-edom-obadiah': { id: 'prophecy-edom-obadiah', layer: 'Biblical Events' },
+  'tl-isaiah-53-suffering-servant': { id: 'prophecy-isaiah-53-suffering-servant', layer: 'Biblical Events' },
+  'tl-israel-regathered-1948': { id: 'prophecy-israel-regathered-1948', layer: 'Biblical Events' },
+  'tl-miraculous-birth': { id: 'melchizedek-miraculous-birth', layer: 'Religion' },
+  'tl-nineveh-nahum': { id: 'prophecy-nineveh-nahum', layer: 'Biblical Events' },
+  'tl-samaria-micah-1': { id: 'prophecy-samaria-micah-1', layer: 'Biblical Events' },
+  'tl-temple-destruction-ad70': { id: 'prophecy-temple-destruction-ad70', layer: 'Biblical Events' },
+  'tl-thirty-pieces-silver': { id: 'prophecy-thirty-pieces-silver', layer: 'Biblical Events' },
+  'tl-tyre-ezekiel-26': { id: 'prophecy-tyre-ezekiel-26', layer: 'Biblical Events' },
+  'tl-zechariah-9-triumphal-entry': { id: 'prophecy-zechariah-9-triumphal-entry', layer: 'Biblical Events' },
+  'viracocha-deity': { id: 'viracocha-tiwanaku-bolivia', layer: 'Ancient Texts' },
+  'voodoo-religion': { id: 'voodoo-altar-haiti', layer: 'Religion' },
+};
+
+// Codex nodes folded into another node during the same merges (?termId=<old id>).
+const TERM_ID_ALIASES: Record<string, string> = {
+  'anomaly-Ancient-Texts-cuneiform': 'codex-library-ashurbanipal',
+  'anomaly-Cryptid-Sightings-24': 'alien-sighting-flatwoods-node',
+  'anomaly-Cryptid-Sightings-43': 'anomaly-Alien-Abductions-hopkinsville',
+  'anomaly-Cryptid-Sightings-63': 'alien-sighting-falkville-node',
+  'anomaly-Ghosts---Hauntings-12': 'structure-bran-castle-node',
+  'anomaly-Portals---Stargates---Underworld---Hollow-Earth-Entrances-26': 'anomaly-National-Parks---Reserves-38',
+  'archaeology-dead-sea-scrolls': 'codex-dead-sea-scrolls',
+  'archaeology-ketef-hinnom': 'ketef-hinnom',
+  'archaeology-library-ashurbanipal': 'codex-library-ashurbanipal',
+  'archaeology-shroud-of-turin': 'shroud-of-turin',
+};
+
+// One DOM id per (layer, record) pair, because a multi-layer record is listed once per layer.
+const sidebarItemDomId = (layer: string, id: any) =>
+  `sidebar-item-${String(layer || '').replace(/[^a-zA-Z0-9_-]/g, '_')}-${id}`;
+
 interface SidebarListItemProps {
   loc: any;
+  layerName: string;
   isSelected: boolean;
   pillColor: string;
   isMapDarkMode: boolean;
   theme: any;
-  onItemClick: (loc: any) => void;
+  onItemClick: (loc: any, layerName?: string) => void;
 }
 
-const SidebarListItem = React.memo(({ loc, isSelected, pillColor, isMapDarkMode, theme, onItemClick }: SidebarListItemProps) => {
+const SidebarListItem = React.memo(({ loc, layerName, isSelected, pillColor, isMapDarkMode, theme, onItemClick }: SidebarListItemProps) => {
   const handleClick = () => {
-    onItemClick(loc);
+    onItemClick(loc, layerName);
   };
 
   const localToTitleCase = (str: string) => {
@@ -148,7 +222,7 @@ const SidebarListItem = React.memo(({ loc, isSelected, pillColor, isMapDarkMode,
 
   return (
     <motion.div 
-      id={`sidebar-item-${loc.id}`}
+      id={sidebarItemDomId(layerName, loc.id)}
       variants={itemVariants}
       onClick={handleClick} 
       onMouseEnter={(e) => {
@@ -395,9 +469,9 @@ function App() {
   const [ufoData, setUfoData] = useState<any[]>([]);
   const [missing411Data, setMissing411Data] = useState<any[]>([]);
   const [cavesData, setCavesData] = useState<any[]>([]);
-  const [alienAbductionData, setAlienAbductionData] = useState<any[]>([]);
-  const [alienSightingsData, setAlienSightingsData] = useState<any[]>([]);
-  const [cattleMutilationData, setCattleMutilationData] = useState<any[]>([]);
+  const [alienAbductionData] = useState<any[]>(() => getSafeData(ALIEN_ABDUCTION_DATA));
+  const [alienSightingsData] = useState<any[]>(() => getSafeData(ALIEN_SIGHTINGS_DATA));
+  const [cattleMutilationData] = useState<any[]>(() => getSafeData(CATTLE_MUTILATION_DATA));
   const [vanishedShipsAircraftData, setVanishedShipsAircraftData] = useState<any[]>([]);
   const [savedPasscode, setSavedPasscode] = useState(() => {
     try {
@@ -867,16 +941,7 @@ function App() {
   };
 
   const handleSearchItemSelect = (item: any) => {
-    // Auto-enable the item's layer if it's currently toggled off
-    if (item.categories && item.categories.length > 0) {
-      setActiveLayers(prev => {
-        const updated = { ...prev };
-        item.categories.forEach((cat: string) => {
-          if (updated[cat] === false) updated[cat] = true;
-        });
-        return updated;
-      });
-    }
+    // handleLocationItemClick enables the layer the item will be shown under
     handleLocationItemClick(item);
     setSearchQuery('');
     setGeocodeResults([]);
@@ -937,17 +1002,23 @@ function App() {
     termId: string | null;
     itemId: string | null;
     mapId: string | null;
+    layer: string | null;
   }>({
     featureId: typeof window !== 'undefined' ? new URLSearchParams(window.location.search).get('featureId') : null,
     termId: typeof window !== 'undefined' ? new URLSearchParams(window.location.search).get('termId') : null,
     itemId: typeof window !== 'undefined' ? new URLSearchParams(window.location.search).get('itemId') : null,
-    mapId: typeof window !== 'undefined' ? new URLSearchParams(window.location.search).get('mapId') : null
+    mapId: typeof window !== 'undefined' ? new URLSearchParams(window.location.search).get('mapId') : null,
+    layer: typeof window !== 'undefined' ? new URLSearchParams(window.location.search).get('layer') : null
   });
   const hasProcessedInitialDeepLinkRef = useRef(false);
 
   const [selectedFeature, setSelectedFeature] = useState<any>(null);
   const selectedFeatureRef = useRef<any>(null);
   selectedFeatureRef.current = selectedFeature;
+  // Layer the selected record is being viewed from (see resolveLayerContext).
+  const [selectedLayerContext, setSelectedLayerContext] = useState<string | null>(null);
+  const selectedLayerContextRef = useRef<string | null>(null);
+  selectedLayerContextRef.current = selectedLayerContext;
   const wasHoverTooltipVisibleRef = useRef(false);
   const [focusedCodexTermId, setFocusedCodexTermId] = useState<string | null>(() => {
     try {
@@ -1394,10 +1465,15 @@ function App() {
       } else {
         setCurrentPage('map');
         setIsModeratorOpen(false);
-        const featureId = params.get('featureId');
+        const rawFeatureId = params.get('featureId');
+        const alias = rawFeatureId ? FEATURE_ID_ALIASES[rawFeatureId] : undefined;
+        const featureId = alias ? alias.id : rawFeatureId;
         if (featureId) {
           const matched = combinedPointsAndLinesData.find(item => String(item.id) === featureId);
-          if (matched) setSelectedFeature(matched);
+          if (matched) {
+            setSelectedLayerContext(params.get('layer') || alias?.layer || null);
+            setSelectedFeature(matched);
+          }
         } else {
           setSelectedFeature(null);
         }
@@ -1426,6 +1502,7 @@ function App() {
       params.delete('lng');
       params.delete('zoom');
       params.delete('featureId');
+      params.delete('layer');
     }
 
     if (currentPage === 'timeline' && selectedTimelineItem) {
@@ -1462,16 +1539,30 @@ function App() {
       const params = new URLSearchParams(window.location.search);
       if (selectedFeature) {
         params.set('featureId', String(selectedFeature.id));
+        // Multi-layer records also record which layer they are being viewed from
+        if (getRecordCategories(selectedFeature).length > 1 && selectedLayerContext) {
+          params.set('layer', selectedLayerContext);
+        } else {
+          params.delete('layer');
+        }
       } else if (!initialUrlParamsRef.current.featureId) {
         params.delete('featureId');
+        params.delete('layer');
       }
       const searchStr = params.toString();
       window.history.replaceState(null, '', `/${searchStr ? `?${searchStr}` : ''}`);
     }
-  }, [selectedFeature, currentPage, isModeratorOpen]);
+  }, [selectedFeature, selectedLayerContext, currentPage, isModeratorOpen]);
   
   const [expandedLayers, setExpandedLayers] = useState<Record<string, boolean>>({});
   const [activeLayers, setActiveLayers] = useState<Record<string, boolean>>({});
+  const activeLayersRef = useRef(activeLayers);
+  activeLayersRef.current = activeLayers;
+  // The layer the selected record currently presents as (colour, icon, dossier header, sidebar row).
+  const selectedCategory = useMemo(
+    () => (selectedFeature ? resolveLayerContext(selectedFeature, selectedLayerContext, activeLayers) : null),
+    [selectedFeature, selectedLayerContext, activeLayers]
+  );
   const [visibleCounts, setVisibleCounts] = useState<Record<string, number>>({});
 
   const [activeImageIndex, setActiveImageIndex] = useState(0);
@@ -2318,35 +2409,7 @@ function App() {
         }
       }
 
-      // 4b. Alien Abductions
-      if (activeLayers['Alien Abductions'] && alienAbductionData.length === 0) {
-        try {
-          const module = await import('./alienAbductionData');
-          setAlienAbductionData(getSafeData(module.ALIEN_ABDUCTION_DATA));
-        } catch (err) {
-          console.error("Failed to load alien abductions data:", err);
-        }
-      }
-
-      // 4bb. Alien Sightings
-      if (activeLayers['Alien Sightings'] && alienSightingsData.length === 0) {
-        try {
-          const module = await import('./alienSightingsData');
-          setAlienSightingsData(getSafeData(module.ALIEN_SIGHTINGS_DATA));
-        } catch (err) {
-          console.error("Failed to load alien sightings data:", err);
-        }
-      }
-
-      // 4c. Cattle Mutilations
-      if (activeLayers['Cattle Mutilations'] && cattleMutilationData.length === 0) {
-        try {
-          const module = await import('./cattleMutilationData');
-          setCattleMutilationData(getSafeData(module.CATTLE_MUTILATION_DATA));
-        } catch (err) {
-          console.error("Failed to load cattle mutilation data:", err);
-        }
-      }
+      // 4b-4c. Alien Abductions / Alien Sightings / Cattle Mutilations are statically imported (always present).
 
       // 4e. Vanished Ships / Aircraft
       if (activeLayers['Vanished Ships / Aircraft'] && vanishedShipsAircraftData.length === 0) {
@@ -2414,6 +2477,8 @@ function App() {
           const loc = TIMELINE_LOCATIONS[item.id];
           const override = overrides[String(item.id)];
           if (!loc && (!override || !override.coordinates)) return null;
+          // Shown on the map by an existing (merged) record instead of its own pin
+          if (loc?.mapFeatureId) return null;
           
           // Match with Codex node to pull images (prefer a matching node that actually has images)
           const matchesCodexNode = (node: any) =>
@@ -2634,8 +2699,9 @@ function App() {
   useEffect(() => {
     if (!selectedFeature || currentPage !== 'map') return;
 
-    // 1. Auto-expand the categories this location belongs to in the sidebar
-    const categories = selectedFeature.categories || (selectedFeature.category ? [selectedFeature.category] : []);
+    // 1. Auto-expand the layer this record is being viewed from
+    const ctx = resolveLayerContext(selectedFeature, selectedLayerContextRef.current, activeLayersRef.current);
+    const categories = ctx ? [ctx] : getRecordCategories(selectedFeature);
     if (categories.length > 0) {
       setExpandedLayers(prev => {
         let updated = false;
@@ -2675,24 +2741,26 @@ function App() {
 
     // 3. Scroll to the element after a brief timeout to let DOM updates / animations settle
     const timer = setTimeout(() => {
-      const element = document.getElementById(`sidebar-item-${selectedFeature.id}`);
+      const element = document.getElementById(sidebarItemDomId(categories[0], selectedFeature.id));
       if (element) {
         element.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       }
     }, 150);
 
     return () => clearTimeout(timer);
-  }, [selectedFeature, currentPage]);
+  }, [selectedFeature, selectedLayerContext, currentPage]);
 
-  // Clear selected feature if its layer is toggled off (e.g., via "All off" or manual toggle)
+  // Clear the selection once every layer it belongs to is toggled off; if only the layer it was
+  // opened from is turned off, keep it selected and present it under one of its remaining layers.
   useEffect(() => {
-    if (selectedFeature) {
-      const category = selectedFeature.category || selectedFeature.categories?.[0];
-      if (category && activeLayers[category] === false) {
-        setSelectedFeature(null);
-      }
+    if (!selectedFeature) return;
+    const cats = getRecordCategories(selectedFeature);
+    if (cats.length > 0 && cats.every(c => activeLayers[c] === false)) {
+      setSelectedFeature(null);
+    } else if (selectedLayerContext && activeLayers[selectedLayerContext] === false) {
+      setSelectedLayerContext(cats.find(c => activeLayers[c] !== false) || null);
     }
-  }, [activeLayers, selectedFeature]);
+  }, [activeLayers, selectedFeature, selectedLayerContext]);
 
   useEffect(() => {
     if (!mapboxgl.supported() || !bgMapContainer.current) return;
@@ -2885,7 +2953,7 @@ function App() {
         const matchedRecord = combinedPointsAndLinesData.find(item => String(item.id) === String(clickedId));
         if (matchedRecord) {
           (e as any)._clickHandled = true;
-          handleLocationItemClick(matchedRecord);
+          handleLocationItemClick(matchedRecord, pinFeatures[0].properties?.category);
           return;
         }
       }
@@ -3287,7 +3355,11 @@ function App() {
       features: currentPoints.map(pt => ({
         type: 'Feature',
         geometry: { type: 'Point', coordinates: pt.coordinates },
-        properties: { id: pt.id, category: pt.categories[0], isPeopleGroup: pt.isPeopleGroup || false }
+        properties: {
+          id: pt.id,
+          category: pt.categories.find((c: string) => activeLayers[c] !== false) || pt.categories[0],
+          isPeopleGroup: pt.isPeopleGroup || false
+        }
       }))
     };
 
@@ -3347,7 +3419,7 @@ function App() {
         const clickedId = e.features[0].properties?.id;
         const matchedRecord = combinedDataRef.current.find(item => String(item.id) === String(clickedId));
         if (matchedRecord) {
-          handleLocationItemClick(matchedRecord);
+          handleLocationItemClick(matchedRecord, e.features[0].properties?.category);
         }
       });
 
@@ -3485,7 +3557,7 @@ function App() {
         const clickedId = e.features[0].properties?.id;
         const matchedRecord = combinedDataRef.current.find(item => String(item.id) === String(clickedId));
         if (matchedRecord) {
-          handleLocationItemClick(matchedRecord);
+          handleLocationItemClick(matchedRecord, e.features[0].properties?.category);
         }
       });
 
@@ -3636,7 +3708,7 @@ function App() {
       } catch (err) { console.error(err); }
     });
 
-  }, [visibleData, isStyleLoaded, layerColors, pointsAndLinesData, isMapDarkMode]);
+  }, [visibleData, isStyleLoaded, layerColors, pointsAndLinesData, isMapDarkMode, activeLayers]);
 
   // Synchronize Basemap Layer Visibility and Smooth Zero-Lag WebGL Crossfade (Default, Satellite, LiDAR)
   useEffect(() => {
@@ -3812,20 +3884,14 @@ function App() {
 
   const handleViewOnMap = (timelineItem: any) => {
     setCurrentPage('map');
-    const mapRecord = combinedPointsAndLinesData.find(r => String(r.id) === String(timelineItem.id));
+    const loc = TIMELINE_LOCATIONS[timelineItem.id];
+    const targetId = loc?.mapFeatureId || timelineItem.id;
+    const mapRecord = combinedPointsAndLinesData.find(r => String(r.id) === String(targetId));
     if (mapRecord) {
-      setActiveLayers(prev => ({
-        ...prev,
-        [mapRecord.category]: true
-      }));
-      setExpandedLayers(prev => ({
-        ...prev,
-        [mapRecord.category]: true
-      }));
       setSearchQuery('');
-      // Wait for map display and coordinate mapping
+      // Wait for map display and coordinate mapping; opens in the timeline item's layer
       setTimeout(() => {
-        handleLocationItemClick(mapRecord);
+        handleLocationItemClick(mapRecord, loc?.category);
       }, 50);
     }
   };
@@ -3838,13 +3904,18 @@ function App() {
     }
   };
 
-  const handleLocationItemClick = useCallback((feature: any) => {
+  const handleLocationItemClick = useCallback((feature: any, layerContext?: string | null) => {
     stopMainMapRotation();
     if (!feature || !feature.coordinates) return;
     if (!mapRef.current) {
-      setTimeout(() => handleLocationItemClick(feature), 150);
+      setTimeout(() => handleLocationItemClick(feature, layerContext), 150);
       return;
     }
+
+    // Which layer this record is being opened from. Only that layer is switched on and expanded,
+    // so a record tagged into several layers stays in the layer the user is browsing.
+    const ctx = resolveLayerContext(feature, layerContext ?? null, activeLayersRef.current);
+    setSelectedLayerContext(ctx);
 
     playAudio('pin_click');
 
@@ -3852,7 +3923,7 @@ function App() {
     trackCustomEvent('select_map_pin', {
       pin_id: feature.id || 'unknown',
       pin_name: feature.name || 'unknown',
-      pin_category: feature.categories?.[0] || feature.category || 'unknown'
+      pin_category: ctx || 'unknown'
     });
 
     // Record if hover popup was active to determine click transition style
@@ -3877,31 +3948,10 @@ function App() {
       setIsMobileDrawerExpanded(true);
     }
 
-    // Auto-enable and expand the categories this location belongs to in the sidebar
-    if (feature.categories && Array.isArray(feature.categories)) {
-      setActiveLayers(prev => {
-        const next = { ...prev };
-        feature.categories.forEach((cat: string) => {
-          next[cat] = true;
-        });
-        return next;
-      });
-      setExpandedLayers(prev => {
-        const next = { ...prev };
-        feature.categories.forEach((cat: string) => {
-          next[cat] = true;
-        });
-        return next;
-      });
-    } else if (feature.category) {
-      setActiveLayers(prev => ({
-        ...prev,
-        [feature.category]: true
-      }));
-      setExpandedLayers(prev => ({
-        ...prev,
-        [feature.category]: true
-      }));
+    // Auto-enable and expand the layer this record is being viewed from
+    if (ctx) {
+      setActiveLayers(prev => (prev[ctx] === true ? prev : { ...prev, [ctx]: true }));
+      setExpandedLayers(prev => (prev[ctx] ? prev : { ...prev, [ctx]: true }));
     }
 
     if (feature.type === 'LineString' && Array.isArray(feature.coordinates) && feature.coordinates.length > 0) {
@@ -3958,12 +4008,14 @@ function App() {
     if (hasProcessedInitialDeepLinkRef.current) return;
     if (!isMapLoaded || !combinedPointsAndLinesData || combinedPointsAndLinesData.length === 0) return;
 
-    const featureId = initialUrlParamsRef.current.featureId;
+    const rawFeatureId = initialUrlParamsRef.current.featureId;
+    const alias = rawFeatureId ? FEATURE_ID_ALIASES[rawFeatureId] : undefined;
+    const featureId = alias ? alias.id : rawFeatureId;
     if (featureId) {
       const matched = combinedPointsAndLinesData.find(item => String(item.id) === featureId);
       if (matched) {
         hasProcessedInitialDeepLinkRef.current = true;
-        handleLocationItemClick(matched);
+        handleLocationItemClick(matched, initialUrlParamsRef.current.layer || alias?.layer);
         return;
       }
     } else {
@@ -3973,7 +4025,8 @@ function App() {
 
   // Process initial Codex deep link parameter once combinedCodexNodes updates
   useEffect(() => {
-    const termId = initialUrlParamsRef.current.termId;
+    const rawTermId = initialUrlParamsRef.current.termId;
+    const termId = rawTermId ? (TERM_ID_ALIASES[rawTermId] || rawTermId) : rawTermId;
     if (!termId || selectedCodexNode) return;
     if (combinedCodexNodes && combinedCodexNodes.length > 0) {
       const matched = combinedCodexNodes.find(node => node && node.id && String(node.id) === termId);
@@ -4019,7 +4072,7 @@ function App() {
       }
 
       const coords = selectedFeature.type === 'LineString' ? selectedFeature.coordinates[0] : selectedFeature.coordinates;
-      const category = selectedFeature.categories[0];
+      const category = resolveLayerContext(selectedFeature, selectedLayerContext, activeLayers) || selectedFeature.categories[0];
       const color = layerColors[category] || '#b6a6ff';
       const icon = LAYER_CONFIG[category]?.icon || '/icons/icon-map-pin.svg';
 
@@ -4144,7 +4197,7 @@ function App() {
       selectedMarkerRef.current.remove();
       selectedMarkerRef.current = null;
     }
-  }, [selectedFeature, layerColors, isMapDarkMode]);
+  }, [selectedFeature, selectedLayerContext, activeLayers, layerColors, isMapDarkMode]);
 
   // Synchronize national park area boundary highlight dynamically using queryRenderedFeatures
   useEffect(() => {
@@ -4893,7 +4946,7 @@ function App() {
                               </div>
                             )}
                             {locationsInLayer.map((loc, idx) => {
-                              const isSelected = selectedFeature?.id === loc.id;
+                              const isSelected = selectedFeature?.id === loc.id && selectedCategory === layerName;
                               let showDivider = false;
                               let relInfo: any = null;
 
@@ -4948,7 +5001,7 @@ function App() {
                                     </div>
                                   )}
                                   <div
-                                    onClick={() => handleLocationItemClick(loc)}
+                                    onClick={() => handleLocationItemClick(loc, layerName)}
                                     style={{
                                       padding: '10px 8px',
                                       cursor: 'pointer',
@@ -5262,7 +5315,7 @@ function App() {
         setSearchQuery('');
         if (mapRecord) {
           setTimeout(() => {
-            handleLocationItemClick(mapRecord);
+            handleLocationItemClick(mapRecord, layerName);
           }, 100);
         }
       }
@@ -6439,7 +6492,7 @@ function App() {
                         fontWeight: '400', 
                         padding: '0 12px', 
                         borderRadius: '12px', 
-                        background: layerColors[selectedFeature.categories?.[0]] || '#e5e5e5', 
+                        background: layerColors[selectedCategory || selectedFeature.categories?.[0]] || '#e5e5e5', 
                         border: 'none',
                         color: '#000000',
                         textTransform: 'uppercase',
@@ -6682,9 +6735,12 @@ function App() {
               whileTap={{ scale: 0.95 }}
               whileHover={{ scale: 1.05 }}
               onClick={() => {
-                const shareUrl = `${window.location.origin}/?featureId=${encodeURIComponent(selectedFeature.id)}`;
+                // Multi-layer records carry their layer so the link reopens them in the same layer
+                const layerParam = getRecordCategories(selectedFeature).length > 1 && selectedCategory
+                  ? `&layer=${encodeURIComponent(selectedCategory)}` : '';
+                const shareUrl = `${window.location.origin}/?featureId=${encodeURIComponent(selectedFeature.id)}${layerParam}`;
                 const title = selectedFeature.name || selectedFeature.title || 'MTRH Map Location';
-                const category = selectedFeature.categories?.[0] || selectedFeature.category || '';
+                const category = selectedCategory || selectedFeature.category || '';
                 const imageUrl = selectedFeature.images?.[0]?.url;
                 openShareModal(title, selectedFeature.description || '', shareUrl, category, imageUrl);
               }}
@@ -6913,7 +6969,7 @@ function App() {
           {(() => {
             const travelPath = BIBLICAL_TRAVEL_PATHS[selectedFeature.id];
             if (!travelPath) return null;
-            const categoryColor = layerColors[selectedFeature.categories?.[0]] || '#90C2FF';
+            const categoryColor = layerColors[selectedCategory || selectedFeature.categories?.[0]] || '#90C2FF';
             return (
               <div style={{ marginTop: '24px', borderTop: `1px solid ${theme.borderLight || theme.border}`, paddingTop: '20px' }}>
                 <div style={{ fontFamily: '"Space Mono", monospace', fontWeight: '700', fontSize: '11px', lineHeight: '22px', marginBottom: '12px', letterSpacing: '1px', textTransform: 'uppercase' }}>
@@ -7028,9 +7084,10 @@ function App() {
                   <div 
                     key={fig.id}
                     onClick={() => {
-                      const matchedRecord = combinedPointsAndLinesData.find(item => String(item.id) === String(fig.id));
+                      const figLoc = TIMELINE_LOCATIONS[fig.id];
+                      const matchedRecord = combinedPointsAndLinesData.find(item => String(item.id) === String(figLoc?.mapFeatureId || fig.id));
                       if (matchedRecord) {
-                        handleLocationItemClick(matchedRecord);
+                        handleLocationItemClick(matchedRecord, figLoc?.category);
                       } else {
                         if (fig.coords && mapRef.current) {
                           mapRef.current.flyTo({
@@ -8550,7 +8607,7 @@ function App() {
                                       )}
 
                                       {locationsInLayer.slice(0, maxVisible).map((loc, idx) => {
-                                        const isSelected = selectedFeature?.id === loc.id;
+                                        const isSelected = selectedFeature?.id === loc.id && selectedCategory === layerName;
                                         const pillColor = layerColors[layerName] || '#e5e5e5';
                                         let showDivider = false;
                                         let relInfo: any = null;
@@ -8607,6 +8664,7 @@ function App() {
                                             )}
                                             <SidebarListItem
                                               loc={loc}
+                                              layerName={layerName}
                                               isSelected={isSelected}
                                               pillColor={pillColor}
                                               isMapDarkMode={isMapDarkMode}
@@ -8802,7 +8860,7 @@ function App() {
                       <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                         <div style={{ width: '30px', height: '30px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                           <img 
-                            src={getCategoryIcon(selectedFeature.categories?.[0] || '')} 
+                            src={getCategoryIcon(selectedCategory || selectedFeature.categories?.[0] || '')} 
                             onError={(e) => { e.currentTarget.src = '/icons/icon-map-pin.svg'; }}
                             style={{ width: '30px', height: '30px' }} 
                             alt="layer-icon" 
@@ -8814,7 +8872,7 @@ function App() {
                           letterSpacing: '1px', 
                           fontFamily: '"Space Mono", monospace' 
                         }}>
-                          {toTitleCase(selectedFeature.categories?.[0] || 'DOSSIER')}
+                          {toTitleCase(selectedCategory || selectedFeature.categories?.[0] || 'DOSSIER')}
                         </span>
                       </div>
                   </div>
@@ -9673,7 +9731,7 @@ function App() {
 
                 if (mapRecord) {
                   setTimeout(() => {
-                    handleLocationItemClick(mapRecord);
+                    handleLocationItemClick(mapRecord, layerName);
                   }, 100);
                 }
               }
