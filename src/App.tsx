@@ -26,6 +26,8 @@ import { getSafeData, isValidLngLat, processIncomingRecord, getWarGovReleaseInfo
 import { CATEGORY_DESCRIPTIONS, LAYER_CONFIG, ARCHAEOLOGICAL_LIDAR_OVERLAYS } from './layers';
 import OnboardingTour from './components/OnboardingTour';
 import Lightbox from './components/Lightbox';
+import CodexViewToggle from './components/CodexViewToggle';
+import SlidingPillGroup from './components/SlidingPillGroup';
 import SubmissionForm from './components/SubmissionForm';
 import ModeratorConsole from './components/ModeratorConsole';
 import CommunityNotes from './components/CommunityNotes';
@@ -515,6 +517,7 @@ function App() {
   const [activeWaypointIndex, setActiveWaypointIndex] = useState<number | null>(null);
 
   const [codexSearchQuery, setCodexSearchQuery] = useState('');
+  const [codexViewMode, setCodexViewMode] = useState<'tree' | 'web'>('tree');
   const [timelineSearchQuery, setTimelineSearchQuery] = useState('');
   const [timelineViewStart, setTimelineViewStart] = useState<number>(-10000);
   const [timelineViewEnd, setTimelineViewEnd] = useState<number>(2026);
@@ -7899,46 +7902,31 @@ function App() {
                       transition: isBasemapContentVisible ? 'opacity 0.16s ease' : 'opacity 0.08s ease'
                     }}
                   >
-                    {(['default', 'satellite', 'lidar'] as const).map((mode) => {
-                      const isActive = mapBaseView === mode;
+                    {/* Basemap picker: one coloured pill slides to the selected view */}
+                    <SlidingPillGroup<'default' | 'satellite' | 'lidar'>
+                      ariaLabel="Basemap"
+                      value={mapBaseView}
+                      onSelect={(mode) => {
+                        resetBasemapMenuTimer();
+                        if (mode !== mapBaseView) {
+                          setIsBasemapLoading(true);
+                          setMapBaseView(mode);
+                        }
+                      }}
+                      inactiveFg="rgba(0, 0, 0, 0.75)"
+                      hoverFg="#000000"
+                      buttonStyle={{ padding: '0 10px', fontSize: '9.5px', fontWeight: 700, letterSpacing: '0.06em' }}
+                      options={(['default', 'satellite', 'lidar'] as const).map((mode) => {
                       const label = mode === 'default' ? 'DEFAULT' : (mode === 'satellite' ? 'SATELLITE' : 'LiDAR SCAN');
                       const activeColor = mode === 'lidar' ? '#b6a6ff' : (mode === 'satellite' ? '#FF9F63' : '#000000');
                       const dotColor = mode === 'lidar' ? '#b6a6ff' : (mode === 'satellite' ? '#FF9F63' : null);
 
-                      return (
-                        <motion.button
-                          key={mode}
-                          whileHover={{ scale: 1.03 }}
-                          whileTap={{ scale: 0.97 }}
-                          onClick={() => {
-                            resetBasemapMenuTimer();
-                            if (mode !== mapBaseView) {
-                              setIsBasemapLoading(true);
-                              setMapBaseView(mode);
-                            }
-                          }}
-                          style={{
-                            background: isActive ? activeColor : 'transparent',
-                            color: isActive 
-                              ? (mode === 'default' ? '#ffffff' : '#000000')
-                              : 'rgba(0, 0, 0, 0.75)',
-                            border: 'none',
-                            padding: '0 10px',
-                            height: '24px',
-                            borderRadius: '12px',
-                            fontSize: '9.5px',
-                            fontWeight: 700,
-                            cursor: 'pointer',
-                            letterSpacing: '0.06em',
-                            display: 'flex',
-                            alignItems: 'center',
-                            justifyContent: 'center',
-                            gap: '5px',
-                            transition: 'all 0.2s cubic-bezier(0.16, 1, 0.3, 1)',
-                            whiteSpace: 'nowrap',
-                            boxSizing: 'border-box'
-                          }}
-                        >
+                      return {
+                        value: mode,
+                        activeBg: activeColor,
+                        activeFg: mode === 'default' ? '#ffffff' : '#000000',
+                        render: (isActive: boolean) => (
+                        <>
                           {dotColor && (
                             <span
                               style={{
@@ -7947,7 +7935,8 @@ function App() {
                                 borderRadius: '50%',
                                 background: isActive ? '#000000' : dotColor,
                                 display: 'inline-block',
-                                boxShadow: isActive ? 'none' : `0 0 6px ${dotColor}`
+                                boxShadow: isActive ? 'none' : `0 0 6px ${dotColor}`,
+                                transition: 'background 0.2s ease, box-shadow 0.2s ease'
                               }}
                             />
                           )}
@@ -7967,9 +7956,11 @@ function App() {
                               }}
                             />
                           )}
-                        </motion.button>
-                      );
+                        </>
+                        )
+                      };
                     })}
+                    />
 
                     {/* 3D TERRAIN TOGGLE BUTTON */}
                     <div style={{ width: '1px', height: '14px', background: 'rgba(0, 0, 0, 0.15)', margin: '0 2px' }} />
@@ -9643,6 +9634,8 @@ function App() {
             isMobileDrawerExpanded={isMobileDrawerExpanded}
             searchQuery={codexSearchQuery}
             onSearchQueryChange={setCodexSearchQuery}
+            viewMode={codexViewMode}
+            onViewModeChange={setCodexViewMode}
             db={db}
             onViewOnMap={(layerName, featureSearchTerm, fallbackName) => {
               stopMainMapRotation();
@@ -9903,11 +9896,11 @@ function App() {
 
             {/* Search bar - Codex Page */}
             {currentPage === 'codex' && (
-              <div className="mobile-search-bar-container" style={{ padding: '8px 16px', borderBottom: `1px solid ${theme.border}`, background: theme.bg, flexShrink: 0 }}>
-                <div style={{ position: 'relative', width: '100%' }}>
-                  <input 
-                    type="text" 
-                    placeholder="SEARCH DATABASE..." 
+              <div className="mobile-search-bar-container" style={{ padding: '8px 16px', borderBottom: `1px solid ${theme.border}`, background: theme.bg, flexShrink: 0, display: 'flex', alignItems: 'center', gap: '8px' }}>
+                <div style={{ position: 'relative', flex: 1, minWidth: 0 }}>
+                  <input
+                    type="text"
+                    placeholder="SEARCH DATABASE..."
                     value={codexSearchQuery}
                     onFocus={() => {
                       setShowSearchResults(true);
@@ -9998,6 +9991,17 @@ function App() {
                     )}
                   </AnimatePresence>
                 </div>
+                {/* View changer: TREE (columns) / WEB (word web); same component as the desktop search panel */}
+                <CodexViewToggle
+                  size="large"
+                  value={codexViewMode}
+                  isDark={isMapDarkMode}
+                  onChange={(mode) => {
+                    setCodexViewMode(mode);
+                    setIsMobileDrawerExpanded(false);
+                    trackCustomEvent('codex_view_mode', { mode, surface: 'mobile' });
+                  }}
+                />
               </div>
             )}
 

@@ -14015,10 +14015,10 @@ const chunk_2: any[] = [  {
     sources: ['BFRO (Bigfoot Field Researchers Organization) Database', 'North American Bigfoot Search']
   },  {
     id: 'anomaly-Bigfoot-114',
-    images: ['https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Plattekill%2C_NY%2C_town_hall.jpg/960px-Plattekill%2C_NY%2C_town_hall.jpg'],
+    images: ['https://www.youtube.com/watch?v=pv_5tXVHZpI', 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Plattekill%2C_NY%2C_town_hall.jpg/960px-Plattekill%2C_NY%2C_town_hall.jpg'],
     parentId: 'bigfoot-sightings-br',
-    name: 'Plattekill, New York (May 23 1997)',
-    description: 'Video footage shot at dusk shows a baby bigfoot in the trees.',
+    name: 'New York Baby Footage (Doug Pridgen) - Lembo Lake, Plattekill, New York (May 23 1997)',
+    description: 'Doug Pridgen was filming friends at a concert at a campground near an apple orchard at dusk. On later review the tape appears to show two creatures in the trees behind the crowd, the smaller one swinging from a limb. Known as the New York Baby Footage. Skeptics suggest an escaped monkey or an object in the foreground.',
     layer: 'Bigfoot Sightings',
     mapFeatureId: 'anomaly-Bigfoot-114',
     sources: ['BFRO (Bigfoot Field Researchers Organization) Database', 'North American Bigfoot Search']
@@ -14548,15 +14548,6 @@ const chunk_3: any[] = [  {
     description: 'Squatting creature near roadside at 12:25 am which seemed to be 5 feet tall with white matted hair with oval shaped eyes.',
     layer: 'Bigfoot Sightings',
     mapFeatureId: 'anomaly-Bigfoot-173',
-    sources: ['BFRO (Bigfoot Field Researchers Organization) Database', 'North American Bigfoot Search']
-  },  {
-    id: 'anomaly-Bigfoot-174',
-    images: ['https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Plattekill%2C_NY%2C_town_hall.jpg/960px-Plattekill%2C_NY%2C_town_hall.jpg'],
-    parentId: 'bigfoot-sightings-br',
-    name: 'Plattekill, New York (Summer 1997)',
-    description: 'Doug Pridgen made a video of a concert near an apple orchard. Upon review it seems to be two creatures and the small one is swinging in the tree.',
-    layer: 'Bigfoot Sightings',
-    mapFeatureId: 'anomaly-Bigfoot-174',
     sources: ['BFRO (Bigfoot Field Researchers Organization) Database', 'North American Bigfoot Search']
   },  {
     id: 'anomaly-Bigfoot-175',
@@ -17907,7 +17898,7 @@ const chunk_3: any[] = [  {
     sources: ['BFRO (Bigfoot Field Researchers Organization) Database', 'North American Bigfoot Search']
   },  {
     id: 'anomaly-Bigfoot-982',
-    relatedIds: ['anomaly-Bigfoot-memorial-day-1996'],
+    relatedIds: ['anomaly-Bigfoot-memorial-day-1996', 'anomaly-Bigfoot-usfs-mill-creek-tracks-1982'],
     parentId: 'bigfoot-sightings-br',
     name: 'Paul Freeman Footage - Blue Mountains, Washington (1994)',
     description: 'Captured by former U.S. Forest Service patrolman Paul Freeman near Walla Walla, Washington, this video depicts a large, dark, shaggy figure walking through the dense forest brush. Freeman was a dedicated tracker who also collected numerous plaster casts of footprints.',
@@ -44843,7 +44834,7 @@ const chunk_bible_sources: TermNode[] = [
     description: 'Filmed in 2001 and released in 2006, the Hoffman footage follows a dark, heavy figure moving through brush at close range with an arm swing and body mass that are difficult to fake with a costume. It splits researchers who otherwise agree: some call it the strongest clip since Patterson-Gimlin, others a man in a suit. The filming location has never been disclosed, which is why it is catalogued here as a case rather than a pin.',
     layer: 'Bigfoot Sightings',
     sources: ['Harley Hoffman Footage (2006 release) / Bugimus analysis'],
-    images: ['https://x.com/i/status/2101321698553540752', 'https://pbs.twimg.com/amplify_video_thumb/2101321603208675329/img/KgbNtxKWp77EvcCG.jpg']
+    images: ['https://www.youtube.com/watch?v=ws1T3FcCey4', 'https://www.youtube.com/watch?v=AWwkYxML-4Q', 'https://x.com/i/status/2101321698553540752', 'https://pbs.twimg.com/amplify_video_thumb/2101321603208675329/img/KgbNtxKWp77EvcCG.jpg']
   },
   {
     id: 'anomaly-Cryptid-Sightings-green-children-woolpit',
@@ -48109,7 +48100,156 @@ const chunk_bible_sources: TermNode[] = [
     mapFeatureId: 'anomaly-Bigfoot-memorial-day-1996',
     relatedIds: ['anomaly-Bigfoot-982', 'anomaly-Bigfoot-985', 'anomaly-Bigfoot-983'],
     sources: ['\'World\'s Greatest Hoaxes: Secrets Finally Revealed\' (Fox, 1998) segment; Jeff Meldrum, \'Sasquatch: Legend Meets Science\' (2006); BFRO Okanogan County reports'],
-    images: ['https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Chopaka_Lake.jpg/1280px-Chopaka_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail']
+    images: ['https://www.youtube.com/watch?v=q6dLXog-gZc', 'https://www.youtube.com/watch?v=QdqhxLQcT7U', 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Chopaka_Lake.jpg/1280px-Chopaka_Lake.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail']
+  },
+  {
+    id: 'anomaly-Bigfoot-playmate-redwoods-1995',
+    parentId: 'bigfoot-sightings-br',
+    name: 'Redwoods "Playmate" Video - Jedediah Smith Redwoods State Park, California (1995)',
+    description: 'On the night of August 28, 1995, a Waterland Productions crew led by Craig Miller, travelling in an RV with Playboy Playmate Anna-Marie Goddard, filmed a tall, dark, long-armed figure crossing a rain-soaked logging road in the headlights and turning away into the trees. Also called the Miller footage, it is one of the clearest night-time clips on record and has never been conclusively explained or shown to be staged.',
+    layer: 'Bigfoot Sightings',
+    mapFeatureId: 'anomaly-Bigfoot-playmate-redwoods-1995',
+    relatedIds: ['anomaly-Bigfoot-981'],
+    sources: ['YouTube', 'BFRO'],
+    images: ['https://www.youtube.com/watch?v=LIyvO-uiXEI', 'https://www.youtube.com/watch?v=JAj_Bvn10C0']
+  },
+  {
+    id: 'anomaly-Bigfoot-manitoba-norway-house-2005',
+    parentId: 'bigfoot-sightings-br',
+    name: 'Manitoba Bigfoot (Bobby Clarke Footage) - Nelson River, Norway House, Manitoba (2005)',
+    description: 'On April 16, 2005, ferry operator Bobby Clarke filmed a tall, dark figure walking along the far bank of the Nelson River near Norway House Cree Nation. The roughly two-and-a-half-minute tape made international news and was licensed to the U.S. programme A Current Affair. The figure is distant and the image soft, but its apparent size against the shoreline brush is what drew attention.',
+    layer: 'Bigfoot Sightings',
+    mapFeatureId: 'anomaly-Bigfoot-manitoba-norway-house-2005',
+    sources: ['YouTube', 'CBC News'],
+    images: ['https://www.youtube.com/watch?v=PQxlwzWOXFE', 'https://www.youtube.com/watch?v=zilnZD6JvEQ']
+  },
+  {
+    id: 'anomaly-Bigfoot-squeaky-thermal-2009',
+    parentId: 'bigfoot-sightings-br',
+    name: '"Squeaky" Thermal Footage (Mike Greene) - Uwharrie National Forest, North Carolina (2009)',
+    description: 'In April 2009 BFRO investigator Mike Greene left a candy bar on a stump at a Uwharrie campsite and left a thermal imager running. The recording shows a large, upright heat signature approach, crouch, take the bait and withdraw. It is widely regarded as the first clear thermal video of a possible sasquatch.',
+    layer: 'Bigfoot Sightings',
+    mapFeatureId: 'anomaly-Bigfoot-squeaky-thermal-2009',
+    relatedIds: ['anomaly-Bigfoot-brown-thermal-2012'],
+    sources: ['YouTube', 'BFRO (Matt Moneymaker)'],
+    images: ['https://www.youtube.com/watch?v=SrrOE8F23ss', 'https://www.youtube.com/watch?v=uihtBi88qOU']
+  },
+  {
+    id: 'anomaly-Bigfoot-brown-thermal-2012',
+    parentId: 'bigfoot-sightings-br',
+    name: 'Brown Thermal Footage - Torreya State Park, Florida (2012)',
+    description: 'In May 2012 Stacy Brown Jr. and his father, camping at Torreya State Park after hearing knocks and movement, recorded a tall bipedal heat signature striding between trees on a thermal camera. The subject\'s height and stride length, measured against the trees on site afterwards, made the short clip one of the most discussed thermal recordings of a possible skunk ape.',
+    layer: 'Bigfoot Sightings',
+    mapFeatureId: 'anomaly-Bigfoot-brown-thermal-2012',
+    relatedIds: ['anomaly-Bigfoot-squeaky-thermal-2009', 'anomaly-Bigfoot-lettuce-lake-2015'],
+    sources: ['YouTube', 'BigfootStacy'],
+    images: ['https://www.youtube.com/watch?v=Q5WwoO5R5ig']
+  },
+  {
+    id: 'anomaly-Bigfoot-mink-creek-idaho-2012',
+    parentId: 'bigfoot-sightings-br',
+    name: 'Mink Creek Footage - West Fork of Mink Creek, Pocatello, Idaho (2012)',
+    description: 'In spring 2012 a group of Pocatello high school students on a class outing filmed a dark upright figure on a ridge above the West Fork of Mink Creek, which then walked out of sight into the trees. The students also reported finding large tracks. The clip was covered by local news and examined on Finding Bigfoot.',
+    layer: 'Bigfoot Sightings',
+    mapFeatureId: 'anomaly-Bigfoot-mink-creek-idaho-2012',
+    sources: ['YouTube', 'local news coverage'],
+    images: ['https://www.youtube.com/watch?v=jg0BJF5mn1Q', 'https://www.youtube.com/watch?v=ZW0RUMUBnkA']
+  },
+  {
+    id: 'anomaly-Bigfoot-mississippi-skunk-ape-2013',
+    parentId: 'bigfoot-sightings-br',
+    name: 'Mississippi Skunk Ape (Josh Highcliff Video) - Swamp near Tunica, Mississippi (2013)',
+    description: 'Posted in October 2013 by a hog hunter using the name Josh Highcliff, this clip shows a massive dark figure crouched at a cypress stump in a swamp west of Tunica, apparently tearing at the wood, before it rises onto two legs and the cameraman runs. One of the most-viewed and most-debated clips of the 2010s; the uploader never came forward further, and opinions split between a real animal and a suit.',
+    layer: 'Bigfoot Sightings',
+    mapFeatureId: 'anomaly-Bigfoot-mississippi-skunk-ape-2013',
+    relatedIds: ['anomaly-Bigfoot-lettuce-lake-2015'],
+    sources: ['YouTube', 'Josh Highcliff'],
+    images: ['https://www.youtube.com/watch?v=xb9YcIlkl_c']
+  },
+  {
+    id: 'anomaly-Bigfoot-tantalus-squamish',
+    parentId: 'bigfoot-sightings-br',
+    name: 'Tantalus Range Sasquatch (Myles Lamont Video) - near Squamish, British Columbia',
+    description: 'Posted in 2014 by Myles Lamont, who said he and friends filmed it on a hike in the Tantalus Range, this video shows a dark upright figure climbing a steep, open snowfield far from any trail, with no visible gear. Lamont said he released it reluctantly and made no claim about what it was; skeptics suggest a lone mountaineer.',
+    layer: 'Bigfoot Sightings',
+    mapFeatureId: 'anomaly-Bigfoot-tantalus-squamish',
+    relatedIds: ['bigfoot-todd-standing'],
+    sources: ['YouTube', 'M Lamont', 'Global News'],
+    images: ['https://www.youtube.com/watch?v=JYz9L_jl-0Q']
+  },
+  {
+    id: 'anomaly-Bigfoot-yellowstone-webcam-2014',
+    parentId: 'bigfoot-sightings-br',
+    name: 'Yellowstone "Bigfoot vs. Buffalo" Webcam Footage - Old Faithful, Yellowstone National Park, Wyoming (2014)',
+    description: 'Captured from the National Park Service\'s Old Faithful webcam in the winter of 2014-15 and posted by Mary Greeley, the recording shows four dark upright figures moving in a line through the snow behind a herd of bison. It went viral after a ThinkerThunker analysis. The park and most skeptics say the figures are people on foot or skis.',
+    layer: 'Bigfoot Sightings',
+    mapFeatureId: 'anomaly-Bigfoot-yellowstone-webcam-2014',
+    sources: ['YouTube', 'Mary Greeley News', 'ThinkerThunker'],
+    images: ['https://www.youtube.com/watch?v=gRHtI3LkDjw', 'https://www.youtube.com/watch?v=QRurxAtiLkM']
+  },
+  {
+    id: 'anomaly-Bigfoot-lettuce-lake-2015',
+    parentId: 'bigfoot-sightings-br',
+    name: 'Lettuce Lake Skunk Ape - Lettuce Lake Park, Tampa, Florida (2015)',
+    description: 'Filmed from a canoe on the Hillsborough River in early 2015, this clip shows a large, dark, upright figure wading through a flooded cypress swamp and pushing aside vegetation. Widely shared as possible skunk ape footage; critics note the distance and the lack of any follow-up from the witness.',
+    layer: 'Bigfoot Sightings',
+    mapFeatureId: 'anomaly-Bigfoot-lettuce-lake-2015',
+    relatedIds: ['anomaly-Bigfoot-mississippi-skunk-ape-2013'],
+    sources: ['YouTube', 'BigfootEvidence'],
+    images: ['https://www.youtube.com/watch?v=xcgHKMbYYNw']
+  },
+  {
+    id: 'anomaly-Bigfoot-cass-river-2021',
+    parentId: 'bigfoot-sightings-br',
+    name: 'Cass River Bigfoot - Juniata Township, Tuscola County, Michigan (2021)',
+    description: 'A few seconds of video, sent to the Rocky Mountain Sasquatch Organization in July 2021 by a man who said his cousin shot it while kayaking, show a large dark figure wading across the Cass River and appearing to carry something in its arms, which the group suggested could be an infant. The clip made national news; many viewers believe it is an angler in waders.',
+    layer: 'Bigfoot Sightings',
+    mapFeatureId: 'anomaly-Bigfoot-cass-river-2021',
+    sources: ['YouTube', 'Rocky Mountain Sasquatch Organization'],
+    images: ['https://www.youtube.com/watch?v=9k3XOnmBkSc']
+  },
+  {
+    id: 'anomaly-Bigfoot-durango-silverton-train-2023',
+    parentId: 'bigfoot-sightings-br',
+    name: 'Durango & Silverton Train Bigfoot - San Juan Mountains, Colorado (2023)',
+    description: 'On October 8, 2023, passengers on the Durango & Silverton Narrow Gauge Railroad, including Shannon and Stetson Parker, saw and filmed a tall, dark, upright figure walking across a hillside and then crouching in the brush as the train passed. The video drew millions of views and national news coverage. No one has claimed responsibility for a hoax, though many suspect a person in a costume.',
+    layer: 'Bigfoot Sightings',
+    mapFeatureId: 'anomaly-Bigfoot-durango-silverton-train-2023',
+    sources: ['YouTube', 'ABC News', '9NEWS'],
+    images: ['https://www.youtube.com/watch?v=hSvtzuG8prU', 'https://www.youtube.com/watch?v=isB0-GSvFzA', 'https://www.youtube.com/watch?v=gkQUE8Xr-cc']
+  },
+  {
+    id: 'anomaly-Bigfoot-usfs-mill-creek-tracks-1982',
+    parentId: 'bigfoot-sightings-br',
+    name: 'Forest Service "Bigfoot" Tracks Investigation - Mill Creek Watershed, Umatilla National Forest (1982)',
+    description: 'Released by the U.S. Forest Service under FOIA in October 2026. A June 18, 1982 memorandum by Umatilla National Forest wildlife biologist Rodney L. Johnson documents an official field investigation, made on June 17, of reported "Bigfoot" tracks in the Low Creek drainage of the closed Mill Creek Watershed. Site A, on the Low Ridge Trail about 1.5 miles above Mill Creek, held six tracks over roughly 25 feet; Site B, beside an elk wallow about 2.75 miles above Mill Creek, held about 18 prints over 40 feet; a third site with about 12 tracks was reported by a watershed rider but not visited. The prints measured about 15 inches long and 6.5 to 7 inches wide, showed skin-ridge "toeprint" detail, and four plaster casts were made. Watershed rider Paul Freeman\'s boot appears beside one track for scale. Johnson concluded the tracks were made by "something other than a 300 pound plus two footed being", listing eight reasons: the four-foot stride never changed with slope, the prints did not sink as deep as the investigators\' own boots, the trackways began and ended abruptly, forest litter looked brushed aside, there was no slippage on steep ground, and some prints appeared to have been "rocked" from side to side. He added that if faked, "someone went to a great deal of trouble and detail." The file also contains a July 28, 1982 memo from U.S. Border Patrol tracker Joel Hardin, who examined the same tracks and called them "a very clever attempt to perpetrate a hoax", man-made with "some type of soft plaster or rubber coated foot." These are the tracks reported days after Paul Freeman\'s June 1982 sighting in the same watershed; see also the Paul Freeman Footage pin (1994). Pin location is approximate.',
+    layer: 'Bigfoot Sightings',
+    mapFeatureId: 'anomaly-Bigfoot-usfs-mill-creek-tracks-1982',
+    relatedIds: ['anomaly-Bigfoot-982'],
+    sources: ['USDA Forest Service FOIA Reading Room - Bigfoot/Sasquatch Records (released October 15, 2026)'],
+    images: ['https://www.fs.usda.gov/sites/default/files/2026-10/June%2018%201982%20Bigfoot%20Tracks%20Investigation%20Umatilla%20NF.pdf']
+  },
+  {
+    id: 'anomaly-Bigfoot-usfs-plains-river-road-tracks-2003',
+    parentId: 'bigfoot-sightings-br',
+    name: 'River Road West Tracks (Clark Fork Valley Press) - Plains, Sanders County, Montana (2003)',
+    description: 'Released by the U.S. Forest Service under FOIA in October 2026: a clipping of the January 15, 2003 Clark Fork Valley Press front-page story "Mysterious tracks discovered near River Road West", kept in agency files. On January 3, 2003, eight-year-old Austin Petersen noticed large prints in fresh snow beside the sawmill shop of 87-year-old Jim Rohweder. Neighbors Dean Petersen, a former Kalispell policeman, and contractor Bob Mesing followed hundreds of prints for about two hours and 100 yards into the woods before they faded on hard, rocky ground. The prints measured 16 1/2 inches long and 8 1/2 inches wide with a heel nearly four inches across, showed toes and an arch, and averaged a five-foot stride. The trackway appeared to come from the direction of Eddy Creek, approach the shop, turn around where a motion light would have come on, and head toward the Clark Fork River; Petersen had been woken by his dog barking at about 3:30 that morning and saw the light on. A large pile of unidentified dung was found nearby. Rain washed most of the tracks away the next day. Gladys Rohweder told the paper she had seen "a hairy two-legged strange looking creature" when the couple first moved there 30 years earlier. Pin location is approximate.',
+    layer: 'Bigfoot Sightings',
+    mapFeatureId: 'anomaly-Bigfoot-usfs-plains-river-road-tracks-2003',
+    relatedIds: ['anomaly-Bigfoot-usfs-petty-creek-kinney-1940s'],
+    sources: ['USDA Forest Service FOIA Reading Room - Bigfoot/Sasquatch Records (released October 15, 2026)'],
+    images: ['https://www.fs.usda.gov/sites/default/files/2026-10/Clark%20Fork%20Valley%20Press%20Article%20JAN%2013%202003.pdf']
+  },
+  {
+    id: 'anomaly-Bigfoot-usfs-petty-creek-kinney-1940s',
+    parentId: 'bigfoot-sightings-br',
+    name: 'Petty Creek Tracks and Stolen Elk (Leo T. Kinney Account) - South Fork Petty Creek, near Alberton, Montana (1940s)',
+    description: 'Released by the U.S. Forest Service under FOIA in October 2026: "What Do You Know About Petty Creek? Leo T. Kinney\'s Version", a six-page local history typed around 1980. Amid stories of homesteaders, the Lothrop sawmill, loose Texas longhorns and Army camels, Kinney describes "another type creature that walked on its hind legs" known only from tracks, a strong odor and a grunting sound. In the 1940s (the last digit of the year is overtyped in the document) four men went into the South Fork of Petty Creek, near where the Garden Point road now runs, to pack out a six-point bull elk and found only the entrails, with a large set of tracks in the snow leading away. Whatever it was had carried the elk whole and clear of the ground; after half a mile it stepped over a three-foot-diameter log, where the antlers had dragged in the snow on top. The men turned back, each later admitting to "chills running up and down our backs." The following year W.W. Schmitz, hunting in upper Bills Creek, found the same type of tracks, smelled a strong odor, heard a grunting noise and left the area. Kinney notes that "at this time we had never heard of Bigfoot." Pin location is approximate.',
+    layer: 'Bigfoot Sightings',
+    mapFeatureId: 'anomaly-Bigfoot-usfs-petty-creek-kinney-1940s',
+    relatedIds: ['anomaly-Bigfoot-usfs-plains-river-road-tracks-2003'],
+    sources: ['USDA Forest Service FOIA Reading Room - Bigfoot/Sasquatch Records (released October 15, 2026)'],
+    images: ['https://www.fs.usda.gov/sites/default/files/2026-10/Kinney_whatdoyouknow_MT.pdf']
   },
   {
     id: 'archaeology-ubaid-lizard-figurines',
@@ -50278,13 +50418,14 @@ const chunk_user_requested_terms: any[] = [
   },
   {
     id: 'bigfoot-todd-standing',
-    relatedIds: ['anomaly-Bigfoot-sierra-sounds-1971'],
+    relatedIds: ['anomaly-Bigfoot-sierra-sounds-1971', 'anomaly-Bigfoot-981'],
     parentId: 'bigfoot-sightings-br',
-    name: 'Todd Standing Sasquatch Video (Nordegg, Alberta)',
-    description: 'High-definition video footage captured by Canadian researcher Todd Standing in the wilderness near Nordegg, Alberta, showing close-up facial features of Sasquatch specimens.',
+    name: 'Todd Standing "Sylvanic" Footage - Kootenay Rockies near Radium Hot Springs, British Columbia (2005-2014)',
+    description: 'Canadian filmmaker Todd Standing says he filmed sasquatch repeatedly in a remote valley of the Kootenay Rockies he calls "Sylvanic", whose exact location he keeps secret (this pin is approximate, placed near Radium Hot Springs where the best-known clip was shot). The footage includes distant figures on ridgelines and the famous close-up faces peering through foliage, one of which appears to blink. Standing took Les Stroud into the area for Survivorman: Bigfoot and released the documentary Discovering Bigfoot in 2017. The close-ups are among the most disputed clips in the field, with critics arguing the faces are masks or puppets. In 2018 the B.C. Supreme Court dismissed his lawsuit asking the province to recognise the sasquatch as a native species. His more recent footage and guided expeditions are reportedly centred on the Alberta foothills near Nordegg.',
     layer: 'Bigfoot Sightings',
-    images: ['https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Bigfoot_statue_Willow_Creek.jpg/500px-Bigfoot_statue_Willow_Creek.jpg'],
-    sources: ['Discover Bigfoot (Todd Standing Documentary)', 'BFRO Case Files']
+    mapFeatureId: 'anomaly-Bigfoot-todd-standing-sylvanic',
+    images: ['https://www.youtube.com/watch?v=480HlXyA2Ak', 'https://www.youtube.com/watch?v=taT64i2ybGM', 'https://www.youtube.com/watch?v=J53XHuTm7bM', 'https://www.youtube.com/watch?v=6dQjpkz2yyo', 'https://www.youtube.com/watch?v=V--ScK5hAts'],
+    sources: ['Discovering Bigfoot (Todd Standing documentary, 2017)', 'Global News', 'Maclean\'s']
   },
   {
     id: 'sumerian-king-list',

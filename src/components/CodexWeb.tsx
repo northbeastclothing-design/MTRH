@@ -322,13 +322,43 @@ const CodexWeb: React.FC<CodexWebProps> = ({
     return () => el.removeEventListener('wheel', onWheel);
   }, []);
 
-  // ---- pan (background drag) ---------------------------------------------------------------
+  // ---- pan (background drag) + pinch zoom (two fingers on the background) -------------------
+  const bgPointersRef = useRef<Map<number, XY>>(new Map());
+  const pinchRef = useRef<{ dist: number; mid: XY; view: { x: number; y: number; k: number } } | null>(null);
+  const bgPoints = () => { const pts: XY[] = []; bgPointersRef.current.forEach(p => pts.push(p)); return pts; };
+  // midpoint of the two touches, in the same origin-relative coordinates the wheel zoom uses
+  const pinchState = () => {
+    const [a, b] = bgPoints();
+    const rect = containerRef.current!.getBoundingClientRect();
+    const { w, h } = sizeRef.current;
+    return {
+      dist: Math.max(1, Math.hypot(a.x - b.x, a.y - b.y)),
+      mid: { x: (a.x + b.x) / 2 - rect.left - w / 2 - shiftRef.current.x, y: (a.y + b.y) / 2 - rect.top - h / 2 - shiftRef.current.y }
+    };
+  };
   const onBgPointerDown = (e: React.PointerEvent) => {
     if (e.button !== 0) return;
-    panRef.current = { x: e.clientX, y: e.clientY, vx: viewRef.current.x, vy: viewRef.current.y, moved: false };
+    bgPointersRef.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
     (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
+    if (bgPointersRef.current.size === 2) {
+      panRef.current = null;
+      pinchRef.current = { ...pinchState(), view: { ...viewRef.current } };
+      return;
+    }
+    if (bgPointersRef.current.size > 2) return;
+    panRef.current = { x: e.clientX, y: e.clientY, vx: viewRef.current.x, vy: viewRef.current.y, moved: false };
   };
   const onBgPointerMove = (e: React.PointerEvent) => {
+    if (bgPointersRef.current.has(e.pointerId)) bgPointersRef.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    const p = pinchRef.current;
+    if (p && bgPointersRef.current.size >= 2) {
+      // keep the point that was under the fingers' midpoint under it, while the spread sets the zoom
+      const { dist, mid } = pinchState();
+      const k = Math.min(3, Math.max(0.35, p.view.k * (dist / p.dist)));
+      viewRef.current = { k, x: mid.x - (p.mid.x - p.view.x) * (k / p.view.k), y: mid.y - (p.mid.y - p.view.y) * (k / p.view.k) };
+      redraw();
+      return;
+    }
     const d = panRef.current;
     if (!d) return;
     const dx = e.clientX - d.x, dy = e.clientY - d.y;
@@ -336,7 +366,18 @@ const CodexWeb: React.FC<CodexWebProps> = ({
     viewRef.current = { ...viewRef.current, x: d.vx + dx, y: d.vy + dy };
     redraw();
   };
-  const onBgPointerUp = () => { panRef.current = null; redraw(); };
+  const onBgPointerUp = (e: React.PointerEvent) => {
+    bgPointersRef.current.delete(e.pointerId);
+    if (pinchRef.current && bgPointersRef.current.size < 2) {
+      pinchRef.current = null;
+      // one finger still down after a pinch: carry on panning from where it is
+      const rest = bgPoints()[0];
+      panRef.current = rest ? { x: rest.x, y: rest.y, vx: viewRef.current.x, vy: viewRef.current.y, moved: true } : null;
+    } else if (bgPointersRef.current.size === 0) {
+      panRef.current = null;
+    }
+    redraw();
+  };
 
   // ---- pill drag / click -------------------------------------------------------------------
   const onPillPointerDown = (id: string) => (e: React.PointerEvent) => {

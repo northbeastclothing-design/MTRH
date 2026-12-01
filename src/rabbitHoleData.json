@@ -8836,7 +8836,7 @@
  },
  {
   "id": "anomaly-Bigfoot-114",
-  "name": "Plattekill, New York (May 23 1997)",
+  "name": "New York Baby Footage (Doug Pridgen) - Lembo Lake, Plattekill, New York (May 23 1997)",
   "category": "Bigfoot",
   "type": "Point",
   "coordinates": {
@@ -8844,7 +8844,7 @@
    "lat": 41.652866
   },
   "date": 1997,
-  "description": "Video footage shot at dusk shows a baby bigfoot in the trees.",
+  "description": "Doug Pridgen was filming friends at a concert at a campground near an apple orchard at dusk. On later review the tape appears to show two creatures in the trees behind the crowd, the smaller one swinging from a limb. Known as the New York Baby Footage. Skeptics suggest an escaped monkey or an object in the foreground.",
   "source": "",
   "images": [
    "https://www.youtube.com/watch?v=pv_5tXVHZpI"
@@ -9675,22 +9675,6 @@
   "description": "Squatting creature near roadside at 12:25 am which seemed to be 5 feet tall with white matted hair with oval shaped eyes.",
   "source": "",
   "images": []
- },
- {
-  "id": "anomaly-Bigfoot-174",
-  "name": "Plattekill, New York (Summer 1997)",
-  "category": "Bigfoot",
-  "type": "Point",
-  "coordinates": {
-   "lng": -74.0443151,
-   "lat": 41.6179247
-  },
-  "date": 1997,
-  "description": "Doug Pridgen made a video of a concert near an apple orchard. Upon review it seems to be two creatures and the small one is swinging in the tree.",
-  "source": "",
-  "images": [
-   "https://www.youtube.com/watch?v=pv_5tXVHZpI"
-  ]
  },
  {
   "id": "anomaly-Bigfoot-175",
@@ -54163,7 +54147,7 @@
    "lat": 50.62
   },
   "date": 2010,
-  "description": "Canadian filmmaker Todd Standing says he filmed sasquatch repeatedly in a remote valley of the Kootenay Rockies he calls \"Sylvanic\", whose exact location he keeps secret (this pin is approximate, placed near Radium Hot Springs where the best-known clip was shot). The footage includes distant figures on ridgelines and the famous close-up faces peering through foliage, one of which appears to blink. Standing took Les Stroud into the area for Survivorman: Bigfoot and released the documentary Discovering Bigfoot in 2017. The close-ups are among the most disputed clips in the field, with critics arguing the faces are masks or puppets. In 2018 the B.C. Supreme Court dismissed his lawsuit asking the province to recognise the sasquatch as a native species.",
+  "description": "Canadian filmmaker Todd Standing says he filmed sasquatch repeatedly in a remote valley of the Kootenay Rockies he calls \"Sylvanic\", whose exact location he keeps secret (this pin is approximate, placed near Radium Hot Springs where the best-known clip was shot). The footage includes distant figures on ridgelines and the famous close-up faces peering through foliage, one of which appears to blink. Standing took Les Stroud into the area for Survivorman: Bigfoot and released the documentary Discovering Bigfoot in 2017. The close-ups are among the most disputed clips in the field, with critics arguing the faces are masks or puppets. In 2018 the B.C. Supreme Court dismissed his lawsuit asking the province to recognise the sasquatch as a native species. His more recent footage and guided expeditions are reportedly centred on the Alberta foothills near Nordegg.",
   "source": "Discovering Bigfoot (Todd Standing) YouTube channel / Global News / Maclean's",
   "images": [
    "https://www.youtube.com/watch?v=480HlXyA2Ak",
@@ -54354,6 +54338,54 @@
    "https://www.youtube.com/watch?v=hSvtzuG8prU",
    "https://www.youtube.com/watch?v=isB0-GSvFzA",
    "https://www.youtube.com/watch?v=gkQUE8Xr-cc"
+  ]
+ },
+ {
+  "id": "anomaly-Bigfoot-usfs-mill-creek-tracks-1982",
+  "name": "Forest Service \"Bigfoot\" Tracks Investigation - Mill Creek Watershed, Umatilla National Forest (1982)",
+  "category": "Bigfoot",
+  "type": "Point",
+  "coordinates": {
+   "lng": -118.0,
+   "lat": 45.98
+  },
+  "date": 1982,
+  "description": "Released by the U.S. Forest Service under FOIA in October 2026. A June 18, 1982 memorandum by Umatilla National Forest wildlife biologist Rodney L. Johnson documents an official field investigation, made on June 17, of reported \"Bigfoot\" tracks in the Low Creek drainage of the closed Mill Creek Watershed. Site A, on the Low Ridge Trail about 1.5 miles above Mill Creek, held six tracks over roughly 25 feet; Site B, beside an elk wallow about 2.75 miles above Mill Creek, held about 18 prints over 40 feet; a third site with about 12 tracks was reported by a watershed rider but not visited. The prints measured about 15 inches long and 6.5 to 7 inches wide, showed skin-ridge \"toeprint\" detail, and four plaster casts were made. Watershed rider Paul Freeman's boot appears beside one track for scale. Johnson concluded the tracks were made by \"something other than a 300 pound plus two footed being\", listing eight reasons: the four-foot stride never changed with slope, the prints did not sink as deep as the investigators' own boots, the trackways began and ended abruptly, forest litter looked brushed aside, there was no slippage on steep ground, and some prints appeared to have been \"rocked\" from side to side. He added that if faked, \"someone went to a great deal of trouble and detail.\" The file also contains a July 28, 1982 memo from U.S. Border Patrol tracker Joel Hardin, who examined the same tracks and called them \"a very clever attempt to perpetrate a hoax\", man-made with \"some type of soft plaster or rubber coated foot.\" These are the tracks reported days after Paul Freeman's June 1982 sighting in the same watershed; see also the Paul Freeman Footage pin (1994). Pin location is approximate.",
+  "source": "USDA Forest Service FOIA Reading Room - Bigfoot/Sasquatch Records (released October 15, 2026)",
+  "images": [
+   "https://www.fs.usda.gov/sites/default/files/2026-10/June%2018%201982%20Bigfoot%20Tracks%20Investigation%20Umatilla%20NF.pdf"
+  ]
+ },
+ {
+  "id": "anomaly-Bigfoot-usfs-plains-river-road-tracks-2003",
+  "name": "River Road West Tracks (Clark Fork Valley Press) - Plains, Sanders County, Montana (2003)",
+  "category": "Bigfoot",
+  "type": "Point",
+  "coordinates": {
+   "lng": -114.95,
+   "lat": 47.48
+  },
+  "date": 2003,
+  "description": "Released by the U.S. Forest Service under FOIA in October 2026: a clipping of the January 15, 2003 Clark Fork Valley Press front-page story \"Mysterious tracks discovered near River Road West\", kept in agency files. On January 3, 2003, eight-year-old Austin Petersen noticed large prints in fresh snow beside the sawmill shop of 87-year-old Jim Rohweder. Neighbors Dean Petersen, a former Kalispell policeman, and contractor Bob Mesing followed hundreds of prints for about two hours and 100 yards into the woods before they faded on hard, rocky ground. The prints measured 16 1/2 inches long and 8 1/2 inches wide with a heel nearly four inches across, showed toes and an arch, and averaged a five-foot stride. The trackway appeared to come from the direction of Eddy Creek, approach the shop, turn around where a motion light would have come on, and head toward the Clark Fork River; Petersen had been woken by his dog barking at about 3:30 that morning and saw the light on. A large pile of unidentified dung was found nearby. Rain washed most of the tracks away the next day. Gladys Rohweder told the paper she had seen \"a hairy two-legged strange looking creature\" when the couple first moved there 30 years earlier. Pin location is approximate.",
+  "source": "USDA Forest Service FOIA Reading Room - Bigfoot/Sasquatch Records (released October 15, 2026)",
+  "images": [
+   "https://www.fs.usda.gov/sites/default/files/2026-10/Clark%20Fork%20Valley%20Press%20Article%20JAN%2013%202003.pdf"
+  ]
+ },
+ {
+  "id": "anomaly-Bigfoot-usfs-petty-creek-kinney-1940s",
+  "name": "Petty Creek Tracks and Stolen Elk (Leo T. Kinney Account) - South Fork Petty Creek, near Alberton, Montana (1940s)",
+  "category": "Bigfoot",
+  "type": "Point",
+  "coordinates": {
+   "lng": -114.47,
+   "lat": 46.85
+  },
+  "date": 1949,
+  "description": "Released by the U.S. Forest Service under FOIA in October 2026: \"What Do You Know About Petty Creek? Leo T. Kinney's Version\", a six-page local history typed around 1980. Amid stories of homesteaders, the Lothrop sawmill, loose Texas longhorns and Army camels, Kinney describes \"another type creature that walked on its hind legs\" known only from tracks, a strong odor and a grunting sound. In the 1940s (the last digit of the year is overtyped in the document) four men went into the South Fork of Petty Creek, near where the Garden Point road now runs, to pack out a six-point bull elk and found only the entrails, with a large set of tracks in the snow leading away. Whatever it was had carried the elk whole and clear of the ground; after half a mile it stepped over a three-foot-diameter log, where the antlers had dragged in the snow on top. The men turned back, each later admitting to \"chills running up and down our backs.\" The following year W.W. Schmitz, hunting in upper Bills Creek, found the same type of tracks, smelled a strong odor, heard a grunting noise and left the area. Kinney notes that \"at this time we had never heard of Bigfoot.\" Pin location is approximate.",
+  "source": "USDA Forest Service FOIA Reading Room - Bigfoot/Sasquatch Records (released October 15, 2026)",
+  "images": [
+   "https://www.fs.usda.gov/sites/default/files/2026-10/Kinney_whatdoyouknow_MT.pdf"
   ]
  },
  {

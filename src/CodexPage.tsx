@@ -11,6 +11,7 @@ import { TIMELINE_LOCATIONS } from './timelineData';
 import { LAYER_COLORS, LAYER_ICONS } from './layers';
 import CommunityNotes from './components/CommunityNotes';
 import CodexWeb from './components/CodexWeb';
+import CodexViewToggle from './components/CodexViewToggle';
 import type { Firestore } from 'firebase/firestore';
 export { LAYER_COLORS };
 import { isVideoUrl, isPdfUrl, getPdfViewerSrcDoc, getCombinedAssets, isAudioUrl, MISSING_IMAGE_URL, getEmbedUrl, cleanAndProxyImageUrl } from './utils/media';
@@ -40,6 +41,8 @@ interface CodexPageProps {
   isMobileDrawerExpanded?: boolean;
   searchQuery?: string;
   onSearchQueryChange?: (query: string) => void;
+  viewMode?: 'tree' | 'web'; // controlled by App so the mobile bottom tray can switch it
+  onViewModeChange?: (mode: 'tree' | 'web') => void;
 }
 
 interface SVGLinePath {
@@ -209,7 +212,9 @@ export default function CodexPage({
   isMobile,
   isMobileDrawerExpanded,
   searchQuery: propsSearchQuery,
-  onSearchQueryChange
+  onSearchQueryChange,
+  viewMode: propsViewMode,
+  onViewModeChange
 }: CodexPageProps) {
   // memoised: a fresh array every render would invalidate every memo downstream (columns, link index, web layout)
   const nodes = useMemo(() => (codexNodes || TERM_TREE_DATA).filter((n): n is TermNode => !!(n && n.id)), [codexNodes]);
@@ -248,7 +253,9 @@ export default function CodexPage({
   const REF_BY_PREVIEW = 6; // referenced-by pills shown before the list is collapsed
   const [refByExpanded, setRefByExpanded] = useState(false);
   const [brokenImages, setBrokenImages] = useState<Record<string, boolean>>({});
-  const [codexViewMode, setCodexViewMode] = useState<'tree' | 'web'>('tree');
+  const [localViewMode, setLocalViewMode] = useState<'tree' | 'web'>('tree');
+  const codexViewMode = propsViewMode !== undefined ? propsViewMode : localViewMode;
+  const setCodexViewMode = onViewModeChange !== undefined ? onViewModeChange : setLocalViewMode;
   // Web view trail: terms focused in order, ending with the current one. Revisiting a term cuts the trail back to it.
   const [webTrail, setWebTrail] = useState<string[]>([]);
 
@@ -1827,39 +1834,11 @@ export default function CodexPage({
           {/* View changer: TREE (columns) / WEB (force-directed word web of the current neighbourhood) */}
           <div style={{ display: 'flex', alignItems: 'center', gap: '4px', padding: '6px 4px 2px 4px', borderTop: `1px solid ${theme.borderLight || theme.border}`, marginTop: '4px' }}>
             <span style={{ fontSize: '8px', fontFamily: '"Space Mono", monospace', letterSpacing: '1.2px', color: theme.textDim, fontWeight: 700, marginRight: 'auto' }}>VIEW</span>
-            {(['tree', 'web'] as const).map((mode) => {
-              const isActiveMode = codexViewMode === mode;
-              return (
-                <motion.button
-                  key={mode}
-                  whileHover={{ scale: 1.03 }}
-                  whileTap={{ scale: 0.97 }}
-                  onClick={() => { setCodexViewMode(mode); trackCustomEvent?.('codex_view_mode', { mode }); }}
-                  style={{
-                    background: isActiveMode ? (mode === 'web' ? '#b6a6ff' : theme.text) : 'transparent',
-                    color: isActiveMode ? (mode === 'web' ? '#000000' : theme.bg) : theme.textDim,
-                    border: 'none',
-                    padding: '0 10px',
-                    height: '22px',
-                    borderRadius: '11px',
-                    fontSize: '9px',
-                    fontWeight: 700,
-                    cursor: 'pointer',
-                    letterSpacing: '0.08em',
-                    fontFamily: '"Space Mono", monospace',
-                    display: 'flex',
-                    alignItems: 'center',
-                    gap: '5px',
-                    transition: 'all 0.2s cubic-bezier(0.16, 1, 0.3, 1)'
-                  }}
-                >
-                  {mode === 'web' && (
-                    <span style={{ width: '6px', height: '6px', borderRadius: '50%', display: 'inline-block', background: isActiveMode ? '#000000' : '#b6a6ff', boxShadow: isActiveMode ? 'none' : '0 0 6px #b6a6ff' }} />
-                  )}
-                  {mode === 'tree' ? 'TREE' : 'WEB'}
-                </motion.button>
-              );
-            })}
+            <CodexViewToggle
+              value={codexViewMode}
+              isDark={isMapDarkMode}
+              onChange={(mode) => { setCodexViewMode(mode); trackCustomEvent?.('codex_view_mode', { mode }); }}
+            />
           </div>
 
           {/* Suggestion Dropdown Panel */}
