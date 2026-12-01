@@ -30988,8 +30988,14 @@
   "description": "A magnificent Victorian Masonic structure in Pennsylvania featuring grand halls themed around classic Egyptian, Ionic, and Corinthian architectures.",
   "source": "Grand Lodge of Pennsylvania Archives",
   "images": [
+   "https://www.youtube.com/watch?v=SwwHbaWpykA",
    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Masonic_Temple_in_Philadelphia.jpg/1280px-Masonic_Temple_in_Philadelphia.jpg"
-  ]
+  ],
+  "categories": [
+   "Masonic Lodges",
+   "Old World Structures"
+  ],
+  "socialLink": "https://www.youtube.com/@LuminaryLighthouse"
  },
  {
   "id": "masonic-lodge-house-temple",
