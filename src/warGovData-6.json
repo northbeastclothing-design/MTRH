@@ -1,547 +1,1137 @@
 [
   {
-    "id": "DOW-UAP-PR159",
-    "name": "Tremonton Utah UAP Color Film (1952)",
+    "id": "DOW-UAP-D102",
+    "name": "Project Blue Book File: Tremonton, Utah Film (1952)",
     "category": "War.gov UFO files 06",
-    "description": "[DOW/USN] Declassified motion picture film captured by Navy Chief Warrant Officer Delbert C. Newhouse on July 2, 1952, near Tremonton, Utah. Film shows 10 to 12 bright, milling spherical objects maneuvering in loose formation across cloudless skies at extreme altitude.",
+    "description": "[DOW/USAF] Project Blue Book file on the July 2, 1952 film by Navy Warrant Officer Delbert C. Newhouse near Tremonton, Utah, showing 12 to 14 reflective objects. Early assessments considered birds, balloons or a mirage; later ones favored seabirds reflecting sunlight. AARO notes conflicting 35mm and 16mm references; the original was 16mm Kodachrome.",
     "date": 1952,
     "coordinates": [
-      -112.1655,
-      41.7119
+      -112.1535,
+      41.7116
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://www.dvidshub.net/video/1010378",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-PR159_Tremonton_Utah_Film_1952.pdf"
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D102_Project-Blue-Book-File-on-Tremonton-Film-Utah-1952.pdf"
     ],
     "type": "Point"
   },
   {
-    "id": "DOW-UAP-PR160",
-    "name": "Capt. Edward J. Ruppelt Project Blue Book Technical Briefing (1952)",
+    "id": "DOW-UAP-D103",
+    "name": "Project Blue Book Photo File: Tremonton Film and Pillow Balloons (1952)",
     "category": "War.gov UFO files 06",
-    "description": "[DOW/USAF] Declassified audio recording and transcript of a 1952 technical methodology presentation by Captain Edward J. Ruppelt, Director of Project Blue Book, explaining Air Force radar-visual correlation protocols and unresolved military encounter cases.",
+    "description": "[DOW/USAF] Project Blue Book photo file on whether the July 1952 Tremonton, Utah film showed pillow balloons. In December 1952 Blue Book staff, balloon specialists and General Mills representatives reviewed the footage and largely agreed the objects resembled pillow balloons; no balloon release was found, and later Air Force assessments favored seabirds.",
     "date": 1952,
     "coordinates": [
-      -84.0483,
-      39.8136
+      -112.1715,
+      41.722
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://www.dvidshub.net/video/1010379",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-PR160_Capt_Ruppelt_Blue_Book_Briefing_1952.pdf"
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D103_Project-Blue-Book-Photo-File-Relating-to-Tremonton-Film-Utah-1952.pdf"
     ],
     "type": "Point"
   },
   {
-    "id": "LLE-UAP-D001",
-    "name": "Colorado Police Officer UAP Sighting & Audio Narration (2023)",
+    "id": "DOW-UAP-D104",
+    "name": "Navy Personnel Record of Tremonton Filmmaker Delbert C. Newhouse (1957)",
     "category": "War.gov UFO files 06",
-    "description": "[LLE] Declassified local law enforcement incident report and synchronized officer dashcam audio narration documenting an erratic, silent luminescent craft observed maneuvering at low altitude in October 2023.",
-    "date": 2023,
+    "description": "[DOW/USN] Final U.S. Navy personnel record of Chief Warrant Officer Delbert C. Newhouse, who filmed objects near Tremonton, Utah in July 1952. It documents his assignments, training and career as a Photographer's Mate. The record names no location; pin is placed at Tremonton, Utah, the site of his 1952 film.",
+    "date": 1957,
     "coordinates": [
-      -104.8214,
-      38.8339
+      -112.1715,
+      41.7012
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://www.dvidshub.net/video/1010380",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/LLE-UAP-D001_Colorado_Police_Narration_2023.pdf"
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D104_Final-Personnel-Record-for-Newhouse-Delbert-C-US-Navy-1957.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D105",
+    "name": "USAF Director of Intelligence 'Flying Discs' File (1952)",
+    "category": "War.gov UFO files 06",
+    "description": "[DOW/USAF] Archival collection of U.S. Air Force Director of Intelligence records on reported 'flying disc' incidents from September through December 1952: correspondence, memoranda, reporting forms and case summaries. Pages 26-36 concern the July 1952 Tremonton, Utah film later assessed as likely seabirds. Incidents are from various locations; pin is a representative location.",
+    "date": 1952,
+    "coordinates": [
+      -77.0563,
+      38.8719
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D105_US-Air-Force-Flying-Discs-File-September-December-1952.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D106",
+    "name": "Mission Report: UAP Flying Sporadically Over Target Area, Iraq (2022)",
+    "category": "War.gov UFO files 06",
+    "description": "[DOW] Military Mission Report (MISREP) accompanying 2022 infrared still imagery (DOW-UAP-PR130 and PR131). The operator reported UAP flying sporadically within the target area at 80 to 180 mph, estimated their size at 1 to 2 meters and could not determine altitude. Location given only as Iraq; pin is a representative location.",
+    "date": 2022,
+    "coordinates": [
+      43.6793,
+      33.2352
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D106_Mission-Report-Iraq-2022.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D107",
+    "name": "Mission Report: White Round UAP at Up to 500 mph, Middle East (2025)",
+    "category": "War.gov UFO files 06",
+    "description": "[DOW] Military Mission Report (MISREP) accompanying 2025 infrared video from a U.S. military platform (DOW-UAP-PR133). The operator described the UAP as white and round, moving as fast as 500 miles per hour. Location given only as the Middle East; pin is a representative location.",
+    "date": 2025,
+    "coordinates": [
+      51.512,
+      26.5
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D107_Mission-Report-Middle-East-2025.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D108",
+    "name": "Mission Report: Six Small Spherical UAP, Middle East (2025)",
+    "category": "War.gov UFO files 06",
+    "description": "[DOW] Military Mission Report (MISREP) accompanying 2025 infrared video from a U.S. military platform (DOW-UAP-PR135). The operator reported six small spherical objects grouped together that appeared agile and frequently changed direction, at an estimated 480 miles per hour. Location given only as the Middle East; pin is a representative location.",
+    "date": 2025,
+    "coordinates": [
+      51.494,
+      26.4896
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D108_Mission-Report-Middle-East-2025.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D109",
+    "name": "Mission Report: Six Small Spherical UAP, Iraq (2022)",
+    "category": "War.gov UFO files 06",
+    "description": "[DOW] Military Mission Report (MISREP) accompanying 2022 infrared video from a U.S. military platform (DOW-UAP-PR140 and PR141). The operator reported six small spherical objects grouped together that appeared agile and frequently changed direction, at an estimated 480 miles per hour. Location given only as Iraq (titled Middle East); pin is a representative location.",
+    "date": 2022,
+    "coordinates": [
+      43.6673,
+      33.2232
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D109_Mission-Report-Middle-East-2022.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D110",
+    "name": "AAWSAP Statement of Objectives (2008)",
+    "category": "War.gov UFO files 06",
+    "description": "[DIA/AAWSAP] July 2008 Statement of Objectives defining AAWSAP as a contractor-supported effort to assess far-term foreign aerospace threats out to 2050 across 12 technical areas, from propulsion and power to signature reduction and human effects. It requires monthly status reports, program management plans, research reports and a final integrated threat assessment.",
+    "date": 2008,
+    "coordinates": [
+      -77.0022,
+      38.8475
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D110_AAWSAP-Statement-of-Objectives-July-18-2008.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D111",
+    "name": "AAWSAP Solicitation and Original Contract Order (2008)",
+    "category": "War.gov UFO files 06",
+    "description": "[DIA/AAWSAP] September 2008 solicitation/contract/order that served as the original AAWSAP contract award to Bigelow Aerospace Advanced Space Studies (BAASS). It converts the Statement of Objectives into priced line items for status reports, management plans for 12 technical areas, research reports, an integrated threat assessment, travel and option years.",
+    "date": 2008,
+    "coordinates": [
+      -77.0067,
+      38.8569
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D111_AAWSAP-Solicitation-and-Original-Order-September-22-2008.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D112",
+    "name": "AAWSAP Contract Modification P00001: Option Year 1 Exercised (2009)",
+    "category": "War.gov UFO files 06",
+    "description": "[DIA/AAWSAP] September 2009 modification extending the BAASS contract through September 30, 2009, setting the option year as October 1, 2009 to September 30, 2010, and exercising the first option year subject to available funds. Deliverable categories carry over from the original contract.",
+    "date": 2009,
+    "coordinates": [
+      -77.0169,
+      38.8358
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D112_AAWSAP-Contract-Modification-P00001-September-2-2009.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D113",
+    "name": "AAWSAP Contract Modification P00002: Option Year 1 Funding (2010)",
+    "category": "War.gov UFO files 06",
+    "description": "[DIA/AAWSAP] February 2010 modification funding Option Year 1 of contract HHM402-08-C-0072 and removing the funds-availability contingency set in P00001. It notes impacts on deliverables from reduced Option Year 1 funding and includes revised documentation on the use of Fiscal Year 2010 funds.",
+    "date": 2010,
+    "coordinates": [
+      -77.025,
+      38.8527
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D113_AAWSAP-Contract-Modification-P00002-February-2-2010.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D114",
+    "name": "AAWSAP Contract Modification P00003: New Contracting Officer's Representative (2010)",
+    "category": "War.gov UFO files 06",
+    "description": "[DIA/AAWSAP] May 2010 administrative modification to contract HHM402-08-C-0072 changing the Contracting Officer's Representative (COR) for AAWSAP and specifying that COR guidance must comply with the contract terms. It does not change the program's research deliverables.",
+    "date": 2010,
+    "coordinates": [
+      -77.0169,
+      38.8592
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D114_AAWSAP-Contract-Modification-P00003-May-18- 2010.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D115",
+    "name": "AAWSAP Contract Modification P00004: COR Recordkeeping Update (2010)",
+    "category": "War.gov UFO files 06",
+    "description": "[DIA/AAWSAP] May 2010 minor administrative modification to AAWSAP contract HHM402-08-C-0072 aligning internal records with the Contracting Officer's Representative change documented in modification P00003.",
+    "date": 2010,
+    "coordinates": [
+      -77.0067,
+      38.8381
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D115_AAWSAP-Contract-Modification-P00004-May-18-2010.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D116",
+    "name": "AAWSAP Contract Modification P00005: Extension to December 2010 (2010)",
+    "category": "War.gov UFO files 06",
+    "description": "[DIA/AAWSAP] September 2010 modification extending the AAWSAP contract (HHM402-08-C-0072) period of performance from September 22 to December 21, 2010, with no additional funding and no other changes to the contract.",
+    "date": 2010,
+    "coordinates": [
+      -77.025,
+      38.8423
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D116_AAWSAP-Contract-Modification-P00005-September-28-2010.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D117",
+    "name": "AAWSAP DIRD: Metallic Glasses for Aerospace Applications (2009)",
+    "category": "War.gov UFO files 06",
+    "description": "[DIA/AAWSAP] December 2009 AAWSAP research paper surveying metallic glasses as aerospace materials. It finds metallic-glass-matrix composites more promising than single-phase glasses and judges broader aerospace use dependent on 20-50 years of progress in alloy design, processing and lightweight systems.",
+    "date": 2009,
+    "coordinates": [
+      -115.147,
+      36.2287
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D117_AAWSAP-DIRD-Metallic-Glasses-for-Aerospace-Applications-December-14-2009.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D118",
+    "name": "AAWSAP DIRD: Aerospace Applications of Programmable Matter (2009)",
+    "category": "War.gov UFO files 06",
+    "description": "[DIA/AAWSAP] December 2009 AAWSAP research paper on programmable matter, materials whose properties change on command, for spacecraft uses such as adjustable sensors, smart windows and active camouflage. It calls the idea highly speculative and judges simpler near-term uses far more realistic than ambitious aerospace applications.",
+    "date": 2009,
+    "coordinates": [
+      -115.1535,
+      36.2103
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D118_AAWSAP-DIRD-Aerospace-Applications-of-Programmable-Matter-December-14-2009.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D119",
+    "name": "AAWSAP DIRD: Biomaterials (2010)",
+    "category": "War.gov UFO files 06",
+    "description": "[DIA/AAWSAP] January 2010 AAWSAP research paper surveying biomaterials designed to interact with living tissue, from implants and biosensors to drug delivery and dialysis membranes. It concludes most advances come from applying established materials in new devices rather than from radically new substances.",
+    "date": 2010,
+    "coordinates": [
+      -115.1511,
+      36.2379
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D119_AAWSAP-DIRD-Biomaterials-January-7-2010.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D120",
+    "name": "AAWSAP DIRD: Materials for Advanced Aerospace Platforms (2010)",
+    "category": "War.gov UFO files 06",
+    "description": "[DIA/AAWSAP] January 2010 AAWSAP research paper surveying structural materials for launch vehicles, spacecraft, reusable systems and propulsion hardware, from aluminum alloys and composites to refractory metals and carbon-carbon. It concludes their usefulness depends on application-specific tradeoffs and closer integration with design and manufacturing.",
+    "date": 2010,
+    "coordinates": [
+      -115.1535,
+      36.2403
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D120_AAWSAP-DIRD-Materials-for-Advanced-Aerospace-Platforms-January-12-2010.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D121",
+    "name": "AAWSAP DIRD: Pulsed High-Power Microwave Source Technology (2010)",
+    "category": "War.gov UFO files 06",
+    "description": "[DIA/AAWSAP] January 2010 AAWSAP research paper surveying pulsed high-power microwave sources that can disrupt or damage electronics. It finds significant military potential but says progress depends on advances in cathodes, modeling, high-voltage switching and insulation, with compact ultrawideband systems limited by antenna physics.",
+    "date": 2010,
+    "coordinates": [
+      -115.1562,
+      36.2423
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D121_AAWSAP-DIRD-Pulsed-High-Power-Microwave-Source-Technology-January-28-2010.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D122",
+    "name": "AAWSAP DIRD: Invisibility Cloaking Theory and Experiments (2010)",
+    "category": "War.gov UFO files 06",
+    "description": "[DIA/AAWSAP] March 2010 AAWSAP research paper on invisibility cloaking via metamaterials, negative refraction and transformation optics. It argues imperfect cloaking is achievable in parts of the spectrum such as microwaves, but perfect cloaking is impractical and visible-light cloaking depends on future theoretical breakthroughs.",
+    "date": 2010,
+    "coordinates": [
+      -115.1625,
+      36.2057
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D122_AAWSAP-DIRD-Invisibility-Cloaking-Theory-and-Experiments-March-2-2010.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D123",
+    "name": "AAWSAP DIRD: Positron Aerospace Propulsion (2010)",
+    "category": "War.gov UFO files 06",
+    "description": "[DIA/AAWSAP] March 2010 AAWSAP research paper examining positrons (antimatter) as fuel for aircraft, launch vehicles and crewed Mars missions. It concludes the concept is theoretically attractive but highly speculative because positron production and long-term storage remain unsolved.",
+    "date": 2010,
+    "coordinates": [
+      -115.1592,
+      36.2439
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D123_AAWSAP-DIRD-Positron-Aerospace-Propulsion-March-2-2010.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D124",
+    "name": "AAWSAP DIRD: Space Access: Where We've Been and Where We Could Go (2010)",
+    "category": "War.gov UFO files 06",
+    "description": "[DIA/AAWSAP] March 2010 AAWSAP research paper surveying the history of space access systems. It argues U.S. development leaned too heavily on expendable missile-derived rockets and that progress requires purpose-built, reusable space transportation infrastructure with frequent round trips to low Earth orbit.",
+    "date": 2010,
+    "coordinates": [
+      -115.1625,
+      36.2449
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D124_AAWSAP-DIRD-Space Access-Where-Weve-Been-and-Where-We-Could-Go-March-8-2010.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D125",
+    "name": "AAWSAP DIRD: Inertial Electrostatic Confinement Fusion (2010)",
+    "category": "War.gov UFO files 06",
+    "description": "[DIA/AAWSAP] March 2010 AAWSAP research paper surveying inertial electrostatic confinement (IEC) fusion, which confines ions with electric fields. It notes devices operated orders of magnitude below breakeven and judges near-term uses as compact neutron, proton or x-ray sources more plausible than power or propulsion.",
+    "date": 2010,
+    "coordinates": [
+      -115.1659,
+      36.2453
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D125_AAWSA-DIRD-Inertial-Electrostatic-Confinement-Fusion-March-10-2010.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D126",
+    "name": "AAWSAP DIRD: Advanced Nuclear Propulsion for Manned Deep Space Missions (2010)",
+    "category": "War.gov UFO files 06",
+    "description": "[DIA/AAWSAP] March 2010 AAWSAP research paper on nuclear pulse propulsion for crewed deep-space travel, building on the 1958-1965 Project Orion study and emphasizing small non-fission-triggered fusion explosions. It is exploratory and depends on several unproven ignition methods and engineering assumptions.",
+    "date": 2010,
+    "coordinates": [
+      -115.1511,
+      36.2127
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D126_AAWSAP-DIRD-Advanced-Nuclear-Propulsion-for-Manned-Deep-Space-Missions-March-11-2010.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D127",
+    "name": "AAWSAP DIRD: An Introduction to the Statistical Drake Equation (2010)",
+    "category": "War.gov UFO files 06",
+    "description": "[DIA/AAWSAP] March 2010 AAWSAP research paper reformulating the Drake Equation statistically, modeling its uncertain inputs as probability distributions so the number of communicating civilizations and the distance between them are expressed as ranges. Its worked examples use assumed values to illustrate the method.",
+    "date": 2010,
+    "coordinates": [
+      -115.1492,
+      36.2155
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D127_AAWSAP-DIRD-An-Introduction-to-the-Statistical-Drake-Equation-March-11-2010.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D128",
+    "name": "AAWSAP DIRD: Anomalous Acute and Subacute Field Effects on Human Biological Tissues (2010)",
+    "category": "War.gov UFO files 06",
+    "description": "[DIA/AAWSAP] March 2010 AAWSAP research paper comparing reported injuries from close exposure to anomalous field effects with known effects of intense radiofrequency and microwave exposure. It speculates on mechanisms but establishes no causal link, relying on case comparisons without physical examinations.",
+    "date": 2010,
+    "coordinates": [
+      -115.1692,
+      36.2451
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D128_AAWSAP-DIRD-Anomalous-Acute-and-Subacute-Field-Effects-on-Human-Biological-Tissues-March-11-2010.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D129",
+    "name": "AAWSAP DIRD: Metallic Spintronics (2010)",
+    "category": "War.gov UFO files 06",
+    "description": "[DIA/AAWSAP] March 2010 AAWSAP research paper surveying metallic spintronics, using electron charge and spin to store and manipulate information, with focus on giant magnetoresistance and spin-transfer torque. It sees potential for faster, lower-power, radiation-resistant devices while noting advanced applications need substantial development.",
+    "date": 2010,
+    "coordinates": [
+      -115.1833,
+      36.2365
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D129_AAWSAP-DIRD-Metallic-Spintronics-March-23-2010.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D130",
+    "name": "AAWSAP DIRD: Technological Approaches to Controlling External Devices (2010)",
+    "category": "War.gov UFO files 06",
+    "description": "[DIA/AAWSAP] March 2010 AAWSAP research paper surveying brain-machine interfaces for controlling external devices, comparing noninvasive and implanted approaches. It concludes noninvasive electrical systems are most practical near term, while high-bandwidth control would likely require advanced invasive interfaces.",
+    "date": 2010,
+    "coordinates": [
+      -115.1726,
+      36.2444
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D130_AAWSAP-DIRD-Technological-Approaches-to-Controlling-External-Devices-March-23-2010.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D131",
+    "name": "AAWSAP DIRD: The Role of Superconductors in Gravity Research (2010)",
+    "category": "War.gov UFO files 06",
+    "description": "[DIA/AAWSAP] March 2010 AAWSAP research paper surveying efforts to link superconductors with producing, detecting or modifying gravity-related effects, including disputed claims about rotating superconductors. It notes the evidence remained weak and prominent claims had not been convincingly replicated.",
+    "date": 2010,
+    "coordinates": [
+      -115.1478,
+      36.2186
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D131_AAWSAP-DIRD-The-Role-of-Superconductors-in-Gravity-Research-March-23-2010.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D132",
+    "name": "AAWSAP DIRD: Advanced Space Propulsion Based on Vacuum (Spacetime Metric) Engineering (2010)",
+    "category": "War.gov UFO files 06",
+    "description": "[DIA/AAWSAP] March 2010 AAWSAP research paper using general relativity to explore the effects that would follow if spacetime could be artificially altered, including warp-drive propulsion. It proposes no mechanism and notes the predicted energy requirements are far beyond existing capability.",
+    "date": 2010,
+    "coordinates": [
+      -115.1757,
+      36.2432
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D132_AAWSAP-DIRD-Advanced-Space-Propulsion-Based-on-Vacuum-Spacetime Metric-Engineering-March-29-2010.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D133",
+    "name": "AAWSAP DIRD: Space Communication Implications of Quantum Entanglement and Nonlocality (2010)",
+    "category": "War.gov UFO files 06",
+    "description": "[DIA/AAWSAP] March 2010 AAWSAP research paper examining whether quantum entanglement could enable faster-than-light communication for space operations. It reviews experiments and proposed schemes but acknowledges the question is experimentally unresolved and standard quantum mechanics may prevent usable signaling.",
+    "date": 2010,
+    "coordinates": [
+      -115.1786,
+      36.2414
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D133_AAWSAP-DIRD-The-Space-Communication-Implications-of-Quantum-Entanglement-and-Nonlocality-March-30-2010.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D134",
+    "name": "AAWSAP DIRD: Maverick Inventor Versus Corporate Inventor (2010)",
+    "category": "War.gov UFO files 06",
+    "description": "[DIA/AAWSAP] March 2010 AAWSAP research paper comparing lone 'maverick' inventors with institutional researchers as sources of breakthroughs in unconventional energy and propulsion. It favors technically trained, relatively independent researchers; the official description notes this mirrors the AAWSAP DIRD model itself.",
+    "date": 2010,
+    "coordinates": [
+      -115.1592,
+      36.2067
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D134_AAWSAP-DIRD-Maverick-Inventor-Versus-Corporate-Inventor-Where-Will-the-Next-Major-Innovations-Arise-March-30-2010.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D135",
+    "name": "AAWSAP DIRD: Antigravity for Aerospace Applications (2010)",
+    "category": "War.gov UFO files 06",
+    "description": "[DIA/AAWSAP] March 2010 AAWSAP research paper surveying proposed gravitational-control concepts drawn from general relativity, cosmology and quantum field theory, such as negative energy and gravitomagnetic effects. It notes insurmountable engineering barriers, and the official description says its implications deviate significantly from mainstream physics consensus.",
+    "date": 2010,
+    "coordinates": [
+      -115.1849,
+      36.2335
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D135_ AAWSAP-DIRD-Antigravity-for-Aerospace-Applications-March-30-2010-V2.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D136",
+    "name": "AAWSAP DIRD: Biosensors and BioMEMS (2010)",
+    "category": "War.gov UFO files 06",
+    "description": "[DIA/AAWSAP] March 2010 AAWSAP research paper surveying biosensors and BioMEMS, miniature biomedical devices for sensing, neural interfaces, stimulation and drug delivery. It cites biocompatibility, sensor drift, degradation and regulatory burden as constraints in a rapidly growing field.",
+    "date": 2010,
+    "coordinates": [
+      -115.1811,
+      36.2391
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D136_AAWSAP-DIRD-Biosensors-and-BioMEMS-A-Survey-of-the-Present-Field-March-31-2010.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D137",
+    "name": "AAWSAP DIRD: State of the Art and Evolution of High-Energy Lasers (2010)",
+    "category": "War.gov UFO files 06",
+    "description": "[DIA/AAWSAP] March 2010 AAWSAP research paper surveying high-energy laser weapons, their laser types, beam control and thermal management. It cites speed, precision and low collateral damage as advantages, and chemical fuels, thermal blooming, power supply and waste heat as obstacles.",
+    "date": 2010,
+    "coordinates": [
+      -115.1861,
+      36.2303
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D137_AAWSAP-DIRD-State-of-the-Art-and-Evolution-of-High-Energy-Lasers-March-31-2010.pdf"
     ],
     "type": "Point"
   },
   {
     "id": "DOW-UAP-D138",
-    "name": "DIRD: Warp Drive, Dark Energy & Manipulation of Extra Dimensions (2010)",
+    "name": "AAWSAP Research Paper: Warp Drive, Dark Energy and Extra Dimensions (2010)",
     "category": "War.gov UFO files 06",
-    "description": "[DIA/AAWSAP] Defense Intelligence Reference Document by Dr. Richard Obousy and Dr. Gerald Cleaver exploring higher-dimensional spacetime manipulation to generate a negative energy warp bubble for faster-than-light aerospace propulsion.",
+    "description": "[DIA/AAWSAP] April 2010 AAWSAP DIRD examining whether a warp-propulsion concept could be grounded in physics by linking warp metrics with dark energy, Casimir effects and extra-dimensional models. It acknowledges the idea rests on unverified assumptions and offers no viable engineering pathway. The catalog lists Las Vegas, Nevada; pin is a representative location for the AAWSAP program.",
     "date": 2010,
     "coordinates": [
-      -77.0142,
-      38.8475
+      -115.1866,
+      36.227
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-D138_Warp_Drive_Dark_Energy_Extra_Dimensions_2010.pdf"
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D138_AAWSAP-DIRD-Warp-Drive-Dark-Energy-and-the-Manipulation-of-Extra-Dimensions-April-2-2010.pdf"
     ],
     "type": "Point"
   },
   {
     "id": "DOW-UAP-D139",
-    "name": "DIRD: Traversable Wormholes, Stargates & Negative Energy (2010)",
+    "name": "AAWSAP Research Paper: Traversable Wormholes, Stargates and Negative Energy (2010)",
     "category": "War.gov UFO files 06",
-    "description": "[DIA/AAWSAP] Defense Intelligence Reference Document authored by Dr. Eric W. Davis analyzing the mathematical constraints of Einstein's General Relativity regarding macroscopic traversable Lorentzian wormholes and exotic negative energy densities.",
+    "description": "[DIA/AAWSAP] April 2010 AAWSAP DIRD reviewing traversable wormhole and flat-throated \"stargate\" models in general relativity and their need for exotic negative-energy matter. It notes only microscopic, transient negative-energy effects are observed and no known mechanism exists to sustain a macroscopic wormhole. The catalog lists Las Vegas, Nevada; pin is a representative location for the AAWSAP program.",
     "date": 2010,
     "coordinates": [
-      -77.0142,
-      38.8475
+      -115.1866,
+      36.2236
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-D139_Traversable_Wormholes_Stargates_Negative_Energy_2010.pdf"
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D139_AAWSAP-DIRD-Traversable-Wormholes-Stargates-and-Negative-Energy-April-6-2010.pdf"
     ],
     "type": "Point"
   },
   {
     "id": "DOW-UAP-D140",
-    "name": "DIRD: Invisibility Cloaking: Theory and Experiments (2010)",
+    "name": "AAWSAP Research Paper: High-Frequency Gravitational Wave Communications (2010)",
     "category": "War.gov UFO files 06",
-    "description": "[DIA/AAWSAP] Technical research review by Dr. Ulf Leonhardt detailing coordinate transformation optics, metamaterial refractive surfaces, and signature reduction technologies across optical and microwave spectra.",
+    "description": "[DIA/AAWSAP] April 2010 AAWSAP DIRD surveying whether high-frequency gravitational waves could serve as a communications medium, including transmitter and detector concepts such as the Li-Baker detector. It states the concept depends on generation and detection capabilities not demonstrated in practice. The catalog lists Las Vegas, Nevada; pin is a representative location for the AAWSAP program.",
     "date": 2010,
     "coordinates": [
-      -77.0142,
-      38.8475
+      -115.1467,
+      36.2253
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-D140_Invisibility_Cloaking_Theory_Experiments_2010.pdf"
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D140_AAWSAP-DIRD-High-Frequency-Gravitational-Wave-Communications-April-6-2010.pdf"
     ],
     "type": "Point"
   },
   {
     "id": "DOW-UAP-D141",
-    "name": "DIRD: Antigravity for Aerospace Applications (2010)",
+    "name": "AAWSAP Research Paper: Metamaterials for Aerospace Applications (2010)",
     "category": "War.gov UFO files 06",
-    "description": "[DIA/AAWSAP] Defense Intelligence Reference Document evaluating theoretical gravitational field modification, electrogravitic coupling, and superconductor high-frequency gravitational wave generation.",
+    "description": "[DIA/AAWSAP] April 2010 AAWSAP DIRD surveying metamaterials, engineered structures that control electromagnetic waves, and their aerospace uses in imaging, waveguides, energy harvesting, absorbers and sensing. It notes many ambitious applications depend on a still-nascent field with fabrication constraints. The catalog lists Las Vegas, Nevada; pin is a representative location for the AAWSAP program.",
     "date": 2010,
     "coordinates": [
-      -77.0142,
-      38.8475
+      -115.1861,
+      36.2203
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-D141_Antigravity_Aerospace_Applications_2010.pdf"
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D141_AAWSAP-DIRD-Metamaterials-for-Aerospace-Applications-April-6-2010.pdf"
     ],
     "type": "Point"
   },
   {
     "id": "DOW-UAP-D142",
-    "name": "DIRD: Concepts for Extracting Energy from the Quantum Vacuum (2010)",
+    "name": "AAWSAP Research Paper: Extracting Energy from the Quantum Vacuum (2010)",
     "category": "War.gov UFO files 06",
-    "description": "[DIA/AAWSAP] Technical research study by Dr. Fabrizio Pinto evaluating dynamic Casimir cavity effects, quantum electrodynamic fluctuations, and micro-electromechanical energy extraction concepts.",
+    "description": "[DIA/AAWSAP] April 2010 AAWSAP DIRD reviewing concepts for extracting energy from the quantum vacuum, including zero-point fluctuations, Casimir effects and squeezed vacuum states, for space power or propulsion. It acknowledges no practical method of continuous energy extraction has been demonstrated. The catalog lists Las Vegas, Nevada; pin is a representative location for the AAWSAP program.",
     "date": 2010,
     "coordinates": [
-      -77.0142,
-      38.8475
+      -115.147,
+      36.2219
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-D142_Extracting_Energy_Quantum_Vacuum_2010.pdf"
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D142_AAWSAP-DIRD-Concepts-for-Extracting-Energy-from-the-Quantum-Vacuum-April-6-2010.pdf"
     ],
     "type": "Point"
   },
   {
     "id": "DOW-UAP-D143",
-    "name": "DIRD: Positron Aerospace Propulsion & Antimatter Storage (2010)",
+    "name": "AAWSAP Research Paper: Laser Lightcraft Nanosatellites (2010)",
     "category": "War.gov UFO files 06",
-    "description": "[DIA/AAWSAP] Technical assessment authored by Dr. Gerald Smith detailing high-density positron trapping, magnetic containment, and antimatter-catalyzed micro-fusion systems for next-generation aerospace interceptors.",
+    "description": "[DIA/AAWSAP] November 2010 AAWSAP DIRD examining laser-propelled \"Lightcraft\" as a low-cost way to launch nano- or pico-satellites to low Earth orbit using a remote high-energy laser. It notes constraints including beam-riding geometry, atmospheric losses, pointing requirements and large laser infrastructure. The catalog lists Las Vegas, Nevada; pin is a representative location for the AAWSAP program.",
     "date": 2010,
     "coordinates": [
-      -77.0142,
-      38.8475
+      -115.1849,
+      36.2171
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-D143_Positron_Aerospace_Propulsion_2010.pdf"
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D143_AAWSAP-DIRD-Laser-Lightcraft-Nanosatellites-November-1-2010.pdf"
     ],
     "type": "Point"
   },
   {
     "id": "DOW-UAP-D144",
-    "name": "DIRD: Metamaterials for Advanced Aerospace Applications (2010)",
+    "name": "AAWSAP Research Paper: Cockpits in the Era of Breakthrough Flight (2010)",
     "category": "War.gov UFO files 06",
-    "description": "[DIA/AAWSAP] Defense Intelligence Reference Document examining artificial electromagnetic materials, negative index of refraction, and structural acoustic cloaking for anomalous flight craft.",
+    "description": "[DIA/AAWSAP] November 2010 AAWSAP DIRD considering how cockpit design, displays, controls and human factors might change if hypothetical propulsion breakthroughs were achieved. The report states it does not describe an existing or emerging vehicle class. The catalog lists Las Vegas, Nevada; pin is a representative location for the AAWSAP program.",
     "date": 2010,
     "coordinates": [
-      -77.0142,
-      38.8475
+      -115.1833,
+      36.2141
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-D144_Metamaterials_Aerospace_Applications_2010.pdf"
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D144_AAWSAP-DIRD-Cockpits-in-the-Era-of-Breakthrough-Flight-November-1-2010.pdf"
     ],
     "type": "Point"
   },
   {
     "id": "DOW-UAP-D145",
-    "name": "DIRD: Clinical & Biological Effects of Anomalous Radiation Exposure (2010)",
+    "name": "AAWSAP Research Paper: Aneutronic Fusion Propulsion, Part I (2010)",
     "category": "War.gov UFO files 06",
-    "description": "[DIA/AAWSAP] Medical and forensic assessment authored by Dr. Christopher Green reviewing physiological anomalies, microwave burns, and neurological trauma documented in military personnel following close-range UAP encounters.",
+    "description": "[DIA/AAWSAP] November 2010 AAWSAP DIRD surveying aneutronic fusion, such as proton-boron reactions, as a space-propulsion method, including rocket physics, fuels and Bussard's concepts. It states ignition and sustained net-energy fusion remain the central unresolved obstacle. The catalog lists Las Vegas, Nevada; pin is a representative location for the AAWSAP program.",
     "date": 2010,
     "coordinates": [
-      -77.0142,
-      38.8475
+      -115.1811,
+      36.2115
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-D145_Biological_Effects_Anomalous_Radiation_2010.pdf"
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D145_AAWSAP-DIRD-Aneutronic-Fusion-Propulsion-I-November-1-2010.pdf"
     ],
     "type": "Point"
   },
   {
     "id": "DOW-UAP-D146",
-    "name": "DIRD: Field Effects on Biological Tissues & Cellular Structures (2010)",
+    "name": "AAWSAP Research Paper: Aneutronic Fusion Propulsion, Part II (2010)",
     "category": "War.gov UFO files 06",
-    "description": "[DIA/AAWSAP] Detailed forensic study evaluating electromagnetic field induction, transient heating, and dielectric cellular breakdown associated with anomalous propulsion systems.",
+    "description": "[DIA/AAWSAP] November 2010 AAWSAP DIRD revisiting aneutronic fusion propulsion from a systems perspective, reviewing confinement approaches and applications for near-space, orbital and interplanetary propulsion. It sees high-power electric or plasma propulsion as the most plausible nearer-term use, with major obstacles remaining. The catalog lists Las Vegas, Nevada; pin is a representative location for the AAWSAP program.",
     "date": 2010,
     "coordinates": [
-      -77.0142,
-      38.8475
+      -115.1786,
+      36.2092
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-D146_Field_Effects_Biological_Tissues_2010.pdf"
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D146_AAWSAP-DIRD-Aneutronic-Fusion-Propulsion-II-November-1-2010.pdf"
     ],
     "type": "Point"
   },
   {
     "id": "DOW-UAP-D147",
-    "name": "DIRD: Advanced Nuclear Propulsion for Deep Space Missions (2010)",
+    "name": "AAWSAP Research Paper: Ultracapacitors for Energy and Power Storage (2010)",
     "category": "War.gov UFO files 06",
-    "description": "[DIA/AAWSAP] Technical document assessing gas core nuclear thermal rockets, magnetoplasmadynamic thrusters, and pulsed fusion concepts for high-velocity interception in cislunar space.",
+    "description": "[DIA/AAWSAP] November 2010 AAWSAP DIRD surveying ultracapacitors as high-power storage devices, comparing them with batteries and noting drawbacks such as lower energy density. It sees their most credible military and aerospace uses in pulsed power, munitions and hybrid power systems. The catalog lists Las Vegas, Nevada; pin is a representative location for the AAWSAP program.",
     "date": 2010,
     "coordinates": [
-      -77.0142,
-      38.8475
+      -115.1562,
+      36.2083
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-D147_Advanced_Nuclear_Propulsion_2010.pdf"
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D147_AAWSAP-DIRD-Ultracapacitors-as-Energy-and-Power-Storage-Devices-November-1-2010.pdf"
     ],
     "type": "Point"
   },
   {
     "id": "DOW-UAP-D148",
-    "name": "AAWSAP / AATIP $22M Federal Inquiry & Contract Audit Report (2008)",
+    "name": "AAWSAP Research Paper: Detecting and Tracking Hypersonic Vehicles (2010)",
     "category": "War.gov UFO files 06",
-    "description": "[DOW/DIA] Declassified congressional expenditure audit and procurement review detailing the $22 million Advanced Aerospace Weapon System Applications Program initiated by Senator Harry Reid.",
-    "date": 2008,
+    "description": "[DIA/AAWSAP] November 2010 AAWSAP DIRD surveying methods to detect and track hypersonic vehicles via shock waves, ionized gas, hot surfaces and wakes, including radar, infrared, LIDAR, passive radio, infrasound and seismic techniques. It argues multi-sensor systems are likely most effective. The catalog lists Las Vegas, Nevada; pin is a representative location for the AAWSAP program.",
+    "date": 2010,
     "coordinates": [
-      -77.009,
-      38.8898
+      -115.1757,
+      36.2074
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-D148_AAWSAP_22M_Contract_Audit_2008.pdf"
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D148_AAWSAP-DIRD-Detection-and-High-Resolution-Tracking-of-Vehicles-at-Hypersonic-Velocities-November-20-2010.pdf"
     ],
     "type": "Point"
   },
   {
     "id": "DOW-UAP-D149",
-    "name": "BAASS AAWSAP Security & Materials Protocol Memo (2009)",
+    "name": "AAWSAP Research Paper: MHD Air-Breathing Propulsion and Power (2010)",
     "category": "War.gov UFO files 06",
-    "description": "[DOW/DIA] Declassified security protocols established by Bigelow Aerospace Advanced Space Studies (BAASS) for the containment, analysis, and chain of custody of alleged anomalous physical materials.",
-    "date": 2009,
+    "description": "[DIA/AAWSAP] November 2010 AAWSAP DIRD surveying magnetohydrodynamic (MHD) and plasma concepts for propulsion, onboard power and aerodynamic control in hypersonic flight. It cites extreme power needs and argues Ajax-style MHD bypass concepts are not meaningful below about Mach 12. The catalog lists Las Vegas, Nevada; pin is a representative location for the AAWSAP program.",
+    "date": 2010,
     "coordinates": [
-      -115.1147,
-      36.1989
+      -115.1726,
+      36.2062
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-D149_BAASS_Security_Materials_Protocol_2009.pdf"
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D149_AAWSAP-DIRD-MHD-Air-Breathing-Propulsion-and-Power-for-Aerospace-Applications-November-21-2010.pdf"
     ],
     "type": "Point"
   },
   {
     "id": "DOW-UAP-D150",
-    "name": "Skinwalker Ranch Field Sensor & Phenomenon Reports (2009–2010)",
+    "name": "AAWSAP Research Paper: Quantum and DNA-Based Computing for Automation (2010)",
     "category": "War.gov UFO files 06",
-    "description": "[DOW/DIA] BAASS contract field investigations at Skinwalker Ranch in Uintah County, Utah, logging transient radiation spikes, magnetic anomalies, RF spectrum signals, and visual aerial contacts.",
-    "date": 2009,
+    "description": "[DIA/AAWSAP] December 2010 AAWSAP DIRD surveying quantum and DNA-based molecular computing as possible alternatives to silicon electronics for space and automation applications. It concludes both are long-term possibilities best suited to specialized or hybrid roles. The catalog lists Las Vegas, Nevada; pin is a representative location for the AAWSAP program.",
+    "date": 2010,
     "coordinates": [
-      -109.8893,
-      40.2589
+      -115.1692,
+      36.2055
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-D150_Skinwalker_Ranch_Sensor_Reports_2009_2010.pdf"
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D150_AAWSAP-DIRD-Quantum-Computing-and-Utilizing-Organic-Molecules-in-Automation-Technology-December-10-2010.pdf"
     ],
     "type": "Point"
   },
   {
     "id": "DOW-UAP-D151",
-    "name": "DIRD: Space-Time Metric Engineering & Vacuum Polarization (2010)",
+    "name": "AAWSAP Research Paper: Cognitive Limits on Controlling Multiple Unmanned Spacecraft (2010)",
     "category": "War.gov UFO files 06",
-    "description": "[DIA/AAWSAP] Theoretical analysis by Dr. Harold Puthoff investigating quantum vacuum dielectric polarizability and variable-speed-of-light metrics for aerospace vehicle propulsion.",
+    "description": "[DIA/AAWSAP] December 2010 AAWSAP DIRD estimating how many unmanned spacecraft one operator can control, using air traffic control and remote-piloting research: about 16 for simple tasks, 7 for moderately complex and 4 for complex operations. The catalog lists Las Vegas, Nevada; pin is a representative location for the AAWSAP program.",
     "date": 2010,
     "coordinates": [
-      -77.0142,
-      38.8475
+      -115.1659,
+      36.2053
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-D151_Metric_Engineering_Vacuum_Polarization_2010.pdf"
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D151_AAWSAP-DIRD-Cognitive-Limits-on-Simultaneous-Control-of-Multiple-Unmanned-Spacecraft-December-15-2010.pdf"
     ],
     "type": "Point"
   },
   {
     "id": "DOW-UAP-D152",
-    "name": "DIRD: High-Frequency Gravitational Waves Generation (2010)",
+    "name": "AAWSAP Research Paper: Negative Mass Propulsion (2011)",
     "category": "War.gov UFO files 06",
-    "description": "[DIA/AAWSAP] Technical assessment by Dr. Robert M. L. Baker examining piezoelectric resonators, laser-plasma interactions, and gravitational wave communication concepts.",
-    "date": 2010,
+    "description": "[DIA/AAWSAP] January 2011 AAWSAP DIRD examining whether negative mass could exist and reduce the energy cost of spaceflight, including creating it with extreme fields or finding it in deep gravitational wells. It concludes the concept rests on premises that remain unestablished. The catalog lists Las Vegas, Nevada; pin is a representative location for the AAWSAP program.",
+    "date": 2011,
     "coordinates": [
-      -77.0142,
-      38.8475
+      -115.1478,
+      36.232
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-D152_High_Frequency_Gravitational_Waves_2010.pdf"
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D152_AAWSAP-DIRD-Negative-Mass-Propulsion-January-3-2011.pdf"
     ],
     "type": "Point"
   },
   {
-    "id": "DOW-UAP-PR161",
-    "name": "NORAD Northern Airspace High-Altitude Sensor Track I (2024)",
+    "id": "DOW-UAP-D153",
+    "name": "AAWSAP Research Paper: Quantum Tomography of Negative Energy States (2011)",
     "category": "War.gov UFO files 06",
-    "description": "[DOW/NORAD] E-3 Sentry AWACS radar and electro-optical sensor tracking an unidentified cylindrical object operating at 65,000 feet over northern Alaska with zero radar transponder response.",
+    "description": "[DIA/AAWSAP] January 2011 AAWSAP DIRD proposing quantum optical homodyne tomography to detect and map negative-energy (\"sub-vacuum\") states such as Casimir effects and squeezed light. It notes only microscopic, transient negative-energy effects have been realized in laboratories. The catalog lists Las Vegas, Nevada; pin is a representative location for the AAWSAP program.",
+    "date": 2011,
+    "coordinates": [
+      -115.1492,
+      36.2351
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D153_AAWSAP-DIRD-Quantum-Tomography-of-Negative-Energy-States-in-the-Vacuum-January-11-2011.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D154",
+    "name": "Transcript of Capt. Edward J. Ruppelt's UFO Presentation, Boston (1952)",
+    "category": "War.gov UFO files 06",
+    "description": "[DOW/USAF] Transcript of a March 1952 presentation in Boston by Capt. Edward J. Ruppelt on the Air Force's reorganized UFO investigation. He said about 20% of roughly 800 reviewed cases remained unexplained, noted report concentrations near Los Alamos, Albuquerque and Oak Ridge, and called for systematic data collection.",
+    "date": 1952,
+    "coordinates": [
+      -71.0709,
+      42.3601
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-D154_Transcript-of-a-Presentation-by-Captain-Edward-J-Ruppelt-1952.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-PR130",
+    "name": "CENTCOM Infrared Still Image: UAP With Trail, Iraq (2022)",
+    "category": "War.gov UFO files 06",
+    "description": "[DOW/CENTCOM] Still image from an infrared system aboard a U.S. military system, submitted by CENTCOM to AARO in 2022, showing one area of contrast in the reticle and an elongated one with a trail in the lower third. Mission report DOW-UAP-D106 described the UAP flying sporadically at 80-180 mph. Location given only as Iraq; pin is a representative location.",
+    "date": 2022,
+    "coordinates": [
+      43.6793,
+      33.2112
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-PR130_Unresolved-UAP-Report-Iraq-2022.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-PR131",
+    "name": "CENTCOM Infrared Still Image: Two Areas of Contrast, Iraq (2022)",
+    "category": "War.gov UFO files 06",
+    "description": "[DOW/CENTCOM] Still image from an infrared system aboard a U.S. military system, submitted by CENTCOM to AARO in 2022, showing one area of contrast near center and an elongated one with a trail in the top third. Mission report DOW-UAP-D106 described the UAP flying sporadically at 80-180 mph. Location given only as Iraq; pin is a representative location.",
+    "date": 2022,
+    "coordinates": [
+      43.6913,
+      33.2232
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.war.gov/medialink/ufo/sept-18/release-06/assets/DOW-UAP-PR131_Unresolved-UAP-Report-Iraq-2022.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-PR133",
+    "name": "CENTCOM 4:58 Infrared Video: Round White UAP Tracked, Middle East (2024)",
+    "category": "War.gov UFO files 06",
+    "description": "[DOW/CENTCOM] 4-minute 58-second infrared video from a U.S. military platform, submitted by CENTCOM to AARO; the description dates the footage to 2024 (catalog title says 2025). The sensor repeatedly tracks and reacquires an area of contrast; mission report DOW-UAP-D107 described a white round object moving up to 500 mph. Location given only as the Middle East; pin is a representative location.",
     "date": 2024,
     "coordinates": [
-      -149.4937,
-      64.2008
+      51.494,
+      26.5104
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://www.dvidshub.net/video/1010381",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-PR161_NORAD_Northern_Track_1.pdf"
+      "https://www.dvidshub.net/video/1023396"
     ],
     "type": "Point"
   },
   {
-    "id": "DOW-UAP-PR162",
-    "name": "NORAD Northern Airspace Intercept Recording II (2024)",
+    "id": "DOW-UAP-PR135",
+    "name": "CENTCOM Infrared Video: Group of Six Spherical UAP, Middle East (2025)",
     "category": "War.gov UFO files 06",
-    "description": "[DOW/NORAD] F-22 Raptor cockpit HUD and AIM-9X sensor recording during a high-altitude visual intercept of a metallic spherical object displaying rapid station-keeping against 70-knot arctic crosswinds.",
-    "date": 2024,
-    "coordinates": [
-      -148.8,
-      65.1
-    ],
-    "source": "Department of War PURSUE Release 6",
-    "images": [
-      "https://www.dvidshub.net/video/1010382",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-PR162_NORAD_Northern_Track_2.pdf"
-    ],
-    "type": "Point"
-  },
-  {
-    "id": "DOW-UAP-PR163",
-    "name": "NORAD Arctic Boundary Multi-Spectral Optical Capture (2025)",
-    "category": "War.gov UFO files 06",
-    "description": "[DOW/NORAD] Ground-based high-altitude telescope array video recording anomalous luminous geometry descending into the Beaufort Sea with no splash or thermal wake.",
+    "description": "[DOW/CENTCOM] 1-minute infrared video from a U.S. military platform, submitted by CENTCOM to AARO in 2025, showing several areas of contrast transiting and being tracked. Mission report DOW-UAP-D108 described six small spherical objects grouped together, seemingly agile and frequently changing direction, at an estimated 480 mph. Location given only as the Middle East; pin is a representative location.",
     "date": 2025,
     "coordinates": [
-      -150.2,
-      70.5
+      51.506,
+      26.5104
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://www.dvidshub.net/video/1010383",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-PR163_Arctic_Boundary_Optical.pdf"
+      "https://www.dvidshub.net/video/1023397"
     ],
     "type": "Point"
   },
   {
-    "id": "DOW-UAP-PR164",
-    "name": "NORAD Alert Fighter FLIR Video (2025)",
+    "id": "DOW-UAP-PR140",
+    "name": "CENTCOM 1:47 EO/IR Video: UAP Tracked, Middle East (2022)",
     "category": "War.gov UFO files 06",
-    "description": "[DOW/NORAD] Forward Looking Infrared recording from an alert fighter squadron capturing an octagonal object hovering silently at FL400 before accelerating vertically out of sensor lock.",
-    "date": 2025,
+    "description": "[DOW/CENTCOM] 1-minute 47-second electro-optical/infrared video from a U.S. military platform, submitted by CENTCOM to AARO in 2022; the sensor switches between modes while tracking an area of contrast. Mission report DOW-UAP-D109 described the UAP traveling at 80-180 mph. Location given only as the Middle East; pin is a representative location.",
+    "date": 2022,
     "coordinates": [
-      -147.5,
-      63.8
+      51.506,
+      26.4896
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://www.dvidshub.net/video/1010384",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-PR164_Alert_Fighter_FLIR.pdf"
+      "https://www.dvidshub.net/video/1023398"
     ],
     "type": "Point"
   },
   {
-    "id": "DOW-UAP-PR165",
-    "name": "NORAD High-Altitude Telemetry & Acoustic Logs (2026)",
+    "id": "DOW-UAP-PR141",
+    "name": "CENTCOM 2:36 EO/IR Video: UAP Tracked, Middle East (2022)",
     "category": "War.gov UFO files 06",
-    "description": "[DOW/NORAD] Consolidated radar return telemetry and infrasound monitoring logs documenting sustained subsonic UAP activity over the Yukon border.",
-    "date": 2026,
+    "description": "[DOW/CENTCOM] 2-minute 36-second electro-optical and infrared video from a U.S. military platform, submitted by CENTCOM to AARO in 2022, tracking an area of contrast intermittently, with a second area of contrast briefly appearing. Mission report DOW-UAP-D109 described the UAP traveling at 80-180 mph. Location given only as the Middle East; pin is a representative location.",
+    "date": 2022,
     "coordinates": [
-      -141,
-      64
+      51.488,
+      26.5
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://www.dvidshub.net/video/1010385",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-PR165_Yukon_Telemetry_Log.pdf"
+      "https://www.dvidshub.net/video/1023400"
     ],
     "type": "Point"
   },
   {
-    "id": "DOW-UAP-PR166",
-    "name": "Atlantic Fleet Range Complex EO/IR Footage I (2025)",
+    "id": "DOW-UAP-PR143",
+    "name": "INDOPACOM 19-Second Infrared Video: UAP Tracked, Yellow Sea (2023)",
     "category": "War.gov UFO files 06",
-    "description": "[DOW/USN] Carrier Strike Group shipboard electro-optical tracking video showing multiple small disc-shaped objects flying against Atlantic gale-force winds off Virginia Beach.",
-    "date": 2025,
+    "description": "[DOW/INDOPACOM] 19-second infrared video from a U.S. military platform, submitted by U.S. Indo-Pacific Command to AARO in 2023; the sensor pans to keep an area of contrast centered in frame. Location given only as the Yellow Sea; pin is a representative location.",
+    "date": 2023,
     "coordinates": [
-      -75,
-      36
+      123.512,
+      35.5
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://www.dvidshub.net/video/1010386",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-PR166_Atlantic_Range_EOIR_1.pdf"
+      "https://www.dvidshub.net/video/1023403"
     ],
     "type": "Point"
   },
   {
-    "id": "DOW-UAP-PR167",
-    "name": "Atlantic Fleet Range Complex Radar Screen Recording II (2025)",
+    "id": "DOW-UAP-PR144",
+    "name": "INDOPACOM 27-Second Infrared Video: UAP Tracked, Yellow Sea (2023)",
     "category": "War.gov UFO files 06",
-    "description": "[DOW/USN] Aegis SPY-1 radar console recording documenting high-velocity trans-medium transitions of contacts entering the ocean at hypersonic speeds without deceleration signatures.",
-    "date": 2025,
+    "description": "[DOW/INDOPACOM] 27-second infrared video from a U.S. military platform, submitted by U.S. Indo-Pacific Command to AARO in 2023; the sensor increases magnification and pans to keep an area of contrast centered. Location given only as the Yellow Sea; pin is a representative location.",
+    "date": 2023,
     "coordinates": [
-      -74.8,
-      35.9
+      123.5037,
+      35.5114
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://www.dvidshub.net/video/1010387",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-PR167_Atlantic_Range_Aegis_Radar.pdf"
+      "https://www.dvidshub.net/video/1023404"
     ],
     "type": "Point"
   },
   {
-    "id": "DOW-UAP-PR168",
-    "name": "Atlantic Fleet Range Complex Night Vision Pod Recording (2025)",
+    "id": "DOW-UAP-PR148",
+    "name": "INDOPACOM Infrared Video: UAP Tracked, East China Sea (2023)",
     "category": "War.gov UFO files 06",
-    "description": "[DOW/USN] F/A-18F ATFLIR sensor recording in night vision mode capturing pulsating triangular geometric formations hovering over naval operational training warning areas.",
-    "date": 2025,
+    "description": "[DOW/INDOPACOM] 59-second infrared video from a U.S. military platform, submitted by U.S. Indo-Pacific Command to AARO in 2023; the sensor pans to track an area of contrast, then increases magnification. Location given only as the East China Sea; pin is a representative location.",
+    "date": 2023,
     "coordinates": [
-      -75.2,
-      36.2
+      125.0,
+      29.0
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://www.dvidshub.net/video/1010388",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-PR168_Atlantic_Range_Night_Vision.pdf"
+      "https://www.dvidshub.net/video/1023405"
     ],
     "type": "Point"
   },
   {
-    "id": "DOW-UAP-PR169",
-    "name": "Atlantic Fleet Range Complex Subsurface Hydrophone Logs (2026)",
+    "id": "DOW-UAP-PR150",
+    "name": "INDOPACOM 57-Second Infrared Video: UAP Tracked, Yellow Sea (2023)",
     "category": "War.gov UFO files 06",
-    "description": "[DOW/USN] Passive sonar array and hydrophone network recordings tracking anomalous fast-moving submerged objects (USOs) traveling at exceeding 200 knots.",
-    "date": 2026,
+    "description": "[DOW/INDOPACOM] 57-second infrared video from a U.S. military platform, submitted by U.S. Indo-Pacific Command to AARO in 2023; an area of contrast enters from the bottom edge and is tracked until the platform's own structure occludes the sensor. Location given only as the Yellow Sea; pin is a representative location.",
+    "date": 2023,
     "coordinates": [
-      -74.5,
-      35.7
+      123.5037,
+      35.4886
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://www.dvidshub.net/video/1010389",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-PR169_Atlantic_Hydrophone_Logs.pdf"
+      "https://www.dvidshub.net/video/1023406"
     ],
     "type": "Point"
   },
   {
-    "id": "DOW-UAP-PR170",
-    "name": "Atlantic Fleet Range Complex Pilot Debrief Video (2026)",
+    "id": "DOW-UAP-PR151",
+    "name": "INDOPACOM 49-Second Infrared Video: UAP Tracked, Yellow Sea (2023)",
     "category": "War.gov UFO files 06",
-    "description": "[DOW/USN] Declassified pilot debriefing session documenting close-encounter near-miss incidents and visual descriptions of translucent sphere-within-cube craft.",
-    "date": 2026,
+    "description": "[DOW/INDOPACOM] 49-second infrared video from a U.S. military platform, submitted by U.S. Indo-Pacific Command to AARO in 2023; the sensor pans and briefly increases magnification to track an area of contrast. Location given only as the Yellow Sea; pin is a representative location.",
+    "date": 2023,
     "coordinates": [
-      -76,
-      36.8
+      123.4903,
+      35.5071
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://www.dvidshub.net/video/1010390",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-PR170_Atlantic_Pilot_Debrief.pdf"
+      "https://www.dvidshub.net/video/1023408"
     ],
     "type": "Point"
   },
   {
-    "id": "DOW-UAP-PR171",
-    "name": "White Sands Missile Range High-Speed Optic Track I (2026)",
+    "id": "DOW-UAP-PR152",
+    "name": "INDOPACOM 1:38 Infrared Video: UAP Tracked, Yellow Sea (2023)",
     "category": "War.gov UFO files 06",
-    "description": "[DOW/USA] High-speed cinetheodolite optical tracking video recording a reflective oblate spheroid executing instantaneous 90-degree vector changes at Mach 8.",
-    "date": 2026,
+    "description": "[DOW/INDOPACOM] 1-minute 38-second infrared video from a U.S. military platform, submitted by U.S. Indo-Pacific Command to AARO in 2023; the sensor pans throughout to keep an area of contrast centered. Location given only as the Yellow Sea; pin is a representative location.",
+    "date": 2023,
     "coordinates": [
-      -106.4069,
-      32.3831
+      123.4903,
+      35.4929
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://www.dvidshub.net/video/1010391",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-PR171_White_Sands_Optic_Track_1.pdf"
+      "https://www.dvidshub.net/video/1023410"
     ],
     "type": "Point"
   },
   {
-    "id": "DOW-UAP-PR172",
-    "name": "White Sands Missile Range Telemetry & Radio Interference Logs (2026)",
+    "id": "DOW-UAP-PR159",
+    "name": "Tremonton, Utah Film of Bright Airborne Objects (1952)",
     "category": "War.gov UFO files 06",
-    "description": "[DOW/USA] Range telemetry instrumentation data detailing broad-spectrum RF jamming and sensor synchronization loss during UAP boundary incursions.",
-    "date": 2026,
+    "description": "[DOW/USAF] Digitized 16mm Kodachrome film shot July 2, 1952 near Tremonton, Utah, by Navy Chief Warrant Officer Delbert C. Newhouse of a group of bright airborne objects, later reviewed by Project Blue Book without conclusive resolution. From 55 seconds on, the print shows unrelated sewing-equipment footage.",
+    "date": 1952,
     "coordinates": [
-      -106.45,
-      32.42
+      -112.1652,
+      41.7116
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://www.dvidshub.net/video/1010392",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-PR172_White_Sands_Telemetry.pdf"
+      "https://www.dvidshub.net/video/1023402"
     ],
     "type": "Point"
   },
   {
-    "id": "DOW-UAP-PR173",
-    "name": "White Sands Missile Range Thermal Tracking Array Video (2026)",
+    "id": "DOW-UAP-PR160",
+    "name": "Audio of Capt. Edward J. Ruppelt's UFO Presentation, Boston (1952)",
     "category": "War.gov UFO files 06",
-    "description": "[DOW/USA] Multi-aperture infrared sensor recording showing a cold, unheated diamond-shaped silhouette hovering over missile launch complexes.",
-    "date": 2026,
+    "description": "[DOW/USAF] Audio recording of a March 1952 presentation in Boston by Capt. Edward J. Ruppelt on the Air Force's reorganized UFO investigation. He said about 20% of roughly 800 reviewed cases remained unexplained, noted report concentrations near Los Alamos, Albuquerque and Oak Ridge, and called for systematic data collection.",
+    "date": 1952,
     "coordinates": [
-      -106.38,
-      32.35
+      -71.0469,
+      42.3601
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://www.dvidshub.net/video/1010393",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-PR173_White_Sands_Thermal_Array.pdf"
+      "https://www.dvidshub.net/video/1023407"
     ],
     "type": "Point"
   },
   {
-    "id": "DOW-UAP-PR174",
-    "name": "White Sands Missile Range Radar Trajectory Reconstruction (2026)",
+    "id": "LLE-UAP-PR001",
+    "name": "Police Phone Video: Silent Flashing Light, Colorado (2023)",
     "category": "War.gov UFO files 06",
-    "description": "[DOW/USA] 3D spatial flight path reconstruction illustrating continuous acceleration without deceleration phases or acoustic sonic booms.",
-    "date": 2026,
+    "description": "[LLE] 1-minute 19-second cellphone video submitted to AARO by a local law enforcement officer in October 2023, panning and zooming on an apparent light source the officer described as silent with red, blue and green flashing lights. AARO blurred the bottom half for privacy. Location given only as Colorado; pin is a representative location.",
+    "date": 2023,
     "coordinates": [
-      -106.5,
-      32.45
+      -105.538,
+      39.0
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://www.dvidshub.net/video/1010394",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-PR174_White_Sands_Trajectory_Recon.pdf"
+      "https://www.dvidshub.net/video/1023409"
     ],
     "type": "Point"
   },
   {
-    "id": "DOW-UAP-PR175",
-    "name": "White Sands Range Safety Incident Summary (2026)",
+    "id": "LLE-UAP-PR002",
+    "name": "Police Phone Video: 15-Minute View of Flashing Light, Colorado (2023)",
     "category": "War.gov UFO files 06",
-    "description": "[DOW/USA] Official range safety officer memorandum documenting mission hold commands caused by persistent unidentified aerial incursions across active firing lanes.",
-    "date": 2026,
+    "description": "[LLE] 15-minute cellphone video submitted to AARO by a local law enforcement officer in October 2023, keeping an apparent light source centered throughout; the officer described it as silent with red, blue and green flashing lights. AARO blurred the bottom half for privacy. Location given only as Colorado; pin is a representative location.",
+    "date": 2023,
     "coordinates": [
-      -106.35,
-      32.3
+      -105.55,
+      38.988
     ],
     "source": "Department of War PURSUE Release 6",
     "images": [
-      "https://www.dvidshub.net/video/1010395",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_06/Sep_18/documents/DOW-UAP-PR175_White_Sands_Safety_Summary.pdf"
+      "https://www.dvidshub.net/video/1023412"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "LLE-UAP-PR003",
+    "name": "Police Phone Video: 27-Second Zoom on Flashing Light, Colorado (2023)",
+    "category": "War.gov UFO files 06",
+    "description": "[LLE] 27-second cellphone video submitted to AARO by a local law enforcement officer in October 2023, zooming in on an apparent light source described as silent with red, blue and green flashing lights. AARO blurred the bottom half of the first 2 seconds for privacy. Location given only as Colorado; pin is a representative location.",
+    "date": 2023,
+    "coordinates": [
+      -105.55,
+      39.012
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.dvidshub.net/video/1023414"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "LLE-UAP-PR004",
+    "name": "Police Phone Video: Flashing Light and Passing Vehicles, Colorado (2023)",
+    "category": "War.gov UFO files 06",
+    "description": "[LLE] 1-minute 42-second cellphone video from a local law enforcement officer focused on an apparent light source described as silent with red, blue and green flashing lights; approaching vehicles affect the camera's autofocus. Catalog dates it October 2023, though the description says January 2024. Location given only as Colorado; pin is a representative location.",
+    "date": 2023,
+    "coordinates": [
+      -105.562,
+      39.0
+    ],
+    "source": "Department of War PURSUE Release 6",
+    "images": [
+      "https://www.dvidshub.net/video/1023416"
     ],
     "type": "Point"
   }

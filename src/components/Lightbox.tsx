@@ -375,6 +375,11 @@ export default function Lightbox({
                 textTransform: 'none' 
               }}>
                 Copyright North Beast LLC 2026.<br /> All rights reserved.
+                {/* Legal links open in a new tab so the visitor's place on the map is kept. */}
+                <nav aria-label="Legal" style={{ display: 'flex', gap: '16px', marginTop: '8px', fontSize: '11px', fontWeight: 'bold', letterSpacing: '1px' }}>
+                  <a href="/privacy" target="_blank" rel="noopener" style={{ color: 'inherit', textDecoration: 'underline' }}>PRIVACY</a>
+                  <a href="/terms" target="_blank" rel="noopener" style={{ color: 'inherit', textDecoration: 'underline' }}>TERMS</a>
+                </nav>
               </div>
             </div>
             

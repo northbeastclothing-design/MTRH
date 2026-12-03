@@ -2358,7 +2358,7 @@ function App() {
       const hasUfoActive = activeLayers['UFOs - War.gov'] || activeLayers['UFOs - Brazillian Archives'] || activeLayers['UFOs - Sightings'] || activeLayers['Government Conspiracies'];
       if (hasUfoActive && ufoData.length === 0) {
         try {
-          const [ufo1, ufo2, war1, war2, war3, war4, war5, war6, br] = await Promise.all([
+          const [ufo1, ufo2, war1, war2, war3, war4, war5, war6, war7, war8, br] = await Promise.all([
             import('./ufoData-1.json'),
             import('./ufoData-2.json'),
             import('./warGovData.json'),
@@ -2367,6 +2367,8 @@ function App() {
             import('./warGovData-4.json'),
             import('./warGovData-5.json'),
             import('./warGovData-6.json'),
+            import('./warGovData-7.json'),
+            import('./warGovData-8.json'),
             import('./brazilianUfoData.json')
           ]);
           setUfoData([
@@ -2378,6 +2380,8 @@ function App() {
             ...getSafeData(war4),
             ...getSafeData(war5),
             ...getSafeData(war6),
+            ...getSafeData(war7),
+            ...getSafeData(war8),
             ...getSafeData(br)
           ]);
         } catch (err) {
@@ -2650,7 +2654,7 @@ function App() {
           const relA = getWarGovReleaseInfo(a).id;
           const relB = getWarGovReleaseInfo(b).id;
           if (relB !== relA) {
-            return relB - relA; // Newest release first (6 -> 5 -> 4 -> 3 -> 2 -> 1)
+            return relB - relA; // Newest release first (8 -> 7 -> ... -> 1)
           }
         }
 
@@ -4918,7 +4922,7 @@ function App() {
                                 borderBottom: `1px solid ${theme.borderLight}`,
                                 marginBottom: '6px'
                               }}>
-                                {[6, 5, 4, 3, 2, 1].map(rNum => (
+                                {[8, 7, 6, 5, 4, 3, 2, 1].map(rNum => (
                                   <button
                                     key={`mob-quick-rel-${rNum}`}
                                     onClick={(e) => {
@@ -7769,6 +7773,12 @@ function App() {
                   </form>
                 </div>
 
+                {/* Legal links open in a new tab so the visitor's place on the map is kept. */}
+                <nav aria-label="Legal" style={{ display: 'flex', justifyContent: 'center', gap: '20px', fontSize: '11px', fontWeight: 'bold', letterSpacing: '1px' }}>
+                  <a href="/privacy" target="_blank" rel="noopener" style={{ color: isMapDarkMode ? '#000000' : '#ffffff', textDecoration: 'underline' }}>PRIVACY</a>
+                  <a href="/terms" target="_blank" rel="noopener" style={{ color: isMapDarkMode ? '#000000' : '#ffffff', textDecoration: 'underline' }}>TERMS</a>
+                </nav>
+
                 <div style={{ opacity: 0.5, color: isMapDarkMode ? 'rgba(0,0,0,0.5)' : 'rgba(255,255,255,0.5)', fontSize: '9px', textAlign: 'center', marginTop: '16px' }}>
                   Copyright North Beast LLC 2026.<br />All rights reserved.
                 </div>
@@ -8576,7 +8586,7 @@ function App() {
                                           borderBottom: `1px solid ${theme.borderLight}`,
                                           marginBottom: '8px'
                                         }}>
-                                          {[6, 5, 4, 3, 2, 1].map(rNum => (
+                                          {[8, 7, 6, 5, 4, 3, 2, 1].map(rNum => (
                                             <button
                                               key={`desk-quick-rel-${rNum}`}
                                               onClick={(e) => {

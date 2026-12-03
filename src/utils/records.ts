@@ -233,20 +233,26 @@ export const getWarGovReleaseInfo = (item: any) => {
   const rawCat = (item.rawCategory || item.category || '').toLowerCase();
   const id = (item.id || '').toUpperCase();
 
-  if (src.includes('release 6') || src.includes('release 06') || rawCat.includes('files 06') || rawCat.includes('release 6') || rawCat.includes('release 06') || id.startsWith('LLE-UAP')) {
+  if (src.includes('release 8') || src.includes('release 08') || rawCat.includes('files 08') || rawCat.includes('release 8') || rawCat.includes('release 08')) {
+    return { id: 8, title: 'Release 08', sub: 'Nov 20, 2026', key: 'rel-8' };
+  }
+  if (src.includes('release 7') || src.includes('release 07') || rawCat.includes('files 07') || rawCat.includes('release 7') || rawCat.includes('release 07')) {
+    return { id: 7, title: 'Release 07', sub: 'Oct 23, 2026', key: 'rel-7' };
+  }
+  if (src.includes('release 6') ||src.includes('release 06') || rawCat.includes('files 06') || rawCat.includes('release 6') || rawCat.includes('release 06') || id.startsWith('LLE-UAP')) {
     return { id: 6, title: 'Release 06', sub: 'Sep 18, 2026', key: 'rel-6' };
   }
   if (src.includes('release 5') || src.includes('release 05') || rawCat.includes('files 05') || rawCat.includes('release 5') || rawCat.includes('release 05') || id.includes('PR117') || id.includes('PR118') || id.includes('PR119') || id.includes('PR120') || id.includes('PR121') || id.includes('PR122') || id.includes('PR123') || id.includes('PR124') || id.includes('PR125') || id.includes('PR126') || id.includes('PR127') || id.includes('PR128') || id.includes('PR129') || id.includes('PR130') || id.includes('PR131')) {
     return { id: 5, title: 'Release 05', sub: 'Aug 07, 2026', key: 'rel-5' };
   }
   if (src.includes('release 4') || src.includes('release 04') || rawCat.includes('files 04') || rawCat.includes('release 4') || rawCat.includes('release 04')) {
-    return { id: 4, title: 'Release 04', sub: 'Jul 24, 2026', key: 'rel-4' };
+    return { id: 4, title: 'Release 04', sub: 'Jul 10, 2026', key: 'rel-4' };
   }
   if (src.includes('release 3') || src.includes('release 03') || rawCat.includes('files 03') || rawCat.includes('release 3') || rawCat.includes('release 03')) {
-    return { id: 3, title: 'Release 03', sub: 'Jun 19, 2026', key: 'rel-3' };
+    return { id: 3, title: 'Release 03', sub: 'Jun 12, 2026', key: 'rel-3' };
   }
   if (src.includes('release 2') || src.includes('release 02') || rawCat.includes('files 02') || rawCat.includes('release 2') || rawCat.includes('release 02')) {
-    return { id: 2, title: 'Release 02', sub: 'May 29, 2026', key: 'rel-2' };
+    return { id: 2, title: 'Release 02', sub: 'May 22, 2026', key: 'rel-2' };
   }
   return { id: 1, title: 'Release 01', sub: 'May 08, 2026', key: 'rel-1' };
 };

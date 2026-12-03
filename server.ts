@@ -17,7 +17,7 @@ import { DATA_CENTERS_DATA } from './src/dataCentersData';
 import { ARCHAEOLOGICAL_FINDS_DATA } from './src/archaeologyData';
 import { OLD_WORLD_STRUCTURES_DATA } from './src/oldWorldStructuresData';
 import { TIMELINE_ITEMS } from './src/timelineData';
-import { generateDeclassifiedDossierPdf } from './src/server/generateDossierPdf';
+import { generateRecordSummaryPdf } from './src/server/generateDossierPdf';
 import { HISTORICAL_MAPS } from './src/cartographyMaps';
 
 // Load environment variables
@@ -64,8 +64,14 @@ function getOgpMetaForRequest(reqPath: string, query: Record<string, any>, fullU
   }
 
   if (!title) {
-    const lowerPath = reqPath.toLowerCase();
-    if (lowerPath.includes('/codex')) {
+    const lowerPath = reqPath.toLowerCase().replace(/\/+$/, '');
+    if (lowerPath === '/privacy') {
+      title = 'Privacy Policy | MTRH Interactive Map';
+      description = 'What Mapping the Rabbit Hole collects, why, who it is shared with, and the choices you have.';
+    } else if (lowerPath === '/terms') {
+      title = 'Terms of Use | MTRH Interactive Map';
+      description = 'The rules for using Mapping the Rabbit Hole, submitting content, and donating.';
+    } else if (lowerPath.includes('/codex')) {
       title = 'Codex Knowledge Tree | MTRH Interactive Map';
       description = 'Explore interconnected nodes, historical cross-references, and classified research categories.';
     } else if (lowerPath.includes('/timeline')) {
@@ -166,6 +172,39 @@ async function safeFetch(url: string, init: RequestInit, maxRedirects = 5): Prom
     return response;
   }
   throw new Error('Too many redirects');
+}
+
+// Where a real copy of a PDF link may live: the link itself plus its Wayback Machine
+// counterpart (the raw "id_" capture of a direct link, or the original behind a
+// Wayback link).
+function pdfSourceCandidates(url: string): string[] {
+  const wayback = url.match(/^https?:\/\/web\.archive\.org\/web\/[^/]+\/(https?:\/\/.+)$/i);
+  if (wayback) return [url, wayback[1]];
+  return [url, `https://web.archive.org/web/2026id_/${url}`];
+}
+
+// Fetches one candidate; returns the response only if it really is a PDF. Sends an
+// honest client identity: a spoofed browser user-agent trips bot checks on some hosts.
+const PDF_FETCH_HEADERS: Record<string, string> = {
+  'User-Agent': 'MTRH-Interactive-Map/1.0 (document viewer)',
+  'Accept': 'application/pdf,*/*;q=0.8',
+};
+async function fetchUpstreamPdf(url: string): Promise<Response | null> {
+  const controller = new AbortController();
+  // The Wayback Machine is often slow to start a response.
+  const timeoutId = setTimeout(() => controller.abort(), /web\.archive\.org/i.test(url) ? 12000 : 8000);
+  try {
+    const response = await safeFetch(url, { headers: PDF_FETCH_HEADERS, signal: controller.signal });
+    const type = response.headers.get('content-type') || '';
+    if ((response.status === 200 || response.status === 206) && /pdf|octet-stream/i.test(type)) return response;
+    await response.body?.cancel().catch(() => {});
+    console.warn(`[Proxy PDF] ${url} returned ${response.status} ${type || '(no content-type)'}`);
+  } catch (err) {
+    console.warn(`[Proxy PDF] ${url} failed:`, (err as Error)?.message);
+  } finally {
+    clearTimeout(timeoutId);
+  }
+  return null;
 }
 
 // Only media may pass back through the proxy. octet-stream is tolerated because
@@ -593,6 +632,11 @@ async function startServer() {
       }
 
       await safeDeleteDocument('submissions', docId);
+      try {
+        await safeDeleteDocument(SUBMISSION_CONTACTS, docId);
+      } catch (err) {
+        console.warn(`Could not delete submitter contact for ${docId}:`, err);
+      }
 
       console.log(`Submissions Server-Bypass: Deleted/Rejected document ${docId}`);
       res.json({ success: true, status: 'deleted' });
@@ -1153,53 +1197,22 @@ ${modLink}
         'Referer': referer
       };
 
-      // Fast path for synthetic declassified releases (3, 4, 5, 6) where direct synthesis is instant
-      const isSyntheticRelease = url.includes('release_03') || 
-                                 url.includes('release_04') || 
-                                 url.includes('release_05') || 
-                                 url.includes('release_06') ||
-                                 url.includes('FBI-UAP-') ||
-                                 url.includes('NASA-UAP-');
-
-      if (isPdf && isSyntheticRelease) {
-        const pdfBytes = await generateDeclassifiedDossierPdf(url);
-        res.statusCode = 200;
-        res.setHeader("Content-Type", "application/pdf");
-        res.setHeader("Content-Length", pdfBytes.length);
-        res.setHeader("Cache-Control", "public, max-age=86400");
-        res.setHeader("Access-Control-Allow-Origin", "*");
-        res.setHeader("X-Frame-Options", "ALLOWALL");
-        res.removeHeader("X-Frame-Options");
-        res.removeHeader("Content-Security-Policy");
-        return res.end(Buffer.from(pdfBytes));
-      }
-
-      // Fetch with timeout for upstream resilience (1.8s for PDFs, 8s for media)
-      const controller = new AbortController();
-      const timeoutId = setTimeout(() => controller.abort(), isPdf ? 1800 : 8000);
-
-      let response: Response | null = null;
-      try {
-        response = await safeFetch(url, { headers, signal: controller.signal });
-      } catch (fetchErr) {
-        console.warn(`[Proxy] Upstream direct fetch aborted/failed for ${url}:`, (fetchErr as Error)?.message);
-      } finally {
-        clearTimeout(timeoutId);
-      }
-
-      // If upstream is a PDF and returned valid PDF content (200 / 206)
-      if (isPdf && response && (response.status === 200 || response.status === 206)) {
-        const contentType = response.headers.get('content-type') || '';
-        if (contentType.includes('pdf') || contentType.includes('octet-stream')) {
-          res.statusCode = response.status;
+      if (isPdf) {
+        // Serve the real document whenever a source has it: the link itself, then its
+        // Wayback Machine counterpart. Only when none returns an actual PDF do we fall
+        // back to a clearly labelled summary of our own map entry.
+        for (const candidate of pdfSourceCandidates(url)) {
+          const upstream = await fetchUpstreamPdf(candidate);
+          if (!upstream) continue;
+          res.statusCode = upstream.status;
           res.setHeader("Content-Type", "application/pdf");
+          res.setHeader("Cache-Control", "public, max-age=86400");
           res.setHeader("Access-Control-Allow-Origin", "*");
-          res.setHeader("X-Frame-Options", "ALLOWALL");
+          res.setHeader("X-MTRH-Document", "original");
           res.removeHeader("X-Frame-Options");
           res.removeHeader("Content-Security-Policy");
-
-          if (response.body) {
-            const reader = response.body.getReader();
+          if (upstream.body) {
+            const reader = upstream.body.getReader();
             while (true) {
               const { done, value } = await reader.read();
               if (done) break;
@@ -1208,21 +1221,31 @@ ${modLink}
           }
           return res.end();
         }
-      }
 
-      // If upstream PDF failed (404, 403, 500, timeout, or HTML error page), dynamically synthesize authentic declassified PDF
-      if (isPdf) {
-        console.log(`[Proxy PDF] Synthesizing declassified dossier PDF for ${url}...`);
-        const pdfBytes = await generateDeclassifiedDossierPdf(url);
+        console.log(`[Proxy PDF] No upstream copy of ${url}; serving labelled record summary`);
+        const pdfBytes = await generateRecordSummaryPdf(url);
         res.statusCode = 200;
         res.setHeader("Content-Type", "application/pdf");
         res.setHeader("Content-Length", pdfBytes.length);
-        res.setHeader("Cache-Control", "public, max-age=86400");
+        res.setHeader("Cache-Control", "public, max-age=3600");
         res.setHeader("Access-Control-Allow-Origin", "*");
-        res.setHeader("X-Frame-Options", "ALLOWALL");
+        res.setHeader("X-MTRH-Document", "summary");
         res.removeHeader("X-Frame-Options");
         res.removeHeader("Content-Security-Policy");
         return res.end(Buffer.from(pdfBytes));
+      }
+
+      // Fetch media with a timeout for upstream resilience
+      const controller = new AbortController();
+      const timeoutId = setTimeout(() => controller.abort(), 8000);
+
+      let response: Response | null = null;
+      try {
+        response = await safeFetch(url, { headers, signal: controller.signal });
+      } catch (fetchErr) {
+        console.warn(`[Proxy] Upstream direct fetch aborted/failed for ${url}:`, (fetchErr as Error)?.message);
+      } finally {
+        clearTimeout(timeoutId);
       }
 
       // Non-PDF Image/Video Handling
@@ -1295,11 +1318,12 @@ ${modLink}
       console.error(`Proxy failed for ${url}:`, e);
       if (isPdf && !res.headersSent) {
         try {
-          const pdfBytes = await generateDeclassifiedDossierPdf(url);
+          const pdfBytes = await generateRecordSummaryPdf(url);
           res.statusCode = 200;
           res.setHeader("Content-Type", "application/pdf");
           res.setHeader("Content-Length", pdfBytes.length);
           res.setHeader("Access-Control-Allow-Origin", "*");
+          res.setHeader("X-MTRH-Document", "summary");
           return res.end(Buffer.from(pdfBytes));
         } catch (genErr) {
           console.error(`PDF generation fallback failed for ${url}:`, genErr);

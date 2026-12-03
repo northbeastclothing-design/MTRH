@@ -1,9 +1,89 @@
 [
   {
-    "id": "DOW-UAP-D099",
-    "name": "Intelligence Review of 'Ghost Rocket' Incidents (Scandinavia, 1947)",
+    "id": "CIA-UAP-D022",
+    "name": "CIA Memoranda on Unidentified Object near Puerto Rico (1964)",
     "category": "War.gov UFO files 05",
-    "description": "[DOW] Declassified intelligence summary reviewing Scandinavian 'Ghost Rocket' reports from 1946–1947. Document details military investigations into high-speed, fireball-like projectiles displaying non-ballistic trajectories.",
+    "description": "[CIA] CIA memoranda on a November 19, 1964 incident near Puerto Rico: a Navy aviator saw a delta-shaped object he estimated at Mach 3, and USS Gyatt's radar measured 3,800 knots. The AD/SI judged it conceivably linked to foreign intelligence gathering; the YF-12A was ruled out. Location given only as near Puerto Rico; pin is a representative location.",
+    "date": 1964,
+    "coordinates": [
+      -65.812,
+      18.75
+    ],
+    "source": "Department of War PURSUE Release 5",
+    "images": [
+      "https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/CIA-UAP-D022_Unidentified-Flying-Object-Reported-near-Puerto-Rico_1965.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "CIA-UAP-D023",
+    "name": "CIA Briefing Notes for Walter Elder on Puerto Rico Object (1964)",
+    "category": "War.gov UFO files 05",
+    "description": "[CIA] Undated CIA briefing material for Walter N. Elder, Executive Assistant to the DCI, on the November 19, 1964 incident near Puerto Rico. It describes weather and nearby U.S. sensors, a USS Gyatt radar contact tracking over 3,800 knots for 21 minutes, and visual estimates from an F-8 Crusader pilot. Location given only as near Puerto Rico; pin is a representative location.",
+    "date": 1964,
+    "coordinates": [
+      -65.788,
+      18.75
+    ],
+    "source": "Department of War PURSUE Release 5",
+    "images": [
+      "https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/CIA-UAP-D023_Briefing-Notes-for-Mr-Walter-Elder.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOS-UAP-D001",
+    "name": "State Department Cable on Bahia Crash Press Reports (1963)",
+    "category": "War.gov UFO files 05",
+    "description": "[DOS] November 14, 1963 cable from the U.S. Embassy in Rio de Janeiro checking press reports of a 'large metal manned balloon' with a dead crewman in a uniform or spacesuit. The embassy understood a weather balloon had been reported but none was found to have crashed. Location given only as Bahia, Brazil; pin is at Conde, named in the follow-on records.",
+    "date": 1963,
+    "coordinates": [
+      -37.6106,
+      -11.8136
+    ],
+    "source": "Department of War PURSUE Release 5",
+    "images": [
+      "https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOS-UAP-D001_Diplomatic-Cable_Brazil_November-14-1963.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOS-UAP-D002",
+    "name": "State Department Cable: Bahia Crash Report Unsubstantiated (1963)",
+    "category": "War.gov UFO files 05",
+    "description": "[DOS] November 20, 1963 cable from the U.S. Embassy in Rio de Janeiro relaying the finding of the scientific attache at the Salvador consulate that the reported crash of an unidentified object at Conde, Bahia was unsubstantiated and a fabrication originating in Rio. It cites contradictory press and a Brazilian Ministry of Aeronautics denial.",
+    "date": 1963,
+    "coordinates": [
+      -37.6006,
+      -11.8236
+    ],
+    "source": "Department of War PURSUE Release 5",
+    "images": [
+      "https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOS-UAP-D002_Diplomatic-Cable_Brazil_November-20-1963.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D098",
+    "name": "Naval Photographic Interpretation Center Analysis of Montana and Utah Films (1953)",
+    "category": "War.gov UFO files 05",
+    "description": "[DOW/USN] 1953 memorandum on the U.S. Naval Photographic Interpretation Center's assessment of two films of unidentified airborne objects taken in Montana (1950) and Utah (1952). It tentatively found the objects inconsistent with natural phenomena or known aerospace technology and recommended a better-resourced investigation. Locations given only as Montana and Utah; pin is a representative point in Montana.",
+    "date": 1953,
+    "coordinates": [
+      -109.6,
+      47.0
+    ],
+    "source": "Department of War PURSUE Release 5",
+    "images": [
+      "https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-D098_Film-Analysis-of-Unidentified-Objects_1953.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D099",
+    "name": "War Department Intelligence Review of Swedish 'Ghost Rockets' (1947)",
+    "category": "War.gov UFO files 05",
+    "description": "[DOW] January 1947 War Department General Staff review of 'Ghost Rocket' reports over Sweden and Scandinavia from May 1946, drawing on the U.S. military attache in Stockholm. It judged most reports misidentified natural phenomena, but a few 'real incidents' likely V-1 type missiles from Soviet tests of captured German technology. Location given only as Sweden; pin is at Stockholm.",
     "date": 1947,
     "coordinates": [
       18.0686,
@@ -11,15 +91,15 @@
     ],
     "source": "Department of War PURSUE Release 5",
     "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-D099_Ghost_Rockets_1947.pdf"
+      "https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-D099_Intelligence-Review-of-Ghost-Rocket-Incidents_1947.pdf"
     ],
     "type": "Point"
   },
   {
     "id": "DOW-UAP-D100",
-    "name": "USAF Memoranda on UAP (Project Sign, 1948)",
+    "name": "Air Materiel Command Project Sign Report on Flying Objects (1948)",
     "category": "War.gov UFO files 05",
-    "description": "[DOW/USAF] Historical declassified collection of memoranda and administrative correspondence regarding the establishment and initial findings of Project Sign, the Air Force's first formal UAP investigation program.",
+    "description": "[DOW/USAF] 1947-1948 memoranda on Project Sign, in which the Air Force asked the Air Materiel Command to assess reports of high-performance objects. AMC attributed many to balloons and celestial bodies such as Venus, found no physical evidence or proof of 'vehicles from another planet,' and advised against public comment. No incident location; pin is at Wright-Patterson AFB as a representative location.",
     "date": 1948,
     "coordinates": [
       -84.0483,
@@ -27,599 +107,551 @@
     ],
     "source": "Department of War PURSUE Release 5",
     "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-D100_Project_Sign_1948.pdf"
+      "https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-D100_Air-Materiel-Command-Report-on-UFOs_1947-1948.pdf"
     ],
     "type": "Point"
   },
   {
     "id": "DOW-UAP-D101",
-    "name": "Gulf of Oman 'Cold Orbs' AC-130J Incident Report (2021)",
+    "name": "Intelligence Report: AC-130 Crew Reports 'Cold Orbs', Gulf of Oman (2021)",
     "category": "War.gov UFO files 05",
-    "description": "[DOW] Intelligence Information Report detailing a UAP encounter involving a Special Operations AC-130J gunship crew. Aircrew observed approximately 25 'cold orbs' hovering near the water, maneuvering aggressively at calculated speeds between 250 and 1,300 mph without visual thermal signature.",
+    "description": "[DOW] Intelligence Information Report on a U.S. Special Operations Forces AC-130 crew's observations on September 8, 2021, during a night live-fire exercise over the Gulf of Oman: about 25 instances of four-foot 'cold orbs' seen on infrared, estimated at 250-1,300 mph. The video recorder was not working. Location given only as the Gulf of Oman; pin is a representative location.",
     "date": 2021,
     "coordinates": [
-      58.5,
+      58.512,
       24.5
     ],
     "source": "Department of War PURSUE Release 5",
     "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-D101_IIR_Unresolved-UAP-Report-Gulf-of-Oman_2021.pdf"
-    ],
-    "type": "Point"
-  },
-  {
-    "id": "FBI-UAP-D026",
-    "name": "FD-302: 'Dark Translucent Triangle' Witness Interview (2023)",
-    "category": "War.gov UFO files 05",
-    "description": "[FBI] FD-302 report detailing a witness account of a large, dark, translucent triangular object hovering silently near Colorado Springs, Colorado. The object appeared to refract light, distorting the stars behind it.",
-    "date": 2023,
-    "coordinates": [
-      -104.8214,
-      38.8339
-    ],
-    "source": "Department of War PURSUE Release 5",
-    "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/FBI-UAP-D026_FD-302_Dark-Translucent-Triangle_2023.pdf"
-    ],
-    "type": "Point"
-  },
-  {
-    "id": "FBI-UAP-D027",
-    "name": "Digital Rendering: Dark Translucent Triangle Sighting (2023)",
-    "category": "War.gov UFO files 05",
-    "description": "[FBI] Reconstructed digital rendering based on witness drawings and telemetry files, illustrating the structure and optical distortion of the translucent UAP reported over Colorado Springs.",
-    "date": 2023,
-    "coordinates": [
-      -104.83,
-      38.84
-    ],
-    "source": "Department of War PURSUE Release 5",
-    "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/FBI-UAP-D027_Digital-Rendering_Dark-Translucent-Triangle_2023.jpg"
-    ],
-    "type": "Point"
-  },
-  {
-    "id": "FBI-UAP-D028",
-    "name": "FD-302: 'Dark Triangle with Lights' Witness Interview (2011)",
-    "category": "War.gov UFO files 05",
-    "description": "[FBI] Historical witness interview report detailing a massive, silent triangular craft with bright perimeter lights that hovered over suburban Colorado Springs before executing a high-acceleration lateral departure.",
-    "date": 2011,
-    "coordinates": [
-      -104.8,
-      38.82
-    ],
-    "source": "Department of War PURSUE Release 5",
-    "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/FBI-UAP-D028_FD-302_Dark-Triangle-with-Lights_2011.pdf"
-    ],
-    "type": "Point"
-  },
-  {
-    "id": "FBI-UAP-D029",
-    "name": "Digital Rendering: Dark Triangle with Lights Sighting (2011)",
-    "category": "War.gov UFO files 05",
-    "description": "[FBI] Declassified digital drawing and visual reconstruction of the 2011 triangular object, highlighting the geometry of the craft and location of the white perimeter lights.",
-    "date": 2011,
-    "coordinates": [
-      -104.79,
-      38.81
-    ],
-    "source": "Department of War PURSUE Release 5",
-    "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/FBI-UAP-D029_Digital-Rendering_Dark-Triangle-with-Lights_2011.jpg"
-    ],
-    "type": "Point"
-  },
-  {
-    "id": "FBI-UAP-D030",
-    "name": "FD-302: 'Large Triangle with Red Lights' Sighting Report (2023)",
-    "category": "War.gov UFO files 05",
-    "description": "[FBI] Standard interview record detailing a witness account of an enormous black triangular UAP that emerged from a distorted, 'pixelated' cloud formation over Colorado Springs, moving silently before accelerating at extreme speeds.",
-    "date": 2023,
-    "coordinates": [
-      -104.8214,
-      38.8339
-    ],
-    "source": "Department of War PURSUE Release 5",
-    "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/FBI-UAP-D030_FD-302_Large-Triangle-with-Red-Lights_2023.pdf"
-    ],
-    "type": "Point"
-  },
-  {
-    "id": "FBI-UAP-D031",
-    "name": "Digital Rendering: Large Triangle with Red Lights (2023)",
-    "category": "War.gov UFO files 05",
-    "description": "[FBI] Reconstructed graphic illustrating the large triangular craft as it emerged from the pixelated cloud, showing three red lights on the underside apexes.",
-    "date": 2023,
-    "coordinates": [
-      -104.85,
-      38.85
-    ],
-    "source": "Department of War PURSUE Release 5",
-    "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/FBI-UAP-D031_Digital-Rendering_Large-Triangle-with-Red-Lights_2023.jpg"
-    ],
-    "type": "Point"
-  },
-  {
-    "id": "FBI-UAP-D032",
-    "name": "FD-302: Special Agent Firsthand Sighting Interview (2026)",
-    "category": "War.gov UFO files 05",
-    "description": "[FBI] FD-302 interview record of a federal Special Agent who observed and thermally recorded multiple unidentified 'black hot' objects moving slowly over a mountain range in the western U.S.",
-    "date": 2026,
-    "coordinates": [
-      -105.7821,
-      39.7392
-    ],
-    "source": "Department of War PURSUE Release 5",
-    "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/FBI-UAP-D032_FD-302_Special-Agent-Firsthand-Sighting_2026.pdf"
-    ],
-    "type": "Point"
-  },
-  {
-    "id": "FBI-UAP-D033",
-    "name": "Special Agent Black Hawk Scale Reference Memo (2026)",
-    "category": "War.gov UFO files 05",
-    "description": "[FBI] Internal memorandum reviewing the thermal signature reference data from the Special Agent's recording. Details the inclusion of a U.S. Army Black Hawk helicopter within the same sensor frame to establish physical dimensions and altitude metrics.",
-    "date": 2026,
-    "coordinates": [
-      -105.8,
-      39.75
-    ],
-    "source": "Department of War PURSUE Release 5",
-    "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/FBI-UAP-D033_Black-Hawk-Scale-Reference-Memo_2026.pdf"
-    ],
-    "type": "Point"
-  },
-  {
-    "id": "FBI-UAP-D037",
-    "name": "FD-302: 'Multiple Red Lights' Sighting & Temporal Anomaly (2026)",
-    "category": "War.gov UFO files 05",
-    "description": "[FBI] Witness interview outlining a cluster of red lights executing synchronized flight paths in the Western US. Account includes details of an anomalous physical effect where the witness's analogue mechanical watch jumped 25 minutes fast during the event.",
-    "date": 2026,
-    "coordinates": [
-      -121.7603,
-      46.8523
-    ],
-    "source": "Department of War PURSUE Release 5",
-    "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/FBI-UAP-D037_FD-302_Multiple-Red-Lights_2026.pdf"
-    ],
-    "type": "Point"
-  },
-  {
-    "id": "FBI-UAP-D042",
-    "name": "Digital Rendering: Multiple Red Lights (2026)",
-    "category": "War.gov UFO files 05",
-    "description": "[FBI] Visual reconstruction mapping the multiple red lights reported over the Cascade Mountains, detailing their spherical shape and dynamic orbital patterns.",
-    "date": 2026,
-    "coordinates": [
-      -121.78,
-      46.86
-    ],
-    "source": "Department of War PURSUE Release 5",
-    "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/FBI-UAP-D042_Digital-Rendering-2_Multiple-Red-Lights_2026.pdf"
-    ],
-    "type": "Point"
-  },
-  {
-    "id": "DOS-UAP-D001",
-    "name": "Bahia UAP Incident Diplomatic Cable I (1963)",
-    "category": "War.gov UFO files 05",
-    "description": "[DOS] Declassified State Department diplomatic telegram detailing an investigation into UAP sightings and magnetic interference events reported over the state of Bahia, Brazil.",
-    "date": 1963,
-    "coordinates": [
-      -38.5016,
-      -12.9778
-    ],
-    "source": "Department of War PURSUE Release 5",
-    "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOS-UAP-D001_Bahia-Brazil-Incident_1963.pdf"
-    ],
-    "type": "Point"
-  },
-  {
-    "id": "DOS-UAP-D002",
-    "name": "Bahia UAP Incident Diplomatic Cable II (1963)",
-    "category": "War.gov UFO files 05",
-    "description": "[DOS] Follow-up diplomatic communication analyzing local radar returns and joint US-Brazilian military security assessments regarding the Bahia objects.",
-    "date": 1963,
-    "coordinates": [
-      -38.52,
-      -12.99
-    ],
-    "source": "Department of War PURSUE Release 5",
-    "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOS-UAP-D002_Bahia-Brazil-Radar-Analysis_1963.pdf"
-    ],
-    "type": "Point"
-  },
-  {
-    "id": "EOP-UAP-D001",
-    "name": "NASC Memorandum: 'Space Alien Race Question' (1963)",
-    "category": "War.gov UFO files 05",
-    "description": "[EOP/NASC] National Aeronautics and Space Council policy memo examining potential social and security implications of confirming non-human intelligence, outlining coordination plans for the White House.",
-    "date": 1963,
-    "coordinates": [
-      -77.0365,
-      38.8977
-    ],
-    "source": "Department of War PURSUE Release 5",
-    "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/EOP-UAP-D001_NASC_Space_Alien_Race_Question_1963.pdf"
-    ],
-    "type": "Point"
-  },
-  {
-    "id": "CIA-UAP-D022",
-    "name": "CIA Memorandum: Puerto Rico Coast Incident (1965)",
-    "category": "War.gov UFO files 05",
-    "description": "[CIA] Scientific Intelligence memoranda documenting radar-visual tracking and Navy pilot observations of a submerged/aerial trans-medium craft off the western coast of Puerto Rico.",
-    "date": 1965,
-    "coordinates": [
-      -66.5901,
-      18.2208
-    ],
-    "source": "Department of War PURSUE Release 5",
-    "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/CIA-UAP-D022_Puerto-Rico-Incident_1965.pdf"
-    ],
-    "type": "Point"
-  },
-  {
-    "id": "CIA-UAP-D024",
-    "name": "CIA Report: High-Altitude Sphere Encounter (Kabul, 2002)",
-    "category": "War.gov UFO files 05",
-    "description": "[CIA] Declassified report outlining military personnel reports of a small, reflective sphere traversing restricted airspace at extreme altitude near Kabul, Afghanistan.",
-    "date": 2002,
-    "coordinates": [
-      69.1725,
-      34.5285
-    ],
-    "source": "Department of War PURSUE Release 5",
-    "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/CIA-UAP-D024_Kabul_Sphere_2002.pdf"
-    ],
-    "type": "Point"
-  },
-  {
-    "id": "CIA-UAP-D025",
-    "name": "CIA Intercept Memo: Kabul Spherical Objects (2002)",
-    "category": "War.gov UFO files 05",
-    "description": "[CIA] Follow-up scientific intelligence memo evaluating electronic monitoring and signals intelligence metrics collected during the Kabul sphere encounters.",
-    "date": 2002,
-    "coordinates": [
-      69.19,
-      34.54
-    ],
-    "source": "Department of War PURSUE Release 5",
-    "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/CIA-UAP-D025_Kabul_Signals_Intercept_2002.pdf"
-    ],
-    "type": "Point"
-  },
-  {
-    "id": "DOW-UAP-D102",
-    "name": "Holloman AFB Declassified Visual Encounter Report (1964)",
-    "category": "War.gov UFO files 05",
-    "description": "[DOW] Air Force report summarizing range radar and visual logs recording three disc-shaped objects descending near the Holloman AFB landing strip in April 1964.",
-    "date": 1964,
-    "coordinates": [
-      -106.0792,
-      32.8522
-    ],
-    "source": "Department of War PURSUE Release 5",
-    "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-D102_Holloman-AFB_1964.pdf"
-    ],
-    "type": "Point"
-  },
-  {
-    "id": "DOW-UAP-D103",
-    "name": "Kirtland AFB Weapons Storage Area Radar Logs (1980)",
-    "category": "War.gov UFO files 05",
-    "description": "[DOW] Declassified military police radar files and security logs recording an unidentified contact maneuvering directly over the nuclear weapons storage complex.",
-    "date": 1980,
-    "coordinates": [
-      -106.505,
-      35.039
-    ],
-    "source": "Department of War PURSUE Release 5",
-    "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-D103_Kirtland-AFB-Storage-Radar_1980.pdf"
-    ],
-    "type": "Point"
-  },
-  {
-    "id": "DOW-UAP-D104",
-    "name": "Malmstrom AFB Missile Flight Shutdown Assessment (1975)",
-    "category": "War.gov UFO files 05",
-    "description": "[DOW] Internal Strategic Air Command engineering report reviewing systemic control line failures during the November 1975 UAP swarm flyover above Malmstrom AFB missile fields.",
-    "date": 1975,
-    "coordinates": [
-      -111.183,
-      47.508
-    ],
-    "source": "Department of War PURSUE Release 5",
-    "images": [
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-D104_Malmstrom-AFB-Shutdown_1975.pdf"
-    ],
-    "type": "Point"
-  },
-  {
-    "id": "FBI-UAP-PR007",
-    "name": "Special Agent Mountain Range Handheld Thermal Video (2026)",
-    "category": "War.gov UFO files 05",
-    "description": "[FBI] Declassified infrared video captured by a Special Agent on a handheld thermal imaging sensor, showing 'black hot' slow-moving spherical craft passing near a Black Hawk helicopter.",
-    "date": 2026,
-    "coordinates": [
-      -105.7821,
-      39.7392
-    ],
-    "source": "Department of War PURSUE Release 5",
-    "images": [
-      "https://www.dvidshub.net/video/1010360",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/FBI-UAP-PR007_Thermal-Video.pdf"
+      "https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-D101_IIR_Unresolved-UAP-Report-Gulf-of-Oman_2021.pdf"
     ],
     "type": "Point"
   },
   {
     "id": "DOW-UAP-PR117",
-    "name": "Gulf of Oman AC-130J Infrared Sighting Video I (2021)",
+    "name": "AC-130J Infrared Video: 'Cold Orbs', Gulf of Oman, 16 Seconds (2021)",
     "category": "War.gov UFO files 05",
-    "description": "[DOW] Electro-optical infrared (EO/IR) sensor clip showing multiple cold spherical objects maneuvering dynamically near the sea surface during live-fire gunnery operations.",
+    "description": "[DOW/CENTCOM] 16-second video, September 8, 2021, a cellphone recording of an AC-130J Gunship's infrared display, submitted by CENTCOM to AARO; one of six clips (PR117-PR122) tied to the 'cold orbs' report D101. An area of contrast stays near the center of the frame. Location given only as the Gulf of Oman; pin is a representative location.",
     "date": 2021,
     "coordinates": [
-      58.5,
-      24.5
+      58.5075,
+      24.5094
     ],
     "source": "Department of War PURSUE Release 5",
     "images": [
-      "https://www.dvidshub.net/video/1010361",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-PR117_Gulf-of-Oman-Thermal-Clip-1.pdf"
+      "https://www.dvidshub.net/video/1017793"
     ],
     "type": "Point"
   },
   {
     "id": "DOW-UAP-PR118",
-    "name": "Gulf of Oman AC-130J Flight Telemetry Track (2021)",
+    "name": "AC-130J Infrared Video: 'Cold Orbs', Gulf of Oman, 30 Seconds (2021)",
     "category": "War.gov UFO files 05",
-    "description": "[DOW] Flight deck sensor screen capture illustrating radar overlays and dynamic vector trackings of the cold orbs near the gunship.",
+    "description": "[DOW/CENTCOM] 30-second video, September 8, 2021, a cellphone recording of an AC-130J Gunship's infrared display, submitted by CENTCOM to AARO; one of six clips (PR117-PR122) tied to the 'cold orbs' report D101. An area of contrast stays near center, briefly leaving the bottom of the frame. Location given only as the Gulf of Oman; pin is a representative location.",
     "date": 2021,
     "coordinates": [
-      58.52,
-      24.52
+      58.4973,
+      24.5117
     ],
     "source": "Department of War PURSUE Release 5",
     "images": [
-      "https://www.dvidshub.net/video/1010362",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-PR118_Gulf-of-Oman-Telemetry.pdf"
+      "https://www.dvidshub.net/video/1017795"
     ],
     "type": "Point"
   },
   {
     "id": "DOW-UAP-PR119",
-    "name": "Gulf of Oman Target Acquisition Cam Frame (2021)",
+    "name": "AC-130J Infrared Video: 'Cold Orbs', Gulf of Oman, 2 Seconds (2021)",
     "category": "War.gov UFO files 05",
-    "description": "[DOW] Mission sensor frame recording a close flyby of a single spherical UAP, showing no tail pipe, wings, or hot exhaust plumes.",
+    "description": "[DOW/CENTCOM] 2-second video, September 8, 2021, a cellphone recording of an AC-130J Gunship's infrared display, submitted by CENTCOM to AARO; one of six clips (PR117-PR122) tied to the 'cold orbs' report D101. An area of contrast stays near the center of the frame. Location given only as the Gulf of Oman; pin is a representative location.",
     "date": 2021,
     "coordinates": [
-      58.48,
-      24.48
+      58.4892,
+      24.5052
     ],
     "source": "Department of War PURSUE Release 5",
     "images": [
-      "https://www.dvidshub.net/video/1010363",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-PR119_Gulf-of-Oman-Sensor-Frame.pdf"
+      "https://www.dvidshub.net/video/1017798"
     ],
     "type": "Point"
   },
   {
     "id": "DOW-UAP-PR120",
-    "name": "Gulf of Oman Multi-Sensor Thermal Track (2021)",
+    "name": "AC-130J Infrared Video: 'Cold Orbs', Gulf of Oman, 13 Seconds (2021)",
     "category": "War.gov UFO files 05",
-    "description": "[DOW] Multi-spectral infrared video capturing five cold orbs flying in close, coordinated formation resembling maritime mammal movements.",
+    "description": "[DOW/CENTCOM] 13-second video, September 8, 2021, a cellphone recording of an AC-130J Gunship's infrared display, submitted by CENTCOM to AARO; one of six clips (PR117-PR122) tied to the 'cold orbs' report D101. The sensor changes modes twice and the area of contrast fades into the background. Location given only as the Gulf of Oman; pin is a representative location.",
     "date": 2021,
     "coordinates": [
-      58.55,
-      24.55
+      58.4892,
+      24.4948
     ],
     "source": "Department of War PURSUE Release 5",
     "images": [
-      "https://www.dvidshub.net/video/1010364",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-PR120_Gulf-of-Oman-Thermal-Track.pdf"
+      "https://www.dvidshub.net/video/1017800"
     ],
     "type": "Point"
   },
   {
     "id": "DOW-UAP-PR121",
-    "name": "Gulf of Oman Cockpit Audio & Radar Overlay (2021)",
+    "name": "AC-130J Infrared Video: 'Cold Orbs', Gulf of Oman, 34 Seconds (2021)",
     "category": "War.gov UFO files 05",
-    "description": "[DOW] Declassified audio track sync and radar recording illustrating the gunship crew's verbal target descriptions and weapons system lock failures.",
+    "description": "[DOW/CENTCOM] 34-second video, September 8, 2021, a cellphone recording of an AC-130J Gunship's infrared display, submitted by CENTCOM to AARO; one of six clips (PR117-PR122) tied to the 'cold orbs' report D101. Larger and smaller contrast areas cross the frame; overlaps heavily with PR122. Location given only as the Gulf of Oman; pin is a representative location.",
     "date": 2021,
     "coordinates": [
-      58.45,
-      24.45
+      58.4973,
+      24.4883
     ],
     "source": "Department of War PURSUE Release 5",
     "images": [
-      "https://www.dvidshub.net/video/1010365",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-PR121_Gulf-of-Oman-Audio-Radar.pdf"
+      "https://www.dvidshub.net/video/1017802"
     ],
     "type": "Point"
   },
   {
     "id": "DOW-UAP-PR122",
-    "name": "Gulf of Oman AC-130J Tracking Log Video (2021)",
+    "name": "AC-130J Infrared Video: 'Cold Orbs', Gulf of Oman, 26 Seconds (2021)",
     "category": "War.gov UFO files 05",
-    "description": "[DOW] Target tracking sensor recording illustrating the objects accelerating from a hover to over Mach 2 in a fraction of a second.",
+    "description": "[DOW/CENTCOM] 26-second video, September 8, 2021, a cellphone recording of an AC-130J Gunship's infrared display, submitted by CENTCOM to AARO; one of six clips (PR117-PR122) tied to the 'cold orbs' report D101. Larger and smaller contrast areas cross the frame; overlaps heavily with PR121. Location given only as the Gulf of Oman; pin is a representative location.",
     "date": 2021,
     "coordinates": [
-      58.5,
-      24.5
+      58.5075,
+      24.4906
     ],
     "source": "Department of War PURSUE Release 5",
     "images": [
-      "https://www.dvidshub.net/video/1010366",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-PR122_Gulf-of-Oman-Tracking.pdf"
+      "https://www.dvidshub.net/video/1017803"
     ],
     "type": "Point"
   },
   {
     "id": "DOW-UAP-PR123",
-    "name": "Navy UAPTF Pacific Sighting Video I (2019)",
+    "name": "Navy UAPTF Infrared Video, Pacific Ocean, 1 Minute 4 Seconds (2019)",
     "category": "War.gov UFO files 05",
-    "description": "[DOW/USN] Declassified video captured from USS Omaha deck cameras showing a dark spherical object hovering over the Pacific Ocean before descending slowly into the water.",
+    "description": "[DOW/USN] 1-minute-4-second video, a hand-held recording of a U.S. military platform's infrared display in 2019, sent by the Navy UAP Task Force to AARO in 2022; one of five clips (PR123-PR127), digitally altered before receipt. The sensor zooms in and keeps an area of contrast centered. Location given only as the Pacific Ocean; pin is a representative location.",
     "date": 2019,
     "coordinates": [
-      -125,
-      32
+      -139.988,
+      25.0
     ],
     "source": "Department of War PURSUE Release 5",
     "images": [
-      "https://www.dvidshub.net/video/1010367",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-PR123_Pacific-Sighting-Video.pdf"
+      "https://www.dvidshub.net/video/1017805"
     ],
     "type": "Point"
   },
   {
     "id": "DOW-UAP-PR124",
-    "name": "Navy UAPTF Pacific Radar Recording (2019)",
+    "name": "Navy UAPTF Infrared Video, Pacific Ocean, 53 Seconds (2019)",
     "category": "War.gov UFO files 05",
-    "description": "[DOW/USN] CIC radar room screen recording showing multiple target returns swarming a Navy destroyer group off San Diego.",
+    "description": "[DOW/USN] 53-second video, a hand-held recording of a U.S. military platform's infrared display in 2019, sent by the Navy UAP Task Force to AARO in 2022; one of five clips (PR123-PR127), digitally altered before receipt. The sensor zooms in on an area of contrast, which then fades. Location given only as the Pacific Ocean; pin is a representative location.",
     "date": 2019,
     "coordinates": [
-      -125.1,
-      32.1
+      -140.0097,
+      24.9929
     ],
     "source": "Department of War PURSUE Release 5",
     "images": [
-      "https://www.dvidshub.net/video/1010368",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-PR124_Pacific-Radar-CIC.pdf"
+      "https://www.dvidshub.net/video/1017806"
     ],
     "type": "Point"
   },
   {
     "id": "DOW-UAP-PR125",
-    "name": "Navy UAPTF Pacific Crew Visual Overlay (2019)",
+    "name": "Navy UAPTF Infrared Video, Pacific Ocean, 28 Seconds (2019)",
     "category": "War.gov UFO files 05",
-    "description": "[DOW/USN] High-resolution optical bridge capture and visual triangulation record of multiple illuminated spheres hovering around Navy vessels.",
+    "description": "[DOW/USN] 28-second video, a hand-held recording of a U.S. military platform's infrared display in 2019, sent by the Navy UAP Task Force to AARO in 2022; one of five clips (PR123-PR127), digitally altered before receipt. An area of contrast fades, then one is reacquired and kept centered. Location given only as the Pacific Ocean; pin is a representative location.",
     "date": 2019,
     "coordinates": [
-      -124.9,
-      31.9
+      -139.9963,
+      25.0114
     ],
     "source": "Department of War PURSUE Release 5",
     "images": [
-      "https://www.dvidshub.net/video/1010369",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-PR125_Pacific-Visual-Overlay.pdf"
+      "https://www.dvidshub.net/video/1017788"
     ],
     "type": "Point"
   },
   {
     "id": "DOW-UAP-PR126",
-    "name": "Navy UAPTF Pacific Forward FLIR Record (2019)",
+    "name": "Navy UAPTF Hand-held Video of Light Sources, Pacific Ocean, 2 Minutes 32 Seconds (2019)",
     "category": "War.gov UFO files 05",
-    "description": "[DOW/USN] Forward-Looking Infrared sensor clip showing a spherical target flying alongside a Navy vessel at low altitude.",
+    "description": "[DOW/USN] 2-minute-32-second video shot on a hand-held device by a U.S. service member in 2019 in low light, sent by the Navy UAP Task Force to AARO in 2022; one of five clips (PR123-PR127), digitally altered before receipt. The camera pans and zooms across several apparent light sources. Location given only as the Pacific Ocean; pin is a representative location.",
     "date": 2019,
     "coordinates": [
-      -125.2,
-      32.2
+      -139.9963,
+      24.9886
     ],
     "source": "Department of War PURSUE Release 5",
     "images": [
-      "https://www.dvidshub.net/video/1010370",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-PR126_Pacific-Forward-FLIR.pdf"
+      "https://www.dvidshub.net/video/1017790"
     ],
     "type": "Point"
   },
   {
     "id": "DOW-UAP-PR127",
-    "name": "Navy UAPTF Pacific Pilot Debriefing Video (2019)",
+    "name": "Navy UAPTF Hand-held Video of Light Source, Pacific Ocean, 2 Minutes 29 Seconds (2019)",
     "category": "War.gov UFO files 05",
-    "description": "[DOW/USN] Recorded debriefing interview of Navy pilots describing the physical characteristics and kinematics of the fast-moving Pacific spheres.",
+    "description": "[DOW/USN] 2-minute-29-second video shot on a hand-held device by a U.S. service member in 2019 in low light, sent by the Navy UAP Task Force to AARO in 2022; one of five clips (PR123-PR127), digitally altered before receipt. The camera pans to track an apparent light source, with several gaps of no content. Location given only as the Pacific Ocean; pin is a representative location.",
     "date": 2019,
     "coordinates": [
-      -124.8,
-      31.8
+      -140.0097,
+      25.0071
     ],
     "source": "Department of War PURSUE Release 5",
     "images": [
-      "https://www.dvidshub.net/video/1010371",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-PR127_Pacific-Pilot-Debrief.pdf"
+      "https://www.dvidshub.net/video/1017791"
     ],
     "type": "Point"
   },
   {
-    "id": "DOW-UAP-PR128",
-    "name": "CENTCOM Middle East Drone FLIR Video I (2025)",
+    "id": "DOW-UAP-PR134",
+    "name": "CENTCOM EO/IR Video: UAP Tracked Left to Right, Middle East (2025)",
     "category": "War.gov UFO files 05",
-    "description": "[DOW] MQ-9 Reaper drone FLIR sensor clip tracking a spherical, metallic object traversing Middle Eastern airspace at high speed without wings or flight control surfaces.",
+    "description": "[DOW/CENTCOM] 1-minute-39-second electro-optical/infrared video submitted by CENTCOM to AARO from a U.S. military platform in 2025. The sensor pans to keep an area of contrast centered as it moves left to right, changing mode and magnification several times. Location given only as the Middle East; pin is a representative location.",
     "date": 2025,
     "coordinates": [
-      44,
-      33
+      51.5,
+      26.488
     ],
     "source": "Department of War PURSUE Release 5",
     "images": [
-      "https://www.dvidshub.net/video/1010376",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-PR128_CENTCOM-Drone-FLIR-1.pdf"
+      "https://www.dvidshub.net/video/1017792"
     ],
     "type": "Point"
   },
   {
-    "id": "DOW-UAP-PR129",
-    "name": "CENTCOM Middle East Ground Radar Track (2025)",
+    "id": "DOW-UAP-PR136",
+    "name": "CENTCOM Infrared Video: UAP Tracked with Platform Occlusion, Middle East (2023)",
     "category": "War.gov UFO files 05",
-    "description": "[DOW] Ground radar array logs recording multiple fast-moving contacts displaying non-ballistic behavior over operational areas.",
-    "date": 2025,
+    "description": "[DOW/CENTCOM] 30-second infrared video submitted by CENTCOM to AARO from a U.S. military platform in 2023. The sensor tracks and zooms in on an area of contrast, briefly surrounded by a reticle, while a component of the platform partly blocks the view. Location given only as the Middle East; pin is a representative location.",
+    "date": 2023,
     "coordinates": [
-      44.1,
-      33.1
+      51.512,
+      26.5
     ],
     "source": "Department of War PURSUE Release 5",
     "images": [
-      "https://www.dvidshub.net/video/1010377",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-PR129_CENTCOM-Ground-Radar.pdf"
+      "https://www.dvidshub.net/video/1017796"
     ],
     "type": "Point"
   },
   {
-    "id": "DOW-UAP-PR130",
-    "name": "CENTCOM Middle East Mission Sensor Log (2025)",
+    "id": "DOW-UAP-PR142",
+    "name": "CENTCOM Infrared Video: UAP Crosses Frame, Middle East (2025)",
     "category": "War.gov UFO files 05",
-    "description": "[DOW] Tactical data network logs detailing UAP observations and sensor anomalies reported by CENTCOM air assets.",
+    "description": "[DOW/CENTCOM] 14-second infrared video submitted by CENTCOM to AARO from a U.S. military platform in 2025. An area of contrast enters from the left edge and exits the right edge within about four seconds; the rest of the clip has no content. Location given only as the Middle East; pin is a representative location.",
     "date": 2025,
     "coordinates": [
-      43.9,
-      32.9
+      51.5,
+      26.512
     ],
     "source": "Department of War PURSUE Release 5",
     "images": [
-      "https://www.dvidshub.net/video/1010374",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-PR130_CENTCOM-Sensor-Log.pdf"
+      "https://www.dvidshub.net/video/1017797"
     ],
     "type": "Point"
   },
   {
-    "id": "DOW-UAP-PR131",
-    "name": "CENTCOM Middle East Drone FLIR Video II (2025)",
+    "id": "DOW-UAP-PR149",
+    "name": "CENTCOM Infrared Video: UAP Transits and Is Tracked, Middle East (2023)",
     "category": "War.gov UFO files 05",
-    "description": "[DOW] Follow-up MQ-9 thermal recording tracking a high-velocity spherical object executing sudden vector changes over complex desert terrain.",
-    "date": 2025,
+    "description": "[DOW/CENTCOM] 51-second infrared video submitted by CENTCOM to AARO from a U.S. military platform in 2023. An area of contrast crosses the frame from bottom right to lower left, and the sensor then pans to keep it centered. Location given only as the Middle East; pin is a representative location.",
+    "date": 2023,
     "coordinates": [
-      44.2,
-      33.2
+      51.488,
+      26.5
     ],
     "source": "Department of War PURSUE Release 5",
     "images": [
-      "https://www.dvidshub.net/video/1010375",
-      "https://web.archive.org/web/2026/https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/DOW-UAP-PR131_CENTCOM-Drone-FLIR-2.pdf"
+      "https://www.dvidshub.net/video/1017799"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "EOP-UAP-D001",
+    "name": "NASC File: FBIS Report on Alleged Conde, Bahia Sphere Crash (1963)",
+    "category": "War.gov UFO files 05",
+    "description": "[EOP] CIA Foreign Broadcast Information Service report of November 9, 1963, on a Rio de Janeiro radio broadcast about an alleged crash of a 'large metal sphere' with a dead occupant at Conde, Bahia, Brazil, from the files of NASC Executive Secretary Edward C. Welsh. November 13 notes record NASC asking State to have the Rio embassy verify it.",
+    "date": 1963,
+    "coordinates": [
+      -37.6206,
+      -11.8036
+    ],
+    "source": "Department of War PURSUE Release 5",
+    "images": [
+      "https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/EOP-UAP-D001_NASC-Inquiry-into-Bahia-Brazil-Incident_November-13-1963.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "FBI-UAP-D024",
+    "name": "FBI FD-302: Former Military Pilot Reports Lights and Triangle (2023-2024)",
+    "category": "War.gov UFO files 05",
+    "description": "[FBI] FBI interview record from March 2024 in which a former U.S. military pilot describes several possible UAP incidents in 2023 and 2024, and recalls a 2002 incident while deployed as a reservist in Afghanistan. An FBI rendering accompanies it as FBI-UAP-D025. Location given only as the Northeastern U.S. and Afghanistan; pin is a representative Northeastern U.S. location.",
+    "date": 2023,
+    "coordinates": [
+      -73.5,
+      42.5
+    ],
+    "source": "Department of War PURSUE Release 5",
+    "images": [
+      "https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/FBI-UAP-D024_FD-302_Airborne-Lights-and-Triangle_2002_2023-2024.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "FBI-UAP-D025",
+    "name": "FBI Digital Rendering: 'Airborne Triangle' over Bagram (2002)",
+    "category": "War.gov UFO files 05",
+    "description": "[FBI] FBI digital rendering, prepared in 2026 for the PURSUE initiative, of a possible UAP reported above Bagram Air Force Base, Afghanistan, in June 2002. It is an artistic interpretation based on a former military service member's first-hand account recorded in FBI-UAP-D024.",
+    "date": 2002,
+    "coordinates": [
+      69.265,
+      34.9461
+    ],
+    "source": "Department of War PURSUE Release 5",
+    "images": [
+      "https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/FBI-UAP-D025_Digital-Rendering_Airborne-Triangle_2002.jpg"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "FBI-UAP-D026",
+    "name": "FBI FD-302: 'Dark Translucent Triangle', Colorado Springs (2023)",
+    "category": "War.gov UFO files 05",
+    "description": "[FBI] FBI interview record from January 2026 in which a former Department of War employee describes a possible UAP incident in Colorado Springs, Colorado, in October 2023. An FBI rendering accompanies it as FBI-UAP-D027.",
+    "date": 2023,
+    "coordinates": [
+      -104.8214,
+      38.8339
+    ],
+    "source": "Department of War PURSUE Release 5",
+    "images": [
+      "https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/FBI-UAP-D026_FD-302_Dark-Translucent-Triangle_2023.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "FBI-UAP-D027",
+    "name": "FBI Digital Rendering: 'Dark Translucent Triangle', Colorado Springs (2023)",
+    "category": "War.gov UFO files 05",
+    "description": "[FBI] FBI digital rendering, prepared in 2026 for the PURSUE initiative, of a possible UAP reported near Colorado Springs, Colorado, in October 2023. It is an artistic interpretation based on a former Department of War employee's first-hand account recorded in FBI-UAP-D026.",
+    "date": 2023,
+    "coordinates": [
+      -104.8314,
+      38.8439
+    ],
+    "source": "Department of War PURSUE Release 5",
+    "images": [
+      "https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/FBI-UAP-D027_Digital-Rendering_Dark-Translucent-Triangle_2023.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "FBI-UAP-D028",
+    "name": "FBI FD-302: 'Dark Triangle with Lights' (2011)",
+    "category": "War.gov UFO files 05",
+    "description": "[FBI] FBI interview record from April 2025 in which two former U.S. military service members describe a possible UAP incident in June or July 2011. An FBI rendering accompanies it as FBI-UAP-D029. No incident location given; pin is at FBI Headquarters, Washington, D.C.",
+    "date": 2011,
+    "coordinates": [
+      -77.0251,
+      38.8951
+    ],
+    "source": "Department of War PURSUE Release 5",
+    "images": [
+      "https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/FBI-UAP-D028_FD-302_Dark-Triangle-with-Lights_2011.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "FBI-UAP-D029",
+    "name": "FBI Digital Rendering: 'Dark Triangle with Lights' (2011)",
+    "category": "War.gov UFO files 05",
+    "description": "[FBI] FBI digital rendering, prepared in 2026 for the PURSUE initiative, of a possible UAP incident in June or July 2011, based on first-hand accounts from two former U.S. military service members recorded in FBI-UAP-D028. No incident location given; pin is at FBI Headquarters, Washington, D.C.",
+    "date": 2011,
+    "coordinates": [
+      -77.0241,
+      38.8961
+    ],
+    "source": "Department of War PURSUE Release 5",
+    "images": [
+      "https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/FBI-UAP-D029_Digital-Rendering_Dark-Triangle-with-Lights_2011.jpg"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "FBI-UAP-D030",
+    "name": "FBI FD-302: 'Large Triangle with Red Lights', Colorado Springs (2023)",
+    "category": "War.gov UFO files 05",
+    "description": "[FBI] FBI interview record from October 2025 in which a U.S. person describes a possible UAP incident in Colorado Springs, Colorado, in October 2023. An FBI rendering accompanies it as FBI-UAP-D031.",
+    "date": 2023,
+    "coordinates": [
+      -104.8114,
+      38.8239
+    ],
+    "source": "Department of War PURSUE Release 5",
+    "images": [
+      "https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/FBI-UAP-D030_FD-302_Large-Triangle-with-Red-Lights_2023.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "FBI-UAP-D031",
+    "name": "FBI Digital Rendering: 'Large Triangle with Red Lights', Colorado Springs (2023)",
+    "category": "War.gov UFO files 05",
+    "description": "[FBI] FBI digital rendering, prepared in 2026 for the PURSUE initiative, of a possible UAP reported near Colorado Springs, Colorado, in 2023. It is an artistic interpretation based on a U.S. person's first-hand account recorded in FBI-UAP-D030.",
+    "date": 2023,
+    "coordinates": [
+      -104.8014,
+      38.8139
+    ],
+    "source": "Department of War PURSUE Release 5",
+    "images": [
+      "https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/FBI-UAP-D031_Digital-Rendering_Large-Triangle-with-Red-Lights_2023.jpg"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "FBI-UAP-D032",
+    "name": "FBI FD-302: Special Agent Reports 'Slow-moving Objects' (2026)",
+    "category": "War.gov UFO files 05",
+    "description": "[FBI] FBI interview record from 2026 in which a U.S. Government Special Agent describes a possible UAP incident in the western United States at about 4:00 PM local time in 2026. Video from the incident accompanies it as FBI-UAP-PR007. Location given only as the western United States; pin is a representative location.",
+    "date": 2026,
+    "coordinates": [
+      -116.4847,
+      39.5129
+    ],
+    "source": "Department of War PURSUE Release 5",
+    "images": [
+      "https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/FBI-UAP-D032_FD-302_Slow-moving-Objects_2026.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "FBI-UAP-D033",
+    "name": "FBI FD-302: Special Agent Reports 'Thermally Elevated Aerial Object' (2026)",
+    "category": "War.gov UFO files 05",
+    "description": "[FBI] FBI interview record from 2026 in which a U.S. Government Special Agent describes a possible UAP incident in the western United States at about 9:00 PM local time in 2026. Location given only as the western United States; pin is a representative location.",
+    "date": 2026,
+    "coordinates": [
+      -116.51,
+      39.5173
+    ],
+    "source": "Department of War PURSUE Release 5",
+    "images": [
+      "https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/FBI-UAP-D033_FD-302_Thermally-Elevated-Aerial-Object_2026.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "FBI-UAP-D037",
+    "name": "FBI FD-302: 'Multiple Red Lights', First Witness (2026)",
+    "category": "War.gov UFO files 05",
+    "description": "[FBI] FBI interview record from 2026 in which a U.S. person describes three possible UAP incidents in the western United States within a 5-hour period in 2026. A second witness's interview is FBI-UAP-D040; renderings are FBI-UAP-D038 and D039. Location given only as the western United States; pin is a representative location.",
+    "date": 2026,
+    "coordinates": [
+      -116.4965,
+      39.5197
+    ],
+    "source": "Department of War PURSUE Release 5",
+    "images": [
+      "https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/FBI-UAP-D037_FD-302_Multiple-Red-Lights_2026.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "FBI-UAP-D038",
+    "name": "FBI Digital Rendering 1: 'Multiple Red Lights' (2026)",
+    "category": "War.gov UFO files 05",
+    "description": "[FBI] First of two FBI digital renderings, prepared in 2026 for the PURSUE initiative, of a possible UAP incident in the western United States in 2026, based on the first-hand descriptions recorded in FBI-UAP-D037. Location given only as the western United States; pin is a representative location.",
+    "date": 2026,
+    "coordinates": [
+      -116.5188,
+      39.4932
+    ],
+    "source": "Department of War PURSUE Release 5",
+    "images": [
+      "https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/FBI-UAP-D038_Digital-Rendering-1_Multiple-Red-Lights_2026.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "FBI-UAP-D039",
+    "name": "FBI Digital Rendering 2: 'Multiple Red Lights' (2026)",
+    "category": "War.gov UFO files 05",
+    "description": "[FBI] Second of two FBI digital renderings, prepared in 2026 for the PURSUE initiative, of a possible UAP incident in the western United States in 2026, based on the first-hand descriptions recorded in FBI-UAP-D037. Location given only as the western United States; pin is a representative location.",
+    "date": 2026,
+    "coordinates": [
+      -116.51,
+      39.4827
+    ],
+    "source": "Department of War PURSUE Release 5",
+    "images": [
+      "https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/FBI-UAP-D039_Digital-Rendering-2_Multiple-Red-Lights_2026.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "FBI-UAP-D040",
+    "name": "FBI FD-302: 'Multiple Red Lights', Second Witness (2026)",
+    "category": "War.gov UFO files 05",
+    "description": "[FBI] FBI record of a 2026 telephone interview in which a U.S. person describes two possible UAP incidents in the western United States in 2026. The other witness present was interviewed in FBI-UAP-D037; renderings are FBI-UAP-D041 and D042. Location given only as the western United States; pin is a representative location.",
+    "date": 2026,
+    "coordinates": [
+      -116.5188,
+      39.5068
+    ],
+    "source": "Department of War PURSUE Release 5",
+    "images": [
+      "https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/FBI-UAP-D040_FD-302_Multiple-Red-Lights_2026.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "FBI-UAP-D041",
+    "name": "FBI Digital Rendering 1: 'Multiple Red Lights', Second Witness (2026)",
+    "category": "War.gov UFO files 05",
+    "description": "[FBI] First of two FBI digital renderings, prepared in 2026 for the PURSUE initiative, of a possible UAP incident in the western United States in 2026, based on the first-hand descriptions recorded in FBI-UAP-D040. Location given only as the western United States; pin is a representative location.",
+    "date": 2026,
+    "coordinates": [
+      -116.4965,
+      39.4803
+    ],
+    "source": "Department of War PURSUE Release 5",
+    "images": [
+      "https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/FBI-UAP-D041_Digital-Rendering-1_Multiple-Red-Lights_2026.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "FBI-UAP-D042",
+    "name": "FBI Digital Rendering 2: 'Multiple Red Lights', Second Witness (2026)",
+    "category": "War.gov UFO files 05",
+    "description": "[FBI] Second of two FBI digital renderings, prepared in 2026 for the PURSUE initiative, of a possible UAP incident in the western United States in 2026, based on the first-hand descriptions recorded in FBI-UAP-D040. Location given only as the western United States; pin is a representative location.",
+    "date": 2026,
+    "coordinates": [
+      -116.4847,
+      39.4871
+    ],
+    "source": "Department of War PURSUE Release 5",
+    "images": [
+      "https://www.war.gov/medialink/ufo/release_05/Aug_07/documents/FBI-UAP-D042_Digital-Rendering-2_Multiple-Red-Lights_2026.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "FBI-UAP-PR007",
+    "name": "FBI Thermal Video: 'Slow-moving Objects' (2026)",
+    "category": "War.gov UFO files 05",
+    "description": "[FBI] Video taken by a U.S. Government Special Agent with a hand-held optical thermal imager during a 2026 incident in the western United States, described in FBI-UAP-D032. It shows two slow-moving 'black-hot' areas of contrast in infrared. Location given only as the western United States; pin is a representative location.",
+    "date": 2026,
+    "coordinates": [
+      -116.48,
+      39.5
+    ],
+    "source": "Department of War PURSUE Release 5",
+    "images": [
+      "https://www.dvidshub.net/video/1017801"
     ],
     "type": "Point"
   }

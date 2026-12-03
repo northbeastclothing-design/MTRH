@@ -2389,6 +2389,7 @@ export default function ModeratorConsole({
                                             console.warn("Server-side rejection failed, falling back to direct Firestore delete:", err);
                                             try {
                                               await deleteDoc(doc(db, 'submissions', sub.id));
+                                              await deleteDoc(doc(db, 'submission_contacts', sub.id)).catch(() => {});
                                             } catch (fallbackErr: any) {
                                               console.error("Firestore rejection fallback error:", fallbackErr);
                                               setModeratorError(`Moderation Failed: ${fallbackErr.message || "Ensure you are authorized or signed in."}`);
@@ -2754,6 +2755,7 @@ export default function ModeratorConsole({
                                             console.warn("Server-side rejection failed, falling back to direct Firestore delete:", err);
                                             try {
                                               await deleteDoc(doc(db, 'submissions', sub.id));
+                                              await deleteDoc(doc(db, 'submission_contacts', sub.id)).catch(() => {});
                                             } catch (fallbackErr: any) {
                                               console.error("Firestore rejection fallback error:", fallbackErr);
                                               setModeratorError(`Moderation Failed: ${fallbackErr.message || "Ensure you are authorized or signed in."}`);

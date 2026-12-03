@@ -13,6 +13,8 @@ export interface AlienAbductionCase {
   description: string;
   source: string;
   images: string[];
+  submitterName?: string;
+  submitterLink?: string;
 }
 
 export const ALIEN_ABDUCTION_DATA: AlienAbductionCase[] = [
@@ -133,6 +135,7 @@ export const ALIEN_ABDUCTION_DATA: AlienAbductionCase[] = [
     "id": "abduction-ilkleymoor-1987",
     "name": "Ilkley Moor Abduction - Yorkshire, England",
     "category": "Alien Abductions",
+    "categories": ["Alien Abductions", "Alien Sightings", "UFOs - Sightings"],
     "type": "Point",
     "coordinates": {
       "lng": -1.8167,
@@ -140,9 +143,11 @@ export const ALIEN_ABDUCTION_DATA: AlienAbductionCase[] = [
     },
     "date": 1987,
     "displayDate": "12-01-1987",
-    "description": "Retired police officer Philip Spencer was crossing Ilkley Moor when he spotted and photographed a small green entity in the morning mist. The creature turned and fled, and Spencer followed it only to see a large dome-shaped craft rise from the moor and disappear into the clouds. Upon arriving at the nearest town, Spencer realized he had lost two hours of time, which he later recovered through regressive hypnosis as an abduction experience inside the craft.",
-    "source": "BUFORA (British UFO Research Association) / Jenny Randles",
-    "images": ["https://upload.wikimedia.org/wikipedia/commons/2/2d/Ilkley_Moor.jpg"]
+    "description": "[UNVERIFIED PHOTO] On the morning of 1 December 1987 a former police officer, given the pseudonym 'Philip Spencer', was crossing Ilkley Moor with camera and compass when he saw a small figure in the mist: about four feet tall, dark green, large-headed, with long thin arms. It raised an arm and moved off; he took a single photograph, followed, and watched a silver dome-shaped craft rise from the moor. Afterwards his compass misbehaved and time seemed missing. He called Jenny Randles two days later. Under hypnotic regression with psychologist Jim Singleton in March 1988 he described paralysis, an examination aboard the craft and pictures of environmental disaster. Nippon TV reenacted the case in 1989, adding a Men in Black visit. The photograph shows a blurred dark shape; the rest rests on one man's word and a hypnotist's chair.",
+    "source": "Alien Archivist - Philip Spencer's Ilkley Moor Alien Photograph (https://alienarchivist.substack.com/p/ilkley-moor) / Jenny Randles, 'To Believe or Not to Believe', UFO Times No. 4 (BUFORA), Nov 1989 / Peter Hough & Jenny Randles, Looking for the Aliens / BEAMS Ilkley Moor case archive / Nippon TV Junichi Yaoi special, 23 Sep 1989",
+    "images": ["https://www.youtube.com/watch?v=rnRsMyxkCcU", "https://substack-post-media.s3.amazonaws.com/public/images/3478fd44-2978-4b64-96f1-d7bcb0e160ff_842x493.webp", "https://substack-post-media.s3.amazonaws.com/public/images/66ab4b07-8737-45e6-9309-0052cfbcb9c3_854x480.png"],
+    "submitterName": "Alien Archivist",
+    "submitterLink": "https://alienarchivist.substack.com/p/ilkley-moor"
   },
   {
     "id": "abduction-allagash-1976",
@@ -357,5 +362,31 @@ export const ALIEN_ABDUCTION_DATA: AlienAbductionCase[] = [
       "https://substack-post-media.s3.amazonaws.com/public/images/60b4749c-0649-48a3-a5ea-3884e1530421_738x812.jpeg",
       "https://substack-post-media.s3.amazonaws.com/public/images/82d0844d-5dc8-46cc-95f7-7fef422f22d8_503x584.jpeg"
     ]
+  },
+  {
+    "id": "abduction-lydia-stalnaker-1974",
+    "name": "Lydia Stalnaker & 'Antron' - Callahan, Florida",
+    "category": "Alien Abductions",
+    "categories": [
+      "Alien Abductions",
+      "UFOs - Sightings",
+      "The Occult"
+    ],
+    "type": "Point",
+    "coordinates": {
+      "lng": -81.8306,
+      "lat": 30.5622
+    },
+    "date": 1974,
+    "displayDate": "26 Aug 1974 (claims to 1987)",
+    "description": "On the night of 26 August 1974 Lydia Stalnaker was driving north from Jacksonville toward Callahan, Florida, when a flashing light dropped behind the trees by the road; she lost about three hours. Hypnosis in 1975 recovered a craft, a table beside another woman, a device over both their heads, and the transfer of that woman's consciousness into her own body: Antron, from a green planet with two suns. Psychologist Evelyn Brunson said she spoke with Antron directly; James Harder also investigated. A second episode at Little Talbot Island on 6 February 1976 added seven humanoids and an object inserted in her side. By 1980 she was an ordained minister selling the $7.95 'Cross of Antron' by mail; APRO's Coral Lorenzen thought her sincere. An abduction that ends with another personality speaking through the abductee has an older name.",
+    "source": "Alien Archivist - Lydia Stalnaker & Antron, the Woman Who Claimed Extraterrestrials Gave Her Special Powers (https://alienarchivist.substack.com/p/lydia-stalnaker) / Judith M. and Alan L. Gansberg, Direct Encounters (1980) / Country Music, May 1980 / UFO Update, Summer 1981 / Albert S. Rosales, Humanoid Encounters 1970-1977 / Philip J. Klass Collection, American Philosophical Society",
+    "images": [
+      "https://substack-post-media.s3.amazonaws.com/public/images/d63dcd25-46e2-4f31-bb23-4d4146c8a944_722x955.png",
+      "https://substack-post-media.s3.amazonaws.com/public/images/d49a05da-dcf0-4e21-af81-d428aebd4942_585x523.jpeg",
+      "https://substack-post-media.s3.amazonaws.com/public/images/c5246efa-20b7-470e-b082-ff69b64db214_915x777.png"
+    ],
+    "submitterName": "Alien Archivist",
+    "submitterLink": "https://alienarchivist.substack.com/p/lydia-stalnaker"
   }
 ];

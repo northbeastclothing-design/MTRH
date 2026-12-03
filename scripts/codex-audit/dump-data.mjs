@@ -31,7 +31,7 @@ const addAll = (arr) => { for (const r of arr || []) if (r && r.id) ids.add(Stri
 for (const f of ['archaeologyData.ts', 'oldWorldStructuresData.ts', 'alienSightingsData.ts', 'alienAbductionData.ts', 'cattleMutilationData.ts', 'cavesData.ts', 'dataCentersData.ts', 'missing411Data.ts', 'vanishedShipsAircraftData.ts']) {
   try { const m = await load(f); for (const v of Object.values(m)) if (Array.isArray(v)) addAll(v); } catch (e) { console.error('skip', f, e.message); }
 }
-for (const f of ['rabbitHoleData.json', 'brazilianUfoData.json', 'ufoData-1.json', 'ufoData-2.json', 'warGovData.json', 'warGovData-2.json', 'warGovData-3.json', 'warGovData-4.json', 'warGovData-5.json', 'warGovData-6.json']) {
+for (const f of ['rabbitHoleData.json', 'brazilianUfoData.json', 'ufoData-1.json', 'ufoData-2.json', 'warGovData.json', 'warGovData-2.json', 'warGovData-3.json', 'warGovData-4.json', 'warGovData-5.json', 'warGovData-6.json', 'warGovData-7.json', 'warGovData-8.json']) {
   try { const j = JSON.parse(readFileSync(`${PROJ}/src/${f}`, 'utf8')); addAll(Array.isArray(j) ? j : j.features || j.data || []); } catch (e) { console.error('skip', f, e.message); }
 }
 writeFileSync(`${OUT}/mapIds.json`, JSON.stringify([...ids]));

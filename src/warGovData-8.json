@@ -1,0 +1,690 @@
+[
+  {
+    "id": "CIA-UAP-D024",
+    "name": "CIA Request to Approve Scientific Panel on UFOs (1952)",
+    "category": "War.gov UFO files 08",
+    "description": "[CIA] Undated late-1952 memorandum requesting approval in principle for a CIA-sponsored external study convening a panel of leading scientists to evaluate UFO evidence, supporting the Office of Scientific Intelligence task force working with the Air Force since August 20, 1952.",
+    "date": 1952,
+    "coordinates": [
+      -77.0413,
+      38.8953
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/CIA-UAP-D024-Approval_in_Principle_Research_Concerned_with_UFOs-1952.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "CIA-UAP-D025",
+    "name": "DCI Smith Proposes Psychological Warfare Review of UFOs (1952)",
+    "category": "War.gov UFO files 08",
+    "description": "[CIA] Circa October 2, 1952 draft memo from CIA Director Walter B. Smith to the Psychological Strategy Board proposing that the National Security Council consider offensive and defensive psychological-warfare implications of 'flying saucers', noting about 1,500 official sighting reports since 1947.",
+    "date": 1952,
+    "coordinates": [
+      -77.0473,
+      38.9057
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/CIA-UAP-D025-Proposal_to_Consider_Psychological_Warfare_Implications_of_UFO_Related_Issues-1952.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "CIA-UAP-D026",
+    "name": "CIA OSI Summary Assessment of 'Flying Saucers' (1952)",
+    "category": "War.gov UFO files 08",
+    "description": "[CIA] August 1, 1952 memo from Edward Tauss of the CIA Office of Scientific Intelligence: of 1,000-2,000 reports received by the Air Technical Intelligence Center, fewer than 100 credible cases remained unexplained with no consistent pattern. Recommends continued monitoring while concealing CIA interest.",
+    "date": 1952,
+    "coordinates": [
+      -77.0593,
+      38.9057
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/CIA-UAP-D026-Summary_Assessment_of_Flying_Saucers-1952.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "CIA-UAP-D027",
+    "name": "CIA OSI Briefing on 'Flying Saucers' (1952)",
+    "category": "War.gov UFO files 08",
+    "description": "[CIA] August 14, 1952 CIA Office of Scientific Intelligence briefing evaluating the Air Force's saucer investigation after the July 1952 wave: about 1,500 reports since 1947, 250 in July 1952 alone, roughly 20 percent unexplained, with a review of selected cases and competing theories.",
+    "date": 1952,
+    "coordinates": [
+      -77.0593,
+      38.8849
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/CIA-UAP-D027-Office_of_Scientific_Intelligence_Briefing_on_Flying_Saucers-1952.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "CIA-UAP-D028",
+    "name": "CIA Assessment of National Security Issues from 'Flying Saucers' (1952)",
+    "category": "War.gov UFO files 08",
+    "description": "[CIA] October 13, 1952 memo from S.Q. Reber to the Deputy Director (Intelligence) treating saucers as a potential security concern: OSI had not concluded the objects were Soviet, but flagged Soviet knowledge of the phenomena, possible exploitation, and effects on the U.S. air warning system.",
+    "date": 1952,
+    "coordinates": [
+      -77.0653,
+      38.8953
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/CIA-UAP-D028-Assessment_of_National_Security_Issues_Relating_to_Flying_Saucers-1952.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "CIA-UAP-D029",
+    "name": "CIA Official Diary Entry on 'Flying Saucers' (1952)",
+    "category": "War.gov UFO files 08",
+    "description": "[CIA] October 28, 1952 CIA diary entry recording new reports of objects seen from the ground by relatively reliable observers, the puzzle of their lack of noise or flaring, and scientists' papers on a possible silent propulsion method; a briefing for the Air Force was recommended.",
+    "date": 1952,
+    "coordinates": [
+      -77.0473,
+      38.8849
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/CIA-UAP-D029-Official_Diary_Entry_on_Flying_Saucers-1952.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D165",
+    "name": "AARO Analysis: Mach 2.5 Radar Track over Western U.S. (2023)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/AARO] AARO preliminary analysis of a 2023 civil air-surveillance radar event in the western United States: eight detections over 84 seconds at 55,000-70,000 ft which, if one object, imply about 1,650 mph and a 39-degree turn. Data cannot confirm a single object; unresolved. Exact location not given; pin is a representative Western U.S. location.",
+    "date": 2023,
+    "coordinates": [
+      -116.5,
+      39.5
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D165-Unresolved_Radar_Detection_North_America-2023.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D172",
+    "name": "BAASS Ten-Month Report & Underground Vault Proposal (2009)",
+    "category": "War.gov UFO files 08",
+    "description": "[DIA/AAWSAP] 538-page BAASS report on AAWSAP work through July 30, 2009, covering technical papers, archival research on historical UAP incidents, parapsychological inquiries at a Utah ranch, and plans for a secure underground vault at the Bigelow facility in North Las Vegas to store recovered hardware and biological samples.",
+    "date": 2009,
+    "coordinates": [
+      -115.1667,
+      36.2253
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D172-BAASS_Ten_Month_Report_July-2009.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D182",
+    "name": "AAWSAP Statement of Work (2008)",
+    "category": "War.gov UFO files 08",
+    "description": "[DIA/AAWSAP] August 2008 DIA statement of work establishing AAWSAP's mission to assess far-term foreign aerospace threats out to 2050 across 12 technical areas, with deliverables, firm-fixed-price contracting, small-business set-aside status and security requirements.",
+    "date": 2008,
+    "coordinates": [
+      -77.0022,
+      38.8475
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D182-AAWSAP_Statement_of_Work_August-2008.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D183",
+    "name": "Sen. Harry Reid Requests Special Access Program for AATIP (2009)",
+    "category": "War.gov UFO files 08",
+    "description": "[DIA/AAWSAP] June 24, 2009 letter from Senator Harry Reid to Deputy Secretary of Defense William Lynn III asking that parts of AATIP be placed under a restricted Special Access Program, asserting the effort had already produced highly sensitive, unconventional findings.",
+    "date": 2009,
+    "coordinates": [
+      -77.0045,
+      38.8925
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D183-Correspondence_from_Senator_Harry_Reid_June_24-2009.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D184",
+    "name": "DIA Talking Paper for Senator Reid Engagement (May 2009)",
+    "category": "War.gov UFO files 08",
+    "description": "[DIA/AAWSAP] May 2009 talking points preparing the DIA Director for a meeting with Senator Reid, recounting the Reid/Inouye 2008 appropriation for AAWSAP, BAASS as sole bidder and awardee, and approval of program plans for all 12 technical areas.",
+    "date": 2009,
+    "coordinates": [
+      -77.0082,
+      38.8579
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D184-AAWSAP_Talking_Paper_for_Senator_Reid_Engagement_May-2009.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D185",
+    "name": "DIA Review Rejects AAWSAP Special Access Program Request (2009)",
+    "category": "War.gov UFO files 08",
+    "description": "[DIA/AAWSAP] November 2009 DIA memo evaluating Senator Reid's SAP request (DOW-UAP-D183) and finding no justification: first-year products were unclassified, the contractor had no secure facility, and much of the material was publicly available science.",
+    "date": 2009,
+    "coordinates": [
+      -77.0202,
+      38.8579
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D185-Review_of_AAWSAP_Special_Access_Program_Request_November-2009.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D186",
+    "name": "DIA Information Memorandum on AATIP/AAWSAP (2010)",
+    "category": "War.gov UFO files 08",
+    "description": "[DIA/AAWSAP] December 2010 DIA retrospective on AATIP: a $10M FY2008 appropriation sponsored by Senators Reid and Inouye, a contract to sole bidder BAASS that produced 26 technical reports, a further $12M in FY2010 for 12 more, and Reid's 2009 special-access request.",
+    "date": 2010,
+    "coordinates": [
+      -77.0262,
+      38.8475
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D186-DIA_Information_Memorandum_on_AATIP_AAWSAP_December-2010.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D187",
+    "name": "DIA Talking Paper for Senator Reid Engagement (January 2009)",
+    "category": "War.gov UFO files 08",
+    "description": "[DIA/AAWSAP] Talking points for DIA leadership ahead of a January 2, 2009 meeting with Senator Reid: BAASS was the only respondent to the August 2008 RFP, the contract was signed September 22, 2008, and DIA judged early reports of limited value.",
+    "date": 2009,
+    "coordinates": [
+      -77.0082,
+      38.8371
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D187-DIA_Talking_Paper_for_Senator_Reid_Engagement_January-2009.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D188",
+    "name": "DIA Review of AAWSAP Contract Deliverables (2009)",
+    "category": "War.gov UFO files 08",
+    "description": "[DIA/AAWSAP] Internal DIA review of AAWSAP contract deliverables produced through October 2009, prepared by reviewing officials and consulting contractors associated with the program.",
+    "date": 2009,
+    "coordinates": [
+      -77.0202,
+      38.8371
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D188-Review_of_AAWSAP_Contract_Deliverables_October-2009.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D189",
+    "name": "Black Dot Seen While Searching for Sputnik, Great Falls, Virginia (1957)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/USAF] Air Intelligence Information Report of an October 13, 1957 sighting half a mile south of Great Falls, Virginia, near the Potomac: two civilians looking for Sputnik saw a pin-head-sized black dot pass directly overhead on a 007-degree course for 5-6 seconds.",
+    "date": 1957,
+    "coordinates": [
+      -77.288,
+      38.99
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D189-Air_Intelligence_Information_Report_Virginia-1957.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D190",
+    "name": "Cylindrical Object with Protrusions off Woods Hole / Martha's Vineyard (1957)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/USAF] Air Intelligence Information Report of an October 12, 1957 sighting 800 yards off Martha's Vineyard, 1-2 miles ESE of Woods Hole: two Air Force officers, two oceanographic research-vessel sailing masters and a civilian, while fishing, saw a metallic cylinder with protrusions descend, change direction twice and vanish at high speed.",
+    "date": 1957,
+    "coordinates": [
+      -70.645,
+      41.515
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D190-Air_Intelligence_Information_Report_Massachusetts-1957.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D191",
+    "name": "Levelland, Texas Vehicle-Stalling Lights (1957)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/USAF] Air Intelligence Information Report on the November 2-3, 1957 Levelland wave: six witnesses around Levelland, Smyer, Shallowater and Sundown, Texas, reported bright oval lights and objects that stalled engines and killed headlights and radios. Includes sketches, a map and weather data; the officer noted inconsistencies and possible meteorological causes.",
+    "date": 1957,
+    "coordinates": [
+      -102.378,
+      33.5873
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D191-Air_Intelligence_Information_Report_Texas-1957.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D192",
+    "name": "Kearney, Nebraska Landed Craft and Occupant Contact Claim (1957)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/USAF] Air Intelligence Information Report investigating a man's claim that on November 5, 1957 he found a landed object about three miles southeast of Kearney, Nebraska, spoke with its occupants and went aboard. With no corroborating witness or physical evidence, investigators concluded the report had no factual basis.",
+    "date": 1957,
+    "coordinates": [
+      -99.04,
+      40.668
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D192-Air_Intelligence_Information_Report_Nebraska-1957.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D193",
+    "name": "Army MPs See Lights near Trinity Site, White Sands (1957)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/USAF] Air Intelligence Information Report of November 13, 1957 sightings by two Army MP patrols near Stallion Site Camp, about 90 miles north of White Sands Proving Grounds HQ: a bright object descending by the bunker area, and a pulsating red-white light near Trinity Site. Dr. Lincoln La Paz found nothing unusual; the officer suggested moonset and Venus.",
+    "date": 1957,
+    "coordinates": [
+      -106.646,
+      33.818
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D193-Air_Intelligence_Information_Report_New_Mexico-1957.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D194",
+    "name": "Egg-Shaped Object on U.S. 54 South of Orogrande, New Mexico (1957)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/USAF] Air Intelligence Information Report of a November 4, 1957 sighting 8-10 miles south of Orogrande on U.S. Highway 54: an egg-shaped object made two passes near the Sacramento and San Andres Mountains. No aircraft were reported; the officer suspected a mirage.",
+    "date": 1957,
+    "coordinates": [
+      -106.09,
+      32.25
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D194-Air_Intelligence_Information_Report_New_Mexico-1957.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D195",
+    "name": "Kirtland AFB Tower Observes Light and Radar Target (1957)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/USAF] Air Intelligence Information Report of a November 4, 1957 sighting at Kirtland AFB, New Mexico: two control-tower airmen watched a white light and object through binoculars for 5-6 minutes while radar painted an aircraft-like return. The officer assessed a possible unidentified conventional aircraft.",
+    "date": 1957,
+    "coordinates": [
+      -106.6092,
+      35.0402
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D195-Air_Intelligence_Information_Report_New_Mexico-1957.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D196",
+    "name": "Silvery Disc Watched from Larson AFB Tower, Moses Lake, Washington (1957)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/USAF] Air Intelligence Information Report of an October 19, 1957 observation from the Larson AFB control tower of a bright, silvery circular object south-southwest of Moses Lake, changing color with a smaller companion. 'Igloo Control' saw it visually, called it 'PLUTO' and declined to intercept.",
+    "date": 1957,
+    "coordinates": [
+      -119.3192,
+      47.2083
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D196-Air_Intelligence_Information_Report_Washington-1957.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D197",
+    "name": "Humming Bell-Shaped Object at Indian Trails, Lake Erie, Michigan (1957)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/USAF] Air Intelligence Information Report of an October 13, 1957 sighting near Indian Trails on Lake Erie, Michigan: two observers saw a silver-gray, bell-shaped object with possible portholes and a high-pitched hum level off at about 1,500 ft and cross the sky at an estimated 225 mph.",
+    "date": 1957,
+    "coordinates": [
+      -83.36,
+      41.88
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D197-Air_Intelligence_Information_Report_Michigan-1957.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D198",
+    "name": "Tokyo Shimbun: Soviet 'Flying Disk' Aircraft Claim (1957)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/USAF] Air Intelligence Information Report translating an October 2, 1957 Tokyo Shimbun article citing a Soviet scientific publication's claim that the USSR was building a circular, vertical-lift 'flying disk' aircraft. Open-source item; the claim was not independently confirmed.",
+    "date": 1957,
+    "coordinates": [
+      139.6503,
+      35.6762
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D198-Air_Intelligence_Information_Report_Japan-1957.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D199",
+    "name": "High-Altitude Vapor Trail over Tehran, Iran (1957)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/USAF] Air Intelligence Information Report of an October 23, 1957 sighting by a U.S. Army observer of a high-altitude vapor trail crossing Tehran east to west for about three and a half minutes, with no visible object or sound.",
+    "date": 1957,
+    "coordinates": [
+      51.389,
+      35.6892
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D199-Air_Intelligence_Information_Report_Iran-1957.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D200",
+    "name": "Luminous Aqua Sphere Descends near Talavera, Peru (1957)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/USAF] Air Intelligence Information Report of an October 28, 1957 sighting near Talavera District, Apurímac, Peru, of a luminous aqua sphere descending with sparks (a search found nothing), plus November 1957 reports of a balloon-like high-altitude object near Succhabamba.",
+    "date": 1957,
+    "coordinates": [
+      -73.429,
+      -13.655
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D200-Air_Intelligence_Information_Report_Peru-1957.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D201",
+    "name": "UFO Sightings over Iranian Azerbaijan, Tabriz (1957)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/USAF] Air Intelligence Information Report compiling May-October 1957 sightings over Iranian Azerbaijan: a comet over Rezaieh reported by 'Ettelaat', a large red light seen by Americans in Tabriz in July, and a bright white object south of Tabriz on October 14 (possibly Sputnik I).",
+    "date": 1957,
+    "coordinates": [
+      46.2919,
+      38.08
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D201-Air_Intelligence_Information_Report_Iran-1957.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D202",
+    "name": "'White-Steel-Gleaming' Object near Cajamarca, Peru (1957)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/USAF] Air Intelligence Information Report of repeated sightings on October 26, 28 and 29 and November 8, 1957 by a weather observer at an observatory about 35 miles south of Cajamarca, Peru, of a 'white-steel-gleaming' object, with measurement data but no conclusion.",
+    "date": 1957,
+    "coordinates": [
+      -78.5,
+      -7.67
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D202-Air_Intelligence_Information_Report_Peru-1957.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D203",
+    "name": "Green Flashes with Red Tails over Upland, California (1957)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/USAF] Air Intelligence Information Report of a civilian's sightings near Upland, California, on the mornings of about September 5 and 6, 1957: each time a green flash with red tails at an estimated 2,000 ft. Judged insufficient for analysis.",
+    "date": 1957,
+    "coordinates": [
+      -117.6484,
+      34.0975
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D203-Air_Intelligence_Information_Report_California-1957.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D204",
+    "name": "Red-Orange Object over Abingdon and Lebanon, Virginia (1957)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/USAF] Air Intelligence Information Report of a November 6, 1957 sighting by three civilians near Abingdon and Lebanon, Virginia, of a bright red-orange object, variously carrot-, egg- or diamond-shaped, moving northwest for about five minutes.",
+    "date": 1957,
+    "coordinates": [
+      -82.03,
+      36.8
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D204-Air_Intelligence_Information_Report_Virginia-1957.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D205",
+    "name": "F-86D Radar and Visual Contact with Half-Sphere near Ube, Japan (1956)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/USAF] Air Intelligence Information Report of a December 17, 1956 incident near Ube, Japan: during practice intercepts an F-86D pilot tracked a second, larger radar target for 7-8 minutes, then saw it for 3-4 minutes as the upper half of a sphere. Possible ECM interference was noted on his scope.",
+    "date": 1956,
+    "coordinates": [
+      131.2467,
+      33.9517
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D205_Air_Intelligence_Information_Report_Japan-1956.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D206",
+    "name": "Kelly Johnson & Lockheed Crew Sighting, Agoura / Point Mugu (1953)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/USAF] Lockheed reports sent to ATIC by chief engineer Clarence 'Kelly' Johnson on a December 16, 1953 sighting: Johnson watched a dark elliptical object from his ranch west of Agoura at about 5 p.m., while Lockheed flight-test personnel saw a similar object near Point Mugu.",
+    "date": 1953,
+    "coordinates": [
+      -118.8,
+      34.14
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D206_Unresolved_UAP_Report_California-1953.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D207",
+    "name": "Red Light with Fiery Tail over Fontana; Paired Lights over La Jolla (1956)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/USAF] Three August 22, 1956 reports: two from the Fontana area of a single red light with a comet-like tail moving slowly west toward Catalina Island, and one from La Jolla of two yellow-white lights turning in formation. The Air Force attributed all three to aircraft.",
+    "date": 1956,
+    "coordinates": [
+      -117.435,
+      34.0922
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D207-Unresolved_UAP_Report_California-1956.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D208",
+    "name": "Flashing Red-White-Blue Object, Palos Verdes, California (1965)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/USAF] Flying Objects Report of an August 8, 1965 sighting by two civilians of a round object with flashing red, white and blue lights moving fast between the Palos Verdes Peninsula and Catalina Island for about 10 minutes. Insufficient data for evaluation.",
+    "date": 1965,
+    "coordinates": [
+      -118.387,
+      33.7745
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D208-Unresolved_UAP_Report_California-1965.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D209",
+    "name": "Project 10073 Record: Falling Orange-Red Object, Avalon (1955)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/USAF] Project 10073 record card and message traffic for a March 15, 1955 sighting near Avalon, Catalina Island, of a very bright, nickel-sized round object turning orange to red and dropping straight down in two seconds; the Air Force judged it probably a meteor ('possibly astronomical').",
+    "date": 1955,
+    "coordinates": [
+      -118.325,
+      33.346
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D209_Unresolved_UAP_Report_California-1955.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D210",
+    "name": "Southern California Fireball Seen from Six Locations (1957)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/USAF] Project 10073 record card for six reports on the evening of November 30, 1957 (local) of a bright object moving northeast, seen from San Clemente Island, Borrego Springs, Blythe, Oxnard, Ventura and San Bernardino. The Air Force evaluated it as astronomical. Pinned at San Bernardino.",
+    "date": 1957,
+    "coordinates": [
+      -117.29,
+      34.11
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D210_Unresolved_UAP_Report_California-1957.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D211",
+    "name": "Ground Observer Corps Red Object with Tail, Fontana (1956)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/USAF] Project 10073 record card for an August 21, 1956 sighting by a Ground Observer Corps supervisor near Fontana, California, of a round red object with a tail moving east for about two minutes; probably a jet and contrail, though listed as undetermined at first review.",
+    "date": 1956,
+    "coordinates": [
+      -117.42,
+      34.105
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D211_Unresolved_UAP_Report_California-1956.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D212",
+    "name": "Bright Light toward Catalina Seen from San Pedro (1966)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/USAF] Project 10073 record card and correspondence, with drawings, for a November 30, 1966 sighting from San Pedro, California, of a white light with a red center, as bright as the moon, in the direction of Catalina Island for about five minutes. Includes a 1967 technical questionnaire.",
+    "date": 1966,
+    "coordinates": [
+      -118.2922,
+      33.7361
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D212-Unresolved_UAP_Report_California-1966.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-D213",
+    "name": "'Chromium Plated Pie Tin' over La Jolla; Glendale Sighting (1949)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/USAF] Air Force OSI and Air Materiel Command records of two June 17, 1949 Southern California sightings: a large, bright, round object like a 'chromium plated pie tin' seen from La Jolla at about 11:10 a.m., and a separate report from a moving car in Glendale.",
+    "date": 1949,
+    "coordinates": [
+      -117.2713,
+      32.8328
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.war.gov/medialink/ufo/docs-112026-release-08/DOW-UAP-D213-Unresolved_UAP_Report_California-1949.pdf"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-PR166",
+    "name": "CENTCOM Infrared Video: UAP Passes Military Platform, Middle East (2020)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/CENTCOM] 20-second infrared video submitted by U.S. Central Command to AARO from a U.S. military platform in 2020: an area of contrast enters from the right of frame and the sensor pans and zooms to keep it centered. Location given only as the Middle East; pin is a representative Persian Gulf location.",
+    "date": 2020,
+    "coordinates": [
+      51.5,
+      26.5
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.dvidshub.net/video/1030270"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-PR168",
+    "name": "CENTCOM EO/IR Video: Multiple UAP Tracked, Middle East (2026)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/CENTCOM] 54-second electro-optical/infrared video submitted by CENTCOM to AARO from a U.S. military platform in 2026: the sensor tracks multiple areas of contrast moving right to left, then zooms on two of them, intermittently losing contact. Location given only as the Middle East; pin is a representative Persian Gulf location.",
+    "date": 2026,
+    "coordinates": [
+      52.1,
+      26.1
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.dvidshub.net/video/1030274"
+    ],
+    "type": "Point"
+  },
+  {
+    "id": "DOW-UAP-PR169",
+    "name": "CENTCOM EO/IR Video: Single UAP Tracked, Middle East (2023)",
+    "category": "War.gov UFO files 08",
+    "description": "[DOW/CENTCOM] 13-second electro-optical/infrared video submitted by CENTCOM to AARO from a U.S. military platform in 2023, keeping a single area of contrast centered in frame. Location given only as the Middle East; pin is a representative Persian Gulf location.",
+    "date": 2023,
+    "coordinates": [
+      50.9,
+      26.9
+    ],
+    "source": "Department of War PURSUE Release 8",
+    "images": [
+      "https://www.dvidshub.net/video/1030277"
+    ],
+    "type": "Point"
+  }
+]
