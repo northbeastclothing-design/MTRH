@@ -268,8 +268,9 @@ export default function SubmissionForm({
                       timelineFatherId: (subDestinations.includes('timeline') && subTimelineType === 'lifespan') ? subTimelineFatherId : '',
                       timelineMotherId: (subDestinations.includes('timeline') && subTimelineType === 'lifespan') ? subTimelineMotherId : '',
                       timelineSpouseId: (subDestinations.includes('timeline') && subTimelineType === 'lifespan') ? subTimelineSpouseId : '',
+                      // No submitterEmail here: approved submissions are world-readable, so the
+                      // email is stored separately in the admin-only submission_contacts collection.
                       submitterName: subSubmitterName.trim(),
-                      submitterEmail: subSubmitterEmail.trim(),
                       submitterLink: subSubmitterLink.trim(),
                       socialLink: subSubmitterLink.trim()
                     };
@@ -344,6 +345,17 @@ export default function SubmissionForm({
                           ...submissionData,
                           createdAt: serverTimestamp()
                         });
+                        const contactEmail = subSubmitterEmail.trim();
+                        if (contactEmail) {
+                          try {
+                            await setDoc(doc(db, 'submission_contacts', submissionId), {
+                              email: contactEmail,
+                              createdAt: serverTimestamp()
+                            });
+                          } catch (contactErr) {
+                            console.warn("Submission saved, but the contact email could not be stored:", contactErr);
+                          }
+                        }
                         setSubmissionSuccess("TERRESTRIAL INTEL TRANSMITTED SUCCESSFULLY (DIRECT ACCESS).");
                         setSubName('');
                         setSubDescription('');

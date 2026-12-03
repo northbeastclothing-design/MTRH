@@ -18,7 +18,9 @@ service cloud.firestore {
              request.auth.token.email == 'jhuffman710@gmail.com';
     }
 
-    // Input submission validator
+    // Input submission validator. submitterEmail must be absent or empty: emails go in
+    // submission_contacts because approved submissions are world-readable. An empty string
+    // is still accepted so older cached clients keep working.
     function isValidSubmission(data) {
       return data.keys().hasAll(['name', 'category', 'description', 'status', 'createdAt'])
              && data.name is string && data.name.size() > 0 && data.name.size() <= 200
@@ -29,7 +31,18 @@ service cloud.firestore {
              && (!('coordinates' in data) || data.coordinates == null || (data.coordinates is list && data.coordinates.size() == 2))
              && (!('date' in data) || (data.date is string && data.date.size() <= 50))
              && (!('images' in data) || (data.images is list && data.images.size() <= 10))
-             && (!('source' in data) || (data.source is string && data.source.size() <= 200));
+             && (!('source' in data) || (data.source is string && data.source.size() <= 200))
+             && (!('submitterEmail' in data) || data.submitterEmail == '');
+    }
+
+    // Submitter emails, keyed by submission id. Write-once by the submitter, readable only by admin.
+    match /submission_contacts/{submissionId} {
+      allow read, update, delete: if isAdmin();
+      allow create: if isValidId(submissionId)
+                    && request.resource.data.keys().hasOnly(['email', 'createdAt'])
+                    && request.resource.data.email is string
+                    && request.resource.data.email.size() >= 3 && request.resource.data.email.size() <= 254
+                    && request.resource.data.createdAt == request.time;
     }
 
     // Likes collection: anyone can read and increment

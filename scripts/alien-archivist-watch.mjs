@@ -22,16 +22,20 @@ const args = new Set(process.argv.slice(2));
 const seen = JSON.parse(readFileSync(SEEN_PATH, 'utf8'));
 const seenIds = new Set(seen.map((p) => p.id));
 
-async function page(offset) {
-  const res = await fetch(`${ARCHIVE}&offset=${offset}&limit=${PAGE}`, { headers: { 'User-Agent': 'Mozilla/5.0 (MTRH archivist watch)' } });
+// Substack moved from offset paging (bare array) to cursor paging ({ posts, nextCursor }) in Nov 2026.
+async function page(cursor) {
+  const url = `${ARCHIVE}&limit=${PAGE}` + (cursor ? `&cursor=${encodeURIComponent(cursor)}` : '');
+  const res = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (MTRH archivist watch)' } });
   if (!res.ok) throw new Error(`Substack archive returned HTTP ${res.status}`);
-  return res.json();
+  const body = await res.json();
+  return Array.isArray(body) ? { posts: body, nextCursor: null } : body;
 }
 
 const fresh = [];
-for (let offset = 0; offset < 2000; offset += PAGE) {
-  const posts = await page(offset);
-  if (!posts.length) break;
+let cursor = null;
+for (let i = 0; i < 200; i++) {
+  const { posts, nextCursor } = await page(cursor);
+  if (!posts?.length) break;
   let allSeen = true;
   for (const p of posts) {
     if (seenIds.has(p.id)) continue;
@@ -41,6 +45,8 @@ for (let offset = 0; offset < 2000; offset += PAGE) {
   // Full scan by default (the archive is ~100 posts, a handful of requests) so older gaps show up too.
   // --quick stops at the first page that is entirely known, which is enough for a routine check.
   if (allSeen && args.has('--quick')) break;
+  if (!nextCursor || nextCursor === cursor) break;
+  cursor = nextCursor;
 }
 
 if (args.has('--json')) {

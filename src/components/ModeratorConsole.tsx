@@ -1,7 +1,7 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence, animate } from 'motion/react';
 import { X, Upload, ShieldAlert, Shield, Eye, CheckCircle, Edit3 } from 'lucide-react';
-import { doc, setDoc, updateDoc, deleteDoc } from 'firebase/firestore';
+import { doc, setDoc, updateDoc, deleteDoc, collection, getDocs } from 'firebase/firestore';
 import { signInWithPopup, GoogleAuthProvider, signOut } from 'firebase/auth';
 import { compressImageToDataUrl, getEmbedUrl, cleanAndProxyImageUrl } from '../utils/media';
 import { isValidLngLat } from '../utils/records';
@@ -87,6 +87,37 @@ export default function ModeratorConsole({
   auth,
   db,
 }: ModeratorConsoleProps) {
+  // Submitter emails are kept out of the world-readable submissions collection and loaded
+  // here, for moderators only. Falls back to a legacy submitterEmail field if one remains.
+  const [submitterContacts, setSubmitterContacts] = useState<Record<string, string>>({});
+  useEffect(() => {
+    if (!isModeratorAuthenticated) return;
+    let cancelled = false;
+    (async () => {
+      try {
+        const { headers, body } = await getModeratorHeadersAndBody();
+        const res = await fetch('/api/moderate/contacts', { method: 'POST', headers, body });
+        if (!res.ok) throw new Error(`Server status ${res.status}`);
+        const data = await res.json();
+        if (!cancelled) setSubmitterContacts(data.contacts || {});
+      } catch (err) {
+        try {
+          const snapshot = await getDocs(collection(db, 'submission_contacts'));
+          const contacts: Record<string, string> = {};
+          snapshot.forEach(d => {
+            const email = d.data().email;
+            if (typeof email === 'string') contacts[d.id] = email;
+          });
+          if (!cancelled) setSubmitterContacts(contacts);
+        } catch (fallbackErr) {
+          console.warn("Could not load submitter contacts:", err, fallbackErr);
+        }
+      }
+    })();
+    return () => { cancelled = true; };
+  }, [isModeratorAuthenticated, pendingSubmissions.length, approvedSubmissions.length]);
+  const submitterEmailFor = (sub: any): string => submitterContacts[sub.id] || sub.submitterEmail || '';
+
   const [editingReportId, setEditingReportId] = useState<string | null>(null);
   const [submittingRejectionId, setSubmittingRejectionId] = useState<string | null>(null);
   const [submittingRevocationId, setSubmittingRevocationId] = useState<string | null>(null);
@@ -1273,10 +1304,10 @@ export default function ModeratorConsole({
         )}
 
         {/* Submitter Attribution */}
-        {(sub.submitterName || sub.submitterEmail || sub.submitterLink || sub.socialLink) && (
+        {(sub.submitterName || submitterEmailFor(sub) || sub.submitterLink || sub.socialLink) && (
           <div style={{ fontSize: '10px', color: theme.textDim, borderTop: `1px dashed ${theme.borderLight}`, paddingTop: '8px' }}>
             Submitter / Contributor: <strong style={{ color: theme.text }}>{sub.submitterName || 'Anonymous'}</strong>
-            {sub.submitterEmail && <> | <a href={`mailto:${sub.submitterEmail}`} style={{ color: '#b6a6ff', textDecoration: 'underline' }}>{sub.submitterEmail}</a></>}
+            {submitterEmailFor(sub) && <> | <a href={`mailto:${submitterEmailFor(sub)}`} style={{ color: '#b6a6ff', textDecoration: 'underline' }}>{submitterEmailFor(sub)}</a></>}
             {(sub.submitterLink || sub.socialLink) && <> | <a href={sub.submitterLink || sub.socialLink} target="_blank" rel="noopener noreferrer" style={{ color: '#b6a6ff', textDecoration: 'underline' }}>{sub.submitterLink || sub.socialLink}</a></>}
           </div>
         )}
@@ -2239,10 +2270,10 @@ export default function ModeratorConsole({
                                     </div>
                                   )}
 
-                                  {(sub.submitterName || sub.submitterEmail || sub.submitterLink || sub.socialLink) && (
+                                  {(sub.submitterName || submitterEmailFor(sub) || sub.submitterLink || sub.socialLink) && (
                                     <div style={{ fontSize: '9.5px', color: isMapDarkMode ? theme.textDim : '#000000', borderTop: `1px dashed ${theme.borderLight}`, paddingTop: '4px', marginTop: '4px' }}>
                                       Submitter / Contributor: <strong style={{ color: theme.text }}>{sub.submitterName || 'Anonymous'}</strong>
-                                      {sub.submitterEmail && <> | <a href={`mailto:${sub.submitterEmail}`} style={{ color: '#b6a6ff', textDecoration: 'underline' }}>{sub.submitterEmail}</a></>}
+                                      {submitterEmailFor(sub) && <> | <a href={`mailto:${submitterEmailFor(sub)}`} style={{ color: '#b6a6ff', textDecoration: 'underline' }}>{submitterEmailFor(sub)}</a></>}
                                       {(sub.submitterLink || sub.socialLink) && <> | <a href={sub.submitterLink || sub.socialLink} target="_blank" rel="noopener noreferrer" style={{ color: '#b6a6ff', textDecoration: 'underline' }}>{sub.submitterLink || sub.socialLink}</a></>}
                                     </div>
                                   )}
@@ -2551,10 +2582,10 @@ export default function ModeratorConsole({
                                     </div>
                                   )}
 
-                                  {(sub.submitterName || sub.submitterEmail || sub.submitterLink || sub.socialLink) && (
+                                  {(sub.submitterName || submitterEmailFor(sub) || sub.submitterLink || sub.socialLink) && (
                                     <div style={{ fontSize: '9.5px', color: isMapDarkMode ? theme.textDim : '#000000', borderTop: `1px dashed ${theme.borderLight}`, paddingTop: '4px', marginTop: '4px' }}>
                                       Submitter / Contributor: <strong style={{ color: theme.text }}>{sub.submitterName || 'Anonymous'}</strong>
-                                      {sub.submitterEmail && <> | <a href={`mailto:${sub.submitterEmail}`} style={{ color: '#b6a6ff', textDecoration: 'underline' }}>{sub.submitterEmail}</a></>}
+                                      {submitterEmailFor(sub) && <> | <a href={`mailto:${submitterEmailFor(sub)}`} style={{ color: '#b6a6ff', textDecoration: 'underline' }}>{submitterEmailFor(sub)}</a></>}
                                       {(sub.submitterLink || sub.socialLink) && <> | <a href={sub.submitterLink || sub.socialLink} target="_blank" rel="noopener noreferrer" style={{ color: '#b6a6ff', textDecoration: 'underline' }}>{sub.submitterLink || sub.socialLink}</a></>}
                                     </div>
                                   )}

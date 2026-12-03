@@ -244,6 +244,42 @@ async function safeGetCollection(collectionName: string): Promise<any[]> {
   }
 }
 
+// Submitter emails live in their own admin-only collection, keyed by submission id. Approved
+// submissions are world-readable (the public map listens to them), so an email stored on the
+// submission doc itself would be downloaded by every visitor.
+const SUBMISSION_CONTACTS = 'submission_contacts';
+
+function normalizeSubmitterEmail(value: unknown): string {
+  if (typeof value !== 'string') return '';
+  const email = value.trim();
+  if (email.length < 3 || email.length > 254 || !/^[^\s@]+@[^\s@]+$/.test(email)) return '';
+  return email;
+}
+
+// Moves any submitterEmail still sitting on a submission doc into SUBMISSION_CONTACTS and deletes
+// the field. Runs at every boot; once the old records are cleaned the query matches nothing.
+async function moveSubmitterEmailsOffSubmissions(): Promise<void> {
+  if (!dbAdmin) return;
+  const snapshot = await dbAdmin.collection('submissions').where('submitterEmail', '>', '').get();
+  if (snapshot.empty) return;
+  const docs = snapshot.docs;
+  for (let i = 0; i < docs.length; i += 200) {
+    const batch = dbAdmin.batch();
+    for (const docSnap of docs.slice(i, i + 200)) {
+      const email = normalizeSubmitterEmail(docSnap.get('submitterEmail'));
+      if (email) {
+        batch.set(dbAdmin.collection(SUBMISSION_CONTACTS).doc(docSnap.id), {
+          email,
+          createdAt: docSnap.get('createdAt') ?? FieldValue.serverTimestamp()
+        }, { merge: true });
+      }
+      batch.update(docSnap.ref, { submitterEmail: FieldValue.delete() });
+    }
+    await batch.commit();
+  }
+  console.log(`[Privacy] Moved ${docs.length} submitter email(s) off public submission records.`);
+}
+
 async function safeAddDocument(collectionName: string, docId: string | null, data: any): Promise<string> {
   try {
     if (!dbAdmin) {
@@ -615,7 +651,6 @@ async function startServer() {
         timelineMotherId: timelineMotherId || '',
         timelineSpouseId: timelineSpouseId || '',
         submitterName: (submitterName && typeof submitterName === 'string') ? submitterName.trim() : '',
-        submitterEmail: (submitterEmail && typeof submitterEmail === 'string') ? submitterEmail.trim() : '',
         submitterLink: effectiveLink,
         socialLink: effectiveLink
       };
@@ -633,6 +668,19 @@ async function startServer() {
 
       await safeAddDocument('submissions', submissionId, submissionData);
 
+      const contactEmail = normalizeSubmitterEmail(submitterEmail);
+      if (contactEmail) {
+        try {
+          await safeAddDocument(SUBMISSION_CONTACTS, submissionId, {
+            email: contactEmail,
+            createdAt: dbAdmin ? FieldValue.serverTimestamp() : new Date().toISOString()
+          });
+        } catch (err) {
+          // The submission itself is saved; the address still reaches the moderator in the notification email.
+          console.error("Failed to store submitter contact:", err);
+        }
+      }
+
       // Trigger email notification in the background
       const appUrl = process.env.APP_URL || "https://mappingtherabbithole.com";
       const modLink = `${appUrl}/moderator`;
@@ -648,7 +696,7 @@ Source/Provenance: ${submissionData.source || "Not provided"}
 Coordinates: ${submissionData.coordinates ? JSON.stringify(submissionData.coordinates) : "Not provided"}
 Social Link: ${submissionData.socialLink || "Not provided"}
 Submitter Name: ${submissionData.submitterName || "Not provided"}
-Submitter Email: ${submissionData.submitterEmail || "Not provided"}
+Submitter Email: ${contactEmail || "Not provided"}
 
 --- Codex Placement ---
 Parent Codex Term ID: ${submissionData.codexParentId || "None (Root category)"}
@@ -719,7 +767,7 @@ ${modLink}
             </tr>
             <tr>
               <td style="padding: 6px; font-weight: bold; color: #ffcc00;">Submitter Email:</td>
-              <td style="padding: 6px; border-bottom: 1px solid #222;">${submissionData.submitterEmail ? `<a href="mailto:${h(submissionData.submitterEmail)}" style="color: #ffcc00;">${h(submissionData.submitterEmail)}</a>` : "Not provided"}</td>
+              <td style="padding: 6px; border-bottom: 1px solid #222;">${contactEmail ? `<a href="mailto:${h(contactEmail)}" style="color: #ffcc00;">${h(contactEmail)}</a>` : "Not provided"}</td>
             </tr>
           </table>
 
@@ -772,6 +820,23 @@ ${modLink}
     } catch (err: any) {
       console.error("Server-side submission creation failed:", err);
       res.status(500).json({ error: err.message || "Failed to create submission on server" });
+    }
+  });
+
+  app.post("/api/moderate/contacts", async (req, res) => {
+    try {
+      const isAuthorized = await verifyAdminAccess(req);
+      if (!isAuthorized) {
+        return res.status(403).json({ error: "BYPASS CODE DENIED OR UNAUTHORIZED SESSION." });
+      }
+      const contacts: Record<string, string> = {};
+      for (const entry of await safeGetCollection(SUBMISSION_CONTACTS)) {
+        if (entry.id && typeof entry.email === 'string') contacts[entry.id] = entry.email;
+      }
+      res.json({ success: true, contacts });
+    } catch (err: any) {
+      console.error("Server-side contacts fetch failed:", err);
+      res.status(500).json({ error: err.message || "Failed to fetch submitter contacts on server" });
     }
   });
 
@@ -1359,6 +1424,9 @@ ${modLink}
 
   app.listen(PORT, "0.0.0.0", () => {
     console.log(`Server running on http://0.0.0.0:${PORT}`);
+    moveSubmitterEmailsOffSubmissions().catch(err => {
+      console.error("[Privacy] Could not move submitter emails off submission records:", err?.message || err);
+    });
   });
 }
 
