@@ -177,6 +177,7 @@ function PrivacyPolicy() {
           <li><strong>Google</strong> (Firebase, Google Analytics, Google Cloud): hosting, database and analytics</li>
           <li><strong>Mapbox</strong>: map tiles and place search. Anything you type into a location search box is sent to Mapbox.</li>
           <li><strong>YouTube</strong>: embedded videos</li>
+          <li><strong>Google Fonts</strong>: the site's typeface is loaded from Google's servers, so Google receives your IP address and browser details when a page loads</li>
           <li><strong>PayPal</strong>: donations</li>
           <li><strong>Image and document hosts</strong>: many images on MTRH are loaded straight from where they are published, such as Wikimedia Commons, the Internet Archive, images.weserv.nl and Cloudflare. Your browser connects to those sites to load them, so they receive your IP address. Some media is fetched through our own server instead, in which case the original host sees our server and not you.</li>
           <li><strong>Our email provider</strong>: to deliver submission notifications to our team inbox</li>
@@ -438,54 +439,64 @@ function TermsOfUse() {
   );
 }
 
+// Type scale matches the site's intro overlay: Space Mono throughout, 28px title, 12px body,
+// 11px secondary text, 10px labels (one step smaller below 1024px, the site's mobile breakpoint).
+// The site loads Space Mono from Google Fonts inside Lightbox.tsx, which these pages don't render.
 const STYLES = `
+  @import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
   html, body { background: #000; }
   /* index.css locks the document on mobile for the map; these pages need to scroll. */
   html, body, #root { position: static !important; overflow: visible !important; height: auto !important; }
-  .legal-root { min-height: 100vh; background: #000; color: #e6e6e6; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 16px; line-height: 1.65; }
+  .legal-root { min-height: 100vh; background: #000; color: #e6e6e6; font-family: "Space Mono", monospace; font-size: 12px; line-height: 20px; }
+  .legal-root * { font-family: "Space Mono", monospace; }
   .legal-root a { color: #ffffff; text-decoration: underline; text-underline-offset: 2px; }
   .legal-root a:hover { color: #cfcfcf; }
   .legal-root a:focus-visible { outline: 2px solid #ffffff; outline-offset: 3px; border-radius: 2px; }
-  .legal-skip { position: absolute; left: -9999px; top: 8px; background: #fff; color: #000 !important; padding: 8px 12px; z-index: 10; }
+  .legal-skip { position: absolute; left: -9999px; top: 8px; background: #fff; color: #000 !important; padding: 8px 12px; z-index: 10; font-size: 11px; }
   .legal-skip:focus { left: 8px; }
   .legal-header { border-bottom: 1px solid #333; }
-  .legal-header-inner { max-width: 760px; margin: 0 auto; padding: 16px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .legal-header-inner { max-width: 680px; margin: 0 auto; padding: 16px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
   .legal-header img { height: 42px; width: auto; display: block; }
-  .legal-nav { display: flex; gap: 20px; font-family: "Space Mono", ui-monospace, monospace; font-size: 13px; font-weight: bold; letter-spacing: 1px; text-transform: uppercase; }
+  .legal-nav { display: flex; gap: 20px; font-size: 11px; font-weight: bold; letter-spacing: 1px; text-transform: uppercase; }
   .legal-nav a { text-decoration: none; padding: 4px 0; border-bottom: 2px solid transparent; }
   .legal-nav a[aria-current="page"] { border-bottom-color: #fff; }
-  .legal-main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
-  .legal-main h1, .legal-main h2 { font-family: "Space Mono", ui-monospace, monospace; color: #fff; letter-spacing: 0.5px; line-height: 1.3; }
-  .legal-main h1 { font-size: 30px; margin: 0 0 4px; text-transform: uppercase; }
-  .legal-main h2 { font-size: 19px; margin: 40px 0 12px; padding-top: 16px; border-top: 1px solid #262626; scroll-margin-top: 16px; }
-  .legal-main h3 { font-size: 16px; color: #fff; margin: 24px 0 8px; }
+  .legal-main { max-width: 680px; margin: 0 auto; padding: 32px 20px 64px; }
+  .legal-main h1 { font-size: 28px; font-weight: normal; line-height: 1.2; color: #fff; margin: 0 0 8px; }
+  .legal-main h2 { font-size: 14px; font-weight: bold; letter-spacing: 1px; text-transform: uppercase; line-height: 20px; color: #fff; margin: 36px 0 12px; padding-top: 16px; border-top: 1px solid #262626; scroll-margin-top: 16px; }
+  .legal-main h3 { font-size: 12px; font-weight: bold; color: #fff; margin: 20px 0 6px; }
   .legal-main p, .legal-main li { color: #e6e6e6; }
-  .legal-main ul, .legal-main ol { padding-left: 24px; margin: 8px 0 16px; }
+  .legal-main ul, .legal-main ol { padding-left: 20px; margin: 6px 0 14px; }
   .legal-main ul { list-style: disc; }
   .legal-main ol { list-style: decimal; }
-  .legal-main p { margin: 0 0 14px; }
-  .legal-main li { margin-bottom: 6px; }
-  .legal-updated { color: #b3b3b3 !important; font-size: 14px; margin: 0 0 24px; }
-  .legal-summary { border: 1px solid #3a3a3a; border-radius: 8px; padding: 4px 20px; margin: 24px 0; background: #0d0d0d; }
+  .legal-main p { margin: 0 0 12px; }
+  .legal-main li { margin-bottom: 4px; }
+  .legal-updated { color: #b3b3b3 !important; font-size: 11px; line-height: 18px; margin: 0 0 24px; }
+  .legal-summary { border: 1px solid #3a3a3a; border-radius: 8px; padding: 4px 16px; margin: 24px 0; background: #0d0d0d; }
   .legal-contents { margin: 24px 0 8px; }
-  .legal-contents-label { font-family: "Space Mono", ui-monospace, monospace; font-size: 13px; font-weight: bold; letter-spacing: 1px; text-transform: uppercase; color: #b3b3b3 !important; margin-bottom: 8px; }
+  .legal-contents-label { font-size: 10px; font-weight: bold; letter-spacing: 1px; text-transform: uppercase; color: #b3b3b3 !important; margin-bottom: 8px; }
   .legal-contents ol { columns: 2; column-gap: 32px; margin: 0; }
-  .legal-contents li { break-inside: avoid; font-size: 15px; }
-  .legal-table-wrap { overflow-x: auto; margin: 16px 0; }
-  .legal-main table { border-collapse: collapse; width: 100%; font-size: 14px; }
-  .legal-main th, .legal-main td { border: 1px solid #333; padding: 8px 10px; text-align: left; vertical-align: top; }
-  .legal-main th { color: #fff; background: #111; }
-  .legal-main code { font-family: "Space Mono", ui-monospace, monospace; font-size: 13px; color: #fff; word-break: break-word; }
-  .legal-footer { border-top: 1px solid #333; color: #b3b3b3; font-size: 14px; }
-  .legal-footer-inner { max-width: 760px; margin: 0 auto; padding: 20px; display: flex; gap: 16px; flex-wrap: wrap; justify-content: space-between; }
+  .legal-contents li { break-inside: avoid; font-size: 11px; line-height: 18px; }
+  .legal-table-wrap { overflow-x: auto; margin: 14px 0; }
+  .legal-main table { border-collapse: collapse; width: 100%; font-size: 11px; line-height: 18px; }
+  .legal-main th, .legal-main td { border: 1px solid #333; padding: 6px 8px; text-align: left; vertical-align: top; }
+  .legal-main th { color: #fff; background: #111; font-size: 10px; letter-spacing: 1px; text-transform: uppercase; }
+  .legal-main code { font-size: 11px; color: #fff; word-break: break-word; }
+  .legal-footer { border-top: 1px solid #333; color: #b3b3b3; font-size: 10px; }
+  .legal-footer-inner { max-width: 680px; margin: 0 auto; padding: 20px; display: flex; gap: 16px; flex-wrap: wrap; justify-content: space-between; }
+  @media (max-width: 1023px) {
+    .legal-root { font-size: 11px; line-height: 18px; }
+    .legal-main h1 { font-size: 20px; }
+    .legal-main h2 { font-size: 12px; line-height: 18px; }
+    .legal-main h3 { font-size: 11px; }
+    .legal-updated, .legal-contents li, .legal-main table, .legal-main code { font-size: 10px; line-height: 16px; }
+  }
   @media (max-width: 560px) {
     .legal-contents ol { columns: 1; }
-    .legal-main h1 { font-size: 24px; }
     .legal-main table, .legal-main tbody, .legal-main tr, .legal-main td { display: block; width: 100%; }
     .legal-main thead { display: none; }
     .legal-main tr { border: 1px solid #333; border-radius: 6px; margin-bottom: 12px; padding: 6px 0; }
-    .legal-main td { border: none; padding: 4px 12px; }
-    .legal-main td::before { content: attr(data-label); display: block; font-size: 12px; font-weight: bold; color: #b3b3b3; text-transform: uppercase; letter-spacing: 0.5px; }
+    .legal-main td { border: none; padding: 3px 12px; }
+    .legal-main td::before { content: attr(data-label); display: block; font-size: 10px; font-weight: bold; color: #b3b3b3; text-transform: uppercase; letter-spacing: 1px; }
   }
 `;
 
