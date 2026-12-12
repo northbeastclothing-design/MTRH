@@ -233,6 +233,9 @@ export const getWarGovReleaseInfo = (item: any) => {
   const rawCat = (item.rawCategory || item.category || '').toLowerCase();
   const id = (item.id || '').toUpperCase();
 
+  if (src.includes('release 9') || src.includes('release 09') || rawCat.includes('files 09') || rawCat.includes('release 9') || rawCat.includes('release 09')) {
+    return { id: 9, title: 'Release 09', sub: 'Dec 11, 2026', key: 'rel-9' };
+  }
   if (src.includes('release 8') || src.includes('release 08') || rawCat.includes('files 08') || rawCat.includes('release 8') || rawCat.includes('release 08')) {
     return { id: 8, title: 'Release 08', sub: 'Nov 20, 2026', key: 'rel-8' };
   }

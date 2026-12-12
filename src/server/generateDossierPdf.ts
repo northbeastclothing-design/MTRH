@@ -29,7 +29,8 @@ function loadAllRecords(): Map<string, WarGovRecord> {
     'warGovData-5.json',
     'warGovData-6.json',
     'warGovData-7.json',
-    'warGovData-8.json'
+    'warGovData-8.json',
+    'warGovData-9.json'
   ];
 
   for (const filename of datasetFiles) {

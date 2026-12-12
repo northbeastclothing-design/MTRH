@@ -2358,7 +2358,7 @@ function App() {
       const hasUfoActive = activeLayers['UFOs - War.gov'] || activeLayers['UFOs - Brazillian Archives'] || activeLayers['UFOs - Sightings'] || activeLayers['Government Conspiracies'];
       if (hasUfoActive && ufoData.length === 0) {
         try {
-          const [ufo1, ufo2, war1, war2, war3, war4, war5, war6, war7, war8, br] = await Promise.all([
+          const [ufo1, ufo2, war1, war2, war3, war4, war5, war6, war7, war8, war9, br] = await Promise.all([
             import('./ufoData-1.json'),
             import('./ufoData-2.json'),
             import('./warGovData.json'),
@@ -2369,6 +2369,7 @@ function App() {
             import('./warGovData-6.json'),
             import('./warGovData-7.json'),
             import('./warGovData-8.json'),
+            import('./warGovData-9.json'),
             import('./brazilianUfoData.json')
           ]);
           setUfoData([
@@ -2382,6 +2383,7 @@ function App() {
             ...getSafeData(war6),
             ...getSafeData(war7),
             ...getSafeData(war8),
+            ...getSafeData(war9),
             ...getSafeData(br)
           ]);
         } catch (err) {
@@ -4922,7 +4924,7 @@ function App() {
                                 borderBottom: `1px solid ${theme.borderLight}`,
                                 marginBottom: '6px'
                               }}>
-                                {[8, 7, 6, 5, 4, 3, 2, 1].map(rNum => (
+                                {[9, 8, 7, 6, 5, 4, 3, 2, 1].map(rNum => (
                                   <button
                                     key={`mob-quick-rel-${rNum}`}
                                     onClick={(e) => {
@@ -8586,7 +8588,7 @@ function App() {
                                           borderBottom: `1px solid ${theme.borderLight}`,
                                           marginBottom: '8px'
                                         }}>
-                                          {[8, 7, 6, 5, 4, 3, 2, 1].map(rNum => (
+                                          {[9, 8, 7, 6, 5, 4, 3, 2, 1].map(rNum => (
                                             <button
                                               key={`desk-quick-rel-${rNum}`}
                                               onClick={(e) => {
